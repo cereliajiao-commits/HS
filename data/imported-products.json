@@ -2471,5 +2471,46 @@
     ],
     "categoryLabelEn": "Tie Rod Assembly",
     "categoryLabelZh": "转向拉杆总成"
+  },
+  {
+    "id": "new-tie-rod-017",
+    "category": "tie-rod",
+    "brand": "sinotruk",
+    "image": "/images/products/imported-tie-rod-end-017-3409033000001.webp",
+    "title": "SINOTRUK Steering Actuation Cylinder Ball Joint - 3409033000001 / 3409033000002",
+    "description": "Steering actuation cylinder ball joint for SINOTRUK heavy-duty truck steering systems.",
+    "tag": "Steering Cylinder Ball Joint",
+    "titleEn": "SINOTRUK Steering Actuation Cylinder Ball Joint 3409033000001 / 3409033000002",
+    "titleZh": "中国重汽转向助力缸球头 3409033000001 / 3409033000002",
+    "descriptionEn": "Steering actuation cylinder ball joint for SINOTRUK heavy-duty truck steering systems, OEM references 3409033000001 and 3409033000002.",
+    "descriptionZh": "适用于中国重汽重卡转向系统的转向助力缸球头，OEM号为3409033000001和3409033000002。",
+    "detailDescriptionEn": "Steering actuation cylinder ball joint for SINOTRUK heavy-duty truck steering systems, OEM references 3409033000001 and 3409033000002. Confirm the vehicle model, mounting dimensions and steering-cylinder configuration before ordering.",
+    "detailDescriptionZh": "适用于中国重汽重卡转向系统的转向助力缸球头，OEM号为3409033000001和3409033000002。下单前请核对车型、安装尺寸和转向油缸配置。",
+    "specsEn": [
+      { "label": "Type", "value": "Steering actuation cylinder ball joint" },
+      { "label": "Application", "value": "SINOTRUK heavy-duty truck steering system" },
+      { "label": "OEM / OE", "value": "3409033000001 / 3409033000002" },
+      { "label": "Material", "value": "Forged iron" },
+      { "label": "Supply", "value": "OEM / aftermarket" }
+    ],
+    "specsZh": [
+      { "label": "类型", "value": "转向助力缸球头" },
+      { "label": "适用", "value": "中国重汽重卡转向系统" },
+      { "label": "OEM / OE号", "value": "3409033000001 / 3409033000002" },
+      { "label": "材质", "value": "锻铁" },
+      { "label": "供货", "value": "OEM / 售后市场" }
+    ],
+    "applicationsEn": [
+      "SINOTRUK heavy-duty trucks",
+      "Steering actuation cylinder linkage",
+      "OEM replacement"
+    ],
+    "applicationsZh": [
+      "中国重汽重卡",
+      "转向助力缸连接",
+      "OEM替换"
+    ],
+    "categoryLabelEn": "Steering Cylinder Ball Joint",
+    "categoryLabelZh": "转向助力缸球头"
   }
 ]

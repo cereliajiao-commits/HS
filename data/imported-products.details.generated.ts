@@ -2159,4 +2159,22 @@ export const importedProductDetails = {
       'OEM replacement',
     ],
   },
+  'new-tie-rod-017': {
+    image: '/images/products/imported-tie-rod-end-017-3409033000001.webp',
+    category: 'Steering Cylinder Ball Joint',
+    title: 'SINOTRUK Steering Actuation Cylinder Ball Joint 3409033000001 / 3409033000002',
+    description: 'Heavy-duty tie rod assembly for truck steering linkage and front-axle applications.',
+    specs: [
+      { label: 'Type', value: 'Steering actuation cylinder ball joint' },
+      { label: 'Application', value: 'SINOTRUK heavy-duty truck steering system' },
+      { label: 'OEM / OE', value: '3409033000001 / 3409033000002' },
+      { label: 'Material', value: 'Forged iron' },
+      { label: 'Supply', value: 'OEM / aftermarket' },
+    ],
+    applications: [
+      'SINOTRUK heavy-duty trucks',
+      'Steering actuation cylinder linkage',
+      'OEM replacement',
+    ],
+  },
 } as const;

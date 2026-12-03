@@ -1124,4 +1124,13 @@ export const importedProductCards = [
     tag: 'Tie Rod Assembly',
     title: 'FAW J6 8x4 Longitudinal Steering Tie Rod 3003010-87A',
   },
+  {
+    id: 'new-tie-rod-017',
+    category: 'tie-rod',
+    brand: 'sinotruk',
+    image: '/images/products/imported-tie-rod-end-017-3409033000001.webp',
+    description: 'Steering actuation cylinder ball joint for SINOTRUK heavy-duty truck steering systems.',
+    tag: 'Steering Cylinder Ball Joint',
+    title: 'SINOTRUK Steering Actuation Cylinder Ball Joint 3409033000001 / 3409033000002',
+  },
 ] as const;

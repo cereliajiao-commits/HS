@@ -4021,4 +4021,38 @@ export const importedProductContent = {
       ],
     },
   },
+  'new-tie-rod-017': {
+    en: {
+      title: 'SINOTRUK Steering Actuation Cylinder Ball Joint 3409033000001 / 3409033000002',
+      description: 'Steering actuation cylinder ball joint for SINOTRUK heavy-duty truck steering systems, OEM references 3409033000001 and 3409033000002. Confirm the vehicle model, mounting dimensions and steering-cylinder configuration before ordering.',
+      specs: [
+        { label: 'Type', value: 'Steering actuation cylinder ball joint' },
+        { label: 'Application', value: 'SINOTRUK heavy-duty truck steering system' },
+        { label: 'OEM / OE', value: '3409033000001 / 3409033000002' },
+        { label: 'Material', value: 'Forged iron' },
+        { label: 'Supply', value: 'OEM / aftermarket' },
+      ],
+      applications: [
+        'SINOTRUK heavy-duty trucks',
+        'Steering actuation cylinder linkage',
+        'OEM replacement',
+      ],
+    },
+    zh: {
+      title: '中国重汽转向助力缸球头 3409033000001 / 3409033000002',
+      description: '适用于中国重汽重卡转向系统的转向助力缸球头，OEM号为3409033000001和3409033000002。下单前请核对车型、安装尺寸和转向油缸配置。',
+      specs: [
+        { label: '类型', value: '转向助力缸球头' },
+        { label: '适用', value: '中国重汽重卡转向系统' },
+        { label: 'OEM / OE号', value: '3409033000001 / 3409033000002' },
+        { label: '材质', value: '锻铁' },
+        { label: '供货', value: 'OEM / 售后市场' },
+      ],
+      applications: [
+        '中国重汽重卡',
+        '转向助力缸连接',
+        'OEM替换',
+      ],
+    },
+  },
 } as const;

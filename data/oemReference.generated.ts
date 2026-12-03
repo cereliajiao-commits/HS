@@ -1416,4 +1416,13 @@ export const oemReferences: Record<string, OemReference> = {
     note: 'Product image and listing screenshot supplied by the user.',
   },
 
+  'new-tie-rod-017': {
+    productId: 'new-tie-rod-017',
+    oemNumbers: ['3409033000001', '3409033000002'],
+    vehicleApplication: 'SINOTRUK heavy-duty truck steering actuation cylinder and steering linkage systems',
+    confidence: '中',
+    sourceUrl: 'https://lianwo.en.made-in-china.com/product/QKlJDsuUHSrB/China-Sinotruk-Truck-Steering-Actualion-Cylinder-Ball-Joints-3409033000001-2.html',
+    note: 'Product image supplied by the user; public product listing used to cross-reference the SINOTRUK steering actuation cylinder ball-joint application. Confirm vehicle model, mounting dimensions and steering-cylinder configuration before ordering.',
+  },
+
 };

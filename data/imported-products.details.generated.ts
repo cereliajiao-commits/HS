@@ -2177,4 +2177,22 @@ export const importedProductDetails = {
       'OEM replacement',
     ],
   },
+  'new-tie-rod-018': {
+    image: '/images/products/dongfeng-eq153-3303n-059-060-tie-rod-end.webp',
+    category: 'Tie Rod End',
+    title: 'Dongfeng EQ153 Tie Rod End / Drag Link End 3303N-059 / 3303N-060',
+    description: 'Heavy-duty tie rod assembly for truck steering linkage and front-axle applications.',
+    specs: [
+      { label: 'Type', value: 'Tie rod end / drag link end set' },
+      { label: 'Application', value: 'Dongfeng EQ153 truck steering linkage' },
+      { label: 'OEM / OE', value: '3303N-059 / 3303N-060' },
+      { label: 'Thread / size', value: 'M44 × 27 mm (shown on product)' },
+      { label: 'Supply', value: 'OEM / aftermarket replacement' },
+    ],
+    applications: [
+      'Dongfeng EQ153 trucks',
+      'Truck steering linkage replacement',
+      'OEM / aftermarket supply',
+    ],
+  },
 } as const;

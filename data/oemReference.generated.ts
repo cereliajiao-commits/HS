@@ -1425,4 +1425,13 @@ export const oemReferences: Record<string, OemReference> = {
     note: 'Product image supplied by the user; public product listing used to cross-reference the SINOTRUK steering actuation cylinder ball-joint application. Confirm vehicle model, mounting dimensions and steering-cylinder configuration before ordering.',
   },
 
+  'new-tie-rod-018': {
+    productId: 'new-tie-rod-018',
+    oemNumbers: ['3303N-059', '3303N-060'],
+    vehicleApplication: 'Dongfeng EQ153 truck steering linkage and tie-rod end assembly',
+    confidence: '中',
+    sourceUrl: 'https://www.alibaba.com/product-detail/tie-rod-end-for-DONGFENG-TRUCK_1600870785318.html',
+    note: 'Product photos and OE references supplied by the user; public catalog listing used to cross-reference the Dongfeng EQ153 tie-rod-end application. Confirm left/right position, thread and mounting dimensions before ordering.',
+  },
+
 };

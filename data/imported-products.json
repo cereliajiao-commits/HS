@@ -2670,5 +2670,204 @@
         "applications": ["Truk berat SINOTRUK", "Sambungan silinder kemudi", "Pengganti OEM"]
       }
     }
+  },
+  {
+    "id": "new-tie-rod-018",
+    "category": "tie-rod",
+    "brand": "dongfeng",
+    "image": "/images/products/dongfeng-eq153-3303n-059-060-tie-rod-end.webp",
+    "title": "Dongfeng EQ153 Tie Rod End / Drag Link End - 3303N-059 / 3303N-060",
+    "description": "Pair of tie rod ends / drag link ends for Dongfeng EQ153 steering linkage, with OE references 3303N-059 and 3303N-060.",
+    "tag": "Tie Rod End",
+    "titleEn": "Dongfeng EQ153 Tie Rod End / Drag Link End 3303N-059 / 3303N-060",
+    "titleZh": "东风 EQ153 转向拉杆端头 / 球形接头 3303N-059 / 3303N-060",
+    "descriptionEn": "Pair of tie rod ends / drag link ends for Dongfeng EQ153 steering linkage, with OE references 3303N-059 and 3303N-060.",
+    "descriptionZh": "东风 EQ153 转向传动用拉杆端头 / 球形接头一对，参考 OE 号为 3303N-059 和 3303N-060。",
+    "detailDescriptionEn": "Pair of tie rod ends / drag link ends for Dongfeng EQ153 steering linkage, with OE references 3303N-059 and 3303N-060. The supplied product marking shows EQ-153 R and M44×27 mm. Confirm the vehicle model, left/right position, thread and mounting dimensions before ordering.",
+    "detailDescriptionZh": "东风 EQ153 转向传动用拉杆端头 / 球形接头一对，参考 OE 号为 3303N-059 和 3303N-060。实物标识显示 EQ-153 R 和 M44×27 mm。下单前请核对车型、左右位置、螺纹及安装尺寸。",
+    "specsEn": [
+      { "label": "Type", "value": "Tie rod end / drag link end set" },
+      { "label": "Application", "value": "Dongfeng EQ153 truck steering linkage" },
+      { "label": "OEM / OE", "value": "3303N-059 / 3303N-060" },
+      { "label": "Thread / size", "value": "M44 × 27 mm (shown on product)" },
+      { "label": "Supply", "value": "OEM / aftermarket replacement" }
+    ],
+    "specsZh": [
+      { "label": "类型", "value": "转向拉杆端头 / 球形接头一对" },
+      { "label": "适用", "value": "东风 EQ153 卡车转向传动系统" },
+      { "label": "OEM / OE号", "value": "3303N-059 / 3303N-060" },
+      { "label": "螺纹 / 尺寸", "value": "M44 × 27 mm（实物标识）" },
+      { "label": "供货", "value": "OEM / 售后替换" }
+    ],
+    "applicationsEn": [
+      "Dongfeng EQ153 trucks",
+      "Truck steering linkage replacement",
+      "OEM / aftermarket supply"
+    ],
+    "applicationsZh": [
+      "东风 EQ153 卡车",
+      "卡车转向传动替换",
+      "OEM / 售后市场供货"
+    ],
+    "categoryLabelEn": "Tie Rod End",
+    "categoryLabelZh": "转向拉杆端头",
+    "localized": {
+      "ru": {
+        "title": "Наконечник рулевой тяги Dongfeng EQ153 3303N-059 / 3303N-060",
+        "description": "Комплект наконечников рулевой / поперечной тяги для рулевого механизма Dongfeng EQ153. Номера OE: 3303N-059 и 3303N-060. Перед заказом проверьте модель, сторону установки, резьбу и размеры крепления.",
+        "specs": [
+          { "label": "Тип", "value": "Комплект наконечников рулевой тяги" },
+          { "label": "Применение", "value": "Рулевой механизм грузовика Dongfeng EQ153" },
+          { "label": "OEM / OE", "value": "3303N-059 / 3303N-060" },
+          { "label": "Резьба / размер", "value": "M44 × 27 мм (указано на детали)" },
+          { "label": "Поставка", "value": "OEM / послепродажная замена" }
+        ],
+        "applications": ["Грузовики Dongfeng EQ153", "Замена деталей рулевой тяги", "Поставка OEM / aftermarket"]
+      },
+      "ar": {
+        "title": "طرف قضيب توجيه Dongfeng EQ153 3303N-059 / 3303N-060",
+        "description": "زوج من أطراف قضيب التوجيه / وصلة السحب لنظام توجيه Dongfeng EQ153، بأرقام OE ‏3303N-059 و3303N-060. يرجى تأكيد الطراز والجهة والسن وأبعاد التثبيت قبل الطلب.",
+        "specs": [
+          { "label": "النوع", "value": "طقم أطراف قضيب التوجيه" },
+          { "label": "الاستخدام", "value": "نظام توجيه شاحنة Dongfeng EQ153" },
+          { "label": "OEM / OE", "value": "3303N-059 / 3303N-060" },
+          { "label": "السن / المقاس", "value": "M44 × 27 مم (موضح على القطعة)" },
+          { "label": "التوريد", "value": "OEM / بديل ما بعد البيع" }
+        ],
+        "applications": ["شاحنات Dongfeng EQ153", "استبدال أجزاء التوجيه", "توريد OEM / ما بعد البيع"]
+      },
+      "es": {
+        "title": "Rótula de dirección Dongfeng EQ153 3303N-059 / 3303N-060",
+        "description": "Pareja de rótulas de dirección / extremos de barra para el sistema de dirección Dongfeng EQ153. Referencias OE: 3303N-059 y 3303N-060. Confirme modelo, lado, rosca y medidas de montaje antes de pedir.",
+        "specs": [
+          { "label": "Tipo", "value": "Juego de rótulas de dirección" },
+          { "label": "Aplicación", "value": "Dirección de camión Dongfeng EQ153" },
+          { "label": "OEM / OE", "value": "3303N-059 / 3303N-060" },
+          { "label": "Rosca / medida", "value": "M44 × 27 mm (indicado en la pieza)" },
+          { "label": "Suministro", "value": "OEM / recambio posventa" }
+        ],
+        "applications": ["Camiones Dongfeng EQ153", "Recambio de la dirección", "Suministro OEM / posventa"]
+      },
+      "pt": {
+        "title": "Terminal de direção Dongfeng EQ153 3303N-059 / 3303N-060",
+        "description": "Par de terminais de direção / barras de direção para o sistema de direção Dongfeng EQ153. Referências OE: 3303N-059 e 3303N-060. Confirme modelo, lado, rosca e medidas de montagem antes do pedido.",
+        "specs": [
+          { "label": "Tipo", "value": "Jogo de terminais de direção" },
+          { "label": "Aplicação", "value": "Sistema de direção do caminhão Dongfeng EQ153" },
+          { "label": "OEM / OE", "value": "3303N-059 / 3303N-060" },
+          { "label": "Rosca / medida", "value": "M44 × 27 mm (indicado na peça)" },
+          { "label": "Fornecimento", "value": "OEM / reposição pós-venda" }
+        ],
+        "applications": ["Caminhões Dongfeng EQ153", "Reposição do sistema de direção", "Fornecimento OEM / pós-venda"]
+      },
+      "fr": {
+        "title": "Rotule de direction Dongfeng EQ153 3303N-059 / 3303N-060",
+        "description": "Paire de rotules de direction / embouts de biellette pour la direction du Dongfeng EQ153. Références OE : 3303N-059 et 3303N-060. Vérifiez le modèle, le côté, le filetage et les dimensions de montage avant commande.",
+        "specs": [
+          { "label": "Type", "value": "Jeu de rotules de direction" },
+          { "label": "Application", "value": "Direction de camion Dongfeng EQ153" },
+          { "label": "OEM / OE", "value": "3303N-059 / 3303N-060" },
+          { "label": "Filetage / dimension", "value": "M44 × 27 mm (indiqué sur la pièce)" },
+          { "label": "Fourniture", "value": "OEM / rechange adaptable" }
+        ],
+        "applications": ["Camions Dongfeng EQ153", "Remplacement de la direction", "Fourniture OEM / rechange"]
+      },
+      "ja": {
+        "title": "Dongfeng EQ153 ステアリングタイロッドエンド 3303N-059 / 3303N-060",
+        "description": "Dongfeng EQ153 のステアリングリンケージ用タイロッドエンド / ドラッグリンクエンド左右セット。OE番号は 3303N-059 と 3303N-060 です。注文前に車種、左右、ねじ、取付寸法を確認してください。",
+        "specs": [
+          { "label": "タイプ", "value": "タイロッドエンド / ドラッグリンクエンドセット" },
+          { "label": "用途", "value": "Dongfeng EQ153 トラックのステアリングリンケージ" },
+          { "label": "OEM / OE", "value": "3303N-059 / 3303N-060" },
+          { "label": "ねじ / サイズ", "value": "M44 × 27 mm（部品表示）" },
+          { "label": "供給", "value": "OEM / アフターマーケット交換品" }
+        ],
+        "applications": ["Dongfeng EQ153 トラック", "ステアリングリンケージ交換", "OEM / 市販補修品供給"]
+      },
+      "ko": {
+        "title": "Dongfeng EQ153 타이로드 엔드 3303N-059 / 3303N-060",
+        "description": "Dongfeng EQ153 조향 링크용 타이로드 엔드 / 드래그 링크 엔드 한 쌍입니다. OE 번호는 3303N-059 및 3303N-060입니다. 주문 전 차종, 좌우 위치, 나사산 및 장착 치수를 확인하십시오.",
+        "specs": [
+          { "label": "유형", "value": "타이로드 엔드 / 드래그 링크 엔드 세트" },
+          { "label": "적용", "value": "Dongfeng EQ153 트럭 조향 링크" },
+          { "label": "OEM / OE", "value": "3303N-059 / 3303N-060" },
+          { "label": "나사산 / 치수", "value": "M44 × 27 mm (부품 표기)" },
+          { "label": "공급", "value": "OEM / 애프터마켓 교체품" }
+        ],
+        "applications": ["Dongfeng EQ153 트럭", "트럭 조향 링크 교체", "OEM / 애프터마켓 공급"]
+      },
+      "de": {
+        "title": "Spurstangenkopf für Dongfeng EQ153 3303N-059 / 3303N-060",
+        "description": "Paar Spurstangenköpfe / Lenkstangenköpfe für die Lenkung des Dongfeng EQ153. OE-Referenzen: 3303N-059 und 3303N-060. Bitte vor der Bestellung Modell, Einbauseite, Gewinde und Befestigungsmaße prüfen.",
+        "specs": [
+          { "label": "Typ", "value": "Satz Spurstangenköpfe" },
+          { "label": "Anwendung", "value": "Lenkung des Dongfeng-EQ153-Lkw" },
+          { "label": "OEM / OE", "value": "3303N-059 / 3303N-060" },
+          { "label": "Gewinde / Größe", "value": "M44 × 27 mm (auf dem Bauteil angegeben)" },
+          { "label": "Lieferung", "value": "OEM / Aftermarket-Ersatz" }
+        ],
+        "applications": ["Dongfeng EQ153 Lkw", "Ersatz für Lenkungskomponenten", "OEM- / Aftermarket-Lieferung"]
+      },
+      "it": {
+        "title": "Testina dello sterzo Dongfeng EQ153 3303N-059 / 3303N-060",
+        "description": "Coppia di testine dello sterzo / terminali del tirante per il sistema di sterzo Dongfeng EQ153. Riferimenti OE: 3303N-059 e 3303N-060. Verificare modello, lato, filettatura e dimensioni di montaggio prima dell'ordine.",
+        "specs": [
+          { "label": "Tipo", "value": "Kit di testine dello sterzo" },
+          { "label": "Applicazione", "value": "Sterzo del camion Dongfeng EQ153" },
+          { "label": "OEM / OE", "value": "3303N-059 / 3303N-060" },
+          { "label": "Filettatura / misura", "value": "M44 × 27 mm (indicato sul componente)" },
+          { "label": "Fornitura", "value": "OEM / ricambio aftermarket" }
+        ],
+        "applications": ["Camion Dongfeng EQ153", "Ricambio del sistema di sterzo", "Fornitura OEM / aftermarket"]
+      },
+      "nl": {
+        "title": "Stuurkogel voor Dongfeng EQ153 3303N-059 / 3303N-060",
+        "description": "Paar stuurkogels / spoorstanguiteinden voor de besturing van de Dongfeng EQ153. OE-referenties: 3303N-059 en 3303N-060. Controleer vóór bestelling model, zijde, schroefdraad en montageafmetingen.",
+        "specs": [
+          { "label": "Type", "value": "Set stuurkogels" },
+          { "label": "Toepassing", "value": "Besturing van Dongfeng EQ153-vrachtwagen" },
+          { "label": "OEM / OE", "value": "3303N-059 / 3303N-060" },
+          { "label": "Schroefdraad / maat", "value": "M44 × 27 mm (op het onderdeel aangegeven)" },
+          { "label": "Levering", "value": "OEM / aftermarket-vervanging" }
+        ],
+        "applications": ["Dongfeng EQ153-vrachtwagens", "Vervanging van stuurcomponenten", "OEM / aftermarket levering"]
+      },
+      "tr": {
+        "title": "Dongfeng EQ153 rot başı 3303N-059 / 3303N-060",
+        "description": "Dongfeng EQ153 direksiyon bağlantısı için rot başı / çekme kolu ucu çifti. OE referansları 3303N-059 ve 3303N-060'dur. Siparişten önce model, taraf, diş ve montaj ölçülerini doğrulayın.",
+        "specs": [
+          { "label": "Tip", "value": "Rot başı / çekme kolu ucu seti" },
+          { "label": "Uygulama", "value": "Dongfeng EQ153 kamyon direksiyon bağlantısı" },
+          { "label": "OEM / OE", "value": "3303N-059 / 3303N-060" },
+          { "label": "Diş / ölçü", "value": "M44 × 27 mm (parça üzerinde belirtilmiştir)" },
+          { "label": "Tedarik", "value": "OEM / satış sonrası yedek" }
+        ],
+        "applications": ["Dongfeng EQ153 kamyonları", "Kamyon direksiyon bağlantısı değişimi", "OEM / satış sonrası tedarik"]
+      },
+      "pl": {
+        "title": "Końcówka drążka kierowniczego Dongfeng EQ153 3303N-059 / 3303N-060",
+        "description": "Para końcówek drążka kierowniczego / drążka poprzecznego do układu kierowniczego Dongfeng EQ153. Numery OE: 3303N-059 i 3303N-060. Przed zamówieniem potwierdź model, stronę, gwint i wymiary mocowania.",
+        "specs": [
+          { "label": "Typ", "value": "Zestaw końcówek drążka kierowniczego" },
+          { "label": "Zastosowanie", "value": "Układ kierowniczy ciężarówki Dongfeng EQ153" },
+          { "label": "OEM / OE", "value": "3303N-059 / 3303N-060" },
+          { "label": "Gwint / wymiar", "value": "M44 × 27 mm (oznaczenie na części)" },
+          { "label": "Dostawa", "value": "OEM / zamiennik aftermarket" }
+        ],
+        "applications": ["Ciężarówki Dongfeng EQ153", "Wymiana elementów układu kierowniczego", "Dostawa OEM / aftermarket"]
+      },
+      "id": {
+        "title": "Ujung tie rod Dongfeng EQ153 3303N-059 / 3303N-060",
+        "description": "Sepasang ujung tie rod / ujung drag link untuk sistem kemudi Dongfeng EQ153. Referensi OE: 3303N-059 dan 3303N-060. Pastikan model, sisi, ulir, dan ukuran pemasangan sebelum memesan.",
+        "specs": [
+          { "label": "Jenis", "value": "Set ujung tie rod / drag link" },
+          { "label": "Aplikasi", "value": "Sistem kemudi truk Dongfeng EQ153" },
+          { "label": "OEM / OE", "value": "3303N-059 / 3303N-060" },
+          { "label": "Ulir / ukuran", "value": "M44 × 27 mm (tertera pada komponen)" },
+          { "label": "Pasokan", "value": "OEM / pengganti purnajual" }
+        ],
+        "applications": ["Truk Dongfeng EQ153", "Penggantian komponen kemudi", "Pasokan OEM / purnajual"]
+      }
+    }
   }
 ]

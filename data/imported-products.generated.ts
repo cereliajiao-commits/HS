@@ -1133,4 +1133,13 @@ export const importedProductCards = [
     tag: 'Steering Cylinder Ball Joint',
     title: 'SINOTRUK Steering Actuation Cylinder Ball Joint 3409033000001 / 3409033000002',
   },
+  {
+    id: 'new-tie-rod-018',
+    category: 'tie-rod',
+    brand: 'dongfeng',
+    image: '/images/products/dongfeng-eq153-3303n-059-060-tie-rod-end.webp',
+    description: 'Pair of tie rod ends / drag link ends for Dongfeng EQ153 steering linkage, with OE references 3303N-059 and 3303N-060.',
+    tag: 'Tie Rod End',
+    title: 'Dongfeng EQ153 Tie Rod End / Drag Link End 3303N-059 / 3303N-060',
+  },
 ] as const;

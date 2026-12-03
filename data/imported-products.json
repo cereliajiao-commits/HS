@@ -2511,6 +2511,164 @@
       "OEM替换"
     ],
     "categoryLabelEn": "Steering Cylinder Ball Joint",
-    "categoryLabelZh": "转向助力缸球头"
+    "categoryLabelZh": "转向助力缸球头",
+    "localized": {
+      "ru": {
+        "title": "Шарнир рулевого цилиндра SINOTRUK 3409033000001 / 3409033000002",
+        "description": "Шарнир рулевого цилиндра для систем рулевого управления тяжёлых грузовиков SINOTRUK. Номера OEM: 3409033000001 и 3409033000002. Перед заказом проверьте модель автомобиля, размеры крепления и конфигурацию рулевого цилиндра.",
+        "specs": [
+          { "label": "Тип", "value": "Шарнир рулевого цилиндра" },
+          { "label": "Применение", "value": "Система рулевого управления тяжёлого грузовика SINOTRUK" },
+          { "label": "OEM / OE", "value": "3409033000001 / 3409033000002" },
+          { "label": "Материал", "value": "Кованый чугун" },
+          { "label": "Поставка", "value": "OEM / послепродажный рынок" }
+        ],
+        "applications": ["Тяжёлые грузовики SINOTRUK", "Соединение рулевого цилиндра", "Замена OEM"]
+      },
+      "ar": {
+        "title": "مفصل أسطوانة التوجيه SINOTRUK 3409033000001 / 3409033000002",
+        "description": "مفصل أسطوانة توجيه لأنظمة توجيه الشاحنات الثقيلة من SINOTRUK. أرقام OEM هي 3409033000001 و3409033000002. يرجى تأكيد طراز المركبة وأبعاد التثبيت وتكوين أسطوانة التوجيه قبل الطلب.",
+        "specs": [
+          { "label": "النوع", "value": "مفصل أسطوانة التوجيه" },
+          { "label": "الاستخدام", "value": "نظام توجيه شاحنات SINOTRUK الثقيلة" },
+          { "label": "OEM / OE", "value": "3409033000001 / 3409033000002" },
+          { "label": "المادة", "value": "حديد مطروق" },
+          { "label": "التوريد", "value": "OEM / سوق ما بعد البيع" }
+        ],
+        "applications": ["شاحنات SINOTRUK الثقيلة", "وصلة أسطوانة التوجيه", "بديل OEM"]
+      },
+      "es": {
+        "title": "Rótula del cilindro de dirección SINOTRUK 3409033000001 / 3409033000002",
+        "description": "Rótula del cilindro de dirección para sistemas de dirección de camiones pesados SINOTRUK. Referencias OEM: 3409033000001 y 3409033000002. Confirme el modelo del vehículo, las dimensiones de montaje y la configuración del cilindro antes de pedir.",
+        "specs": [
+          { "label": "Tipo", "value": "Rótula del cilindro de dirección" },
+          { "label": "Aplicación", "value": "Sistema de dirección de camión pesado SINOTRUK" },
+          { "label": "OEM / OE", "value": "3409033000001 / 3409033000002" },
+          { "label": "Material", "value": "Hierro forjado" },
+          { "label": "Suministro", "value": "OEM / posventa" }
+        ],
+        "applications": ["Camiones pesados SINOTRUK", "Conexión del cilindro de dirección", "Repuesto OEM"]
+      },
+      "pt": {
+        "title": "Rótula do cilindro de direção SINOTRUK 3409033000001 / 3409033000002",
+        "description": "Rótula do cilindro de direção para sistemas de direção de caminhões pesados SINOTRUK. Referências OEM: 3409033000001 e 3409033000002. Confirme o modelo do veículo, as dimensões de montagem e a configuração do cilindro antes do pedido.",
+        "specs": [
+          { "label": "Tipo", "value": "Rótula do cilindro de direção" },
+          { "label": "Aplicação", "value": "Sistema de direção de caminhão pesado SINOTRUK" },
+          { "label": "OEM / OE", "value": "3409033000001 / 3409033000002" },
+          { "label": "Material", "value": "Ferro forjado" },
+          { "label": "Fornecimento", "value": "OEM / pós-venda" }
+        ],
+        "applications": ["Caminhões pesados SINOTRUK", "Conexão do cilindro de direção", "Reposição OEM"]
+      },
+      "fr": {
+        "title": "Rotule de vérin de direction SINOTRUK 3409033000001 / 3409033000002",
+        "description": "Rotule de vérin de direction pour les systèmes de direction des poids lourds SINOTRUK. Références OEM : 3409033000001 et 3409033000002. Vérifiez le modèle du véhicule, les dimensions de montage et la configuration du vérin avant la commande.",
+        "specs": [
+          { "label": "Type", "value": "Rotule de vérin de direction" },
+          { "label": "Application", "value": "Système de direction de poids lourd SINOTRUK" },
+          { "label": "OEM / OE", "value": "3409033000001 / 3409033000002" },
+          { "label": "Matière", "value": "Fonte forgée" },
+          { "label": "Fourniture", "value": "OEM / après-vente" }
+        ],
+        "applications": ["Poids lourds SINOTRUK", "Liaison du vérin de direction", "Remplacement OEM"]
+      },
+      "ja": {
+        "title": "SINOTRUK ステアリングシリンダーボールジョイント 3409033000001 / 3409033000002",
+        "description": "SINOTRUK大型トラックのステアリングシステム用ステアリングシリンダーボールジョイントです。OEM番号は3409033000001および3409033000002です。ご注文前に車両型式、取付寸法、ステアリングシリンダー仕様をご確認ください。",
+        "specs": [
+          { "label": "タイプ", "value": "ステアリングシリンダーボールジョイント" },
+          { "label": "用途", "value": "SINOTRUK大型トラックのステアリングシステム" },
+          { "label": "OEM / OE", "value": "3409033000001 / 3409033000002" },
+          { "label": "材質", "value": "鍛造鋳鉄" },
+          { "label": "供給", "value": "OEM / アフターマーケット" }
+        ],
+        "applications": ["SINOTRUK大型トラック", "ステアリングシリンダー接続", "OEM交換部品"]
+      },
+      "ko": {
+        "title": "SINOTRUK 스티어링 실린더 볼 조인트 3409033000001 / 3409033000002",
+        "description": "SINOTRUK 대형 트럭 조향 시스템용 스티어링 실린더 볼 조인트입니다. OEM 번호는 3409033000001 및 3409033000002입니다. 주문 전에 차량 모델, 장착 치수와 조향 실린더 사양을 확인하십시오.",
+        "specs": [
+          { "label": "유형", "value": "스티어링 실린더 볼 조인트" },
+          { "label": "적용", "value": "SINOTRUK 대형 트럭 조향 시스템" },
+          { "label": "OEM / OE", "value": "3409033000001 / 3409033000002" },
+          { "label": "재질", "value": "단조 주철" },
+          { "label": "공급", "value": "OEM / 애프터마켓" }
+        ],
+        "applications": ["SINOTRUK 대형 트럭", "조향 실린더 연결", "OEM 교체 부품"]
+      },
+      "de": {
+        "title": "SINOTRUK Kugelgelenk für Lenkzylinder 3409033000001 / 3409033000002",
+        "description": "Kugelgelenk für den Lenkzylinder von SINOTRUK-Schwerlastkraftwagen. OEM-Referenzen: 3409033000001 und 3409033000002. Bitte Fahrzeugmodell, Befestigungsmaße und Lenkzylinder-Konfiguration vor der Bestellung prüfen.",
+        "specs": [
+          { "label": "Typ", "value": "Kugelgelenk für Lenkzylinder" },
+          { "label": "Anwendung", "value": "Lenksystem von SINOTRUK-Schwerlastkraftwagen" },
+          { "label": "OEM / OE", "value": "3409033000001 / 3409033000002" },
+          { "label": "Material", "value": "Gesenktes Gusseisen" },
+          { "label": "Lieferung", "value": "OEM / Aftermarket" }
+        ],
+        "applications": ["SINOTRUK-Schwerlastkraftwagen", "Verbindung des Lenkzylinders", "OEM-Ersatz"]
+      },
+      "it": {
+        "title": "Snodo sferico del cilindro sterzo SINOTRUK 3409033000001 / 3409033000002",
+        "description": "Snodo sferico del cilindro sterzo per i sistemi di sterzo dei veicoli pesanti SINOTRUK. Riferimenti OEM: 3409033000001 e 3409033000002. Verificare modello del veicolo, dimensioni di montaggio e configurazione del cilindro prima dell'ordine.",
+        "specs": [
+          { "label": "Tipo", "value": "Snodo sferico del cilindro sterzo" },
+          { "label": "Applicazione", "value": "Sistema di sterzo per veicolo pesante SINOTRUK" },
+          { "label": "OEM / OE", "value": "3409033000001 / 3409033000002" },
+          { "label": "Materiale", "value": "Ghisa forgiata" },
+          { "label": "Fornitura", "value": "OEM / aftermarket" }
+        ],
+        "applications": ["Veicoli pesanti SINOTRUK", "Collegamento del cilindro sterzo", "Ricambio OEM"]
+      },
+      "nl": {
+        "title": "Kogelgewricht voor SINOTRUK-stuurcilinder 3409033000001 / 3409033000002",
+        "description": "Kogelgewricht voor de stuurcilinder van zware SINOTRUK-vrachtwagens. OEM-referenties: 3409033000001 en 3409033000002. Controleer voertuigmodel, montageafmetingen en stuurcilinderconfiguratie vóór bestelling.",
+        "specs": [
+          { "label": "Type", "value": "Kogelgewricht voor stuurcilinder" },
+          { "label": "Toepassing", "value": "Stuursysteem van zware SINOTRUK-vrachtwagens" },
+          { "label": "OEM / OE", "value": "3409033000001 / 3409033000002" },
+          { "label": "Materiaal", "value": "Gesmeed gietijzer" },
+          { "label": "Levering", "value": "OEM / aftermarket" }
+        ],
+        "applications": ["Zware SINOTRUK-vrachtwagens", "Aansluiting van de stuurcilinder", "OEM-vervanging"]
+      },
+      "tr": {
+        "title": "SINOTRUK direksiyon silindiri rot başı 3409033000001 / 3409033000002",
+        "description": "SINOTRUK ağır hizmet kamyonlarının direksiyon sistemleri için direksiyon silindiri rot başı. OEM referansları 3409033000001 ve 3409033000002'dir. Siparişten önce araç modelini, montaj ölçülerini ve direksiyon silindiri konfigürasyonunu doğrulayın.",
+        "specs": [
+          { "label": "Tip", "value": "Direksiyon silindiri rot başı" },
+          { "label": "Uygulama", "value": "SINOTRUK ağır hizmet kamyonu direksiyon sistemi" },
+          { "label": "OEM / OE", "value": "3409033000001 / 3409033000002" },
+          { "label": "Malzeme", "value": "Dövme dökme demir" },
+          { "label": "Tedarik", "value": "OEM / satış sonrası" }
+        ],
+        "applications": ["SINOTRUK ağır hizmet kamyonları", "Direksiyon silindiri bağlantısı", "OEM yedek parça"]
+      },
+      "pl": {
+        "title": "Przegub kulowy siłownika układu kierowniczego SINOTRUK 3409033000001 / 3409033000002",
+        "description": "Przegub kulowy siłownika układu kierowniczego do ciężkich samochodów ciężarowych SINOTRUK. Numery OEM: 3409033000001 i 3409033000002. Przed zamówieniem należy potwierdzić model pojazdu, wymiary mocowania i konfigurację siłownika.",
+        "specs": [
+          { "label": "Typ", "value": "Przegub kulowy siłownika układu kierowniczego" },
+          { "label": "Zastosowanie", "value": "Układ kierowniczy ciężarówki SINOTRUK" },
+          { "label": "OEM / OE", "value": "3409033000001 / 3409033000002" },
+          { "label": "Materiał", "value": "Kute żeliwo" },
+          { "label": "Dostawa", "value": "OEM / rynek wtórny" }
+        ],
+        "applications": ["Ciężarówki SINOTRUK", "Połączenie siłownika układu kierowniczego", "Zamiennik OEM"]
+      },
+      "id": {
+        "title": "Ball joint silinder kemudi SINOTRUK 3409033000001 / 3409033000002",
+        "description": "Ball joint silinder kemudi untuk sistem kemudi truk berat SINOTRUK. Referensi OEM: 3409033000001 dan 3409033000002. Pastikan model kendaraan, dimensi pemasangan, dan konfigurasi silinder kemudi sebelum memesan.",
+        "specs": [
+          { "label": "Jenis", "value": "Ball joint silinder kemudi" },
+          { "label": "Aplikasi", "value": "Sistem kemudi truk berat SINOTRUK" },
+          { "label": "OEM / OE", "value": "3409033000001 / 3409033000002" },
+          { "label": "Material", "value": "Besi cor tempa" },
+          { "label": "Pasokan", "value": "OEM / purnajual" }
+        ],
+        "applications": ["Truk berat SINOTRUK", "Sambungan silinder kemudi", "Pengganti OEM"]
+      }
+    }
   }
 ]

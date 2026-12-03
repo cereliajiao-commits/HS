@@ -5,6 +5,7 @@ import { importedProductContent } from './imported-products.content.generated';
 type ProductContentEntry = {
   en: LocalizedProductText;
   zh: LocalizedProductText;
+  localized?: Partial<Record<Language, LocalizedProductText>>;
 };
 
 type TranslatedProductText = LocalizedProductText & {
@@ -812,6 +813,14 @@ export function resolveProductText(productId: string, category: string, lang: La
   if (lang === 'en' || lang === 'zh') {
     return {
       ...canonical,
+      categoryLabel: translateCategoryLabel(category, lang),
+    };
+  }
+
+  const explicit = source.localized?.[lang];
+  if (explicit) {
+    return {
+      ...explicit,
       categoryLabel: translateCategoryLabel(category, lang),
     };
   }

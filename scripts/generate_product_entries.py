@@ -303,6 +303,23 @@ def main() -> None:
         content_lines.append(f"        '{esc(app)}',")
       content_lines.append('      ],')
       content_lines.append('    },')
+    localized = item.get('localized', {})
+    if localized:
+      content_lines.append('    localized: {')
+      for lang, localized_text in localized.items():
+        content_lines.append(f"      {lang}: {{")
+        content_lines.append(f"        title: '{esc(localized_text['title'])}',")
+        content_lines.append(f"        description: '{esc(localized_text['description'])}',")
+        content_lines.append('        specs: [')
+        for spec in localized_text.get('specs', []):
+          content_lines.append(f"          {{ label: '{esc(spec['label'])}', value: '{esc(spec['value'])}' }},")
+        content_lines.append('        ],')
+        content_lines.append('        applications: [')
+        for app in localized_text.get('applications', []):
+          content_lines.append(f"          '{esc(app)}',")
+        content_lines.append('        ],')
+        content_lines.append('      },')
+      content_lines.append('    },')
     content_lines.append('  },')
 
   card_lines.append('] as const;')

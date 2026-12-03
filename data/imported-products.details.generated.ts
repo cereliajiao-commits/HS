@@ -2160,7 +2160,7 @@ export const importedProductDetails = {
     ],
   },
   'new-tie-rod-017': {
-    image: '/images/products/sinotruk-steering-cylinder-ball-joint-3409033000001.webp?v=clean-1',
+    image: '/images/products/sinotruk-steering-cylinder-ball-joint-3409033000001.webp?v=clean-2',
     category: 'Steering Cylinder Ball Joint',
     title: 'SINOTRUK Steering Actuation Cylinder Ball Joint 3409033000001 / 3409033000002',
     description: 'Heavy-duty tie rod assembly for truck steering linkage and front-axle applications.',

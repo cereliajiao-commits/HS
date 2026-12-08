@@ -1775,7 +1775,7 @@ export const importedProductDetails = {
     ],
   },
   'new-shock-absorber-003': {
-    image: '/images/products/sinotruk-811w41722-6022-2-front-shock-absorber.webp',
+    image: '/images/products/sinotruk-811w41722-6022-2-front-shock-absorber-v2.webp',
     category: 'Shock Absorber Assembly',
     title: 'SINOTRUK HOWO / SITRAK C7H T5G TX Front Shock Absorber Assembly 811W41722-6022/2',
     description: 'Heavy-duty rear axle shock absorber assembly for SINOTRUK HOWO truck suspension applications.',

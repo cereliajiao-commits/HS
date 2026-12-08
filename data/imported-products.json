@@ -3579,5 +3579,100 @@
         "applications": ["Mesin truk WEICHAI", "Filtrasi bahan bakar", "Filtrasi oli"]
       }
     }
+  },
+  {
+    "id": "new-air-spring-w013586943-h2b9-251p02",
+    "category": "air-spring",
+    "brand": "others",
+    "image": "/images/products/wabco-w013586943-h2b9-251p02-air-spring.webp",
+    "title": "Air Spring H2B9-251P02 FD200-25-426 W01-358-6943 20F-22B9-250 W013586943",
+    "description": "Heavy-duty rubber air spring for trailer and truck suspension systems. The supplied listing references H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250 and W013586943; confirm mounting dimensions and suspension application before ordering.",
+    "tag": "Air Spring Shock Absorber",
+    "titleEn": "Air Spring H2B9-251P02 FD200-25-426 W01-358-6943 20F-22B9-250 W013586943",
+    "titleZh": "拖车悬架橡胶空气弹簧 H2B9-251P02 FD200-25-426 W01-358-6943 20F-22B9-250 W013586943",
+    "descriptionEn": "Heavy-duty rubber air spring for trailer and truck suspension systems. The supplied listing references H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250 and W013586943; confirm mounting dimensions and suspension application before ordering.",
+    "descriptionZh": "适用于拖车及卡车悬架系统的重型橡胶空气弹簧。提供的商品资料涉及 H2B9-251P02、FD200-25-426、W01-358-6943、20F-22B9-250 和 W013586943；下单前请确认安装尺寸及悬架适配车型。",
+    "categoryLabelEn": "Air Spring Shock Absorber",
+    "categoryLabelZh": "空气弹簧减震器",
+    "localized": {
+      "ru": {
+        "title": "Пневмобаллон H2B9-251P02 FD200-25-426 W01-358-6943 20F-22B9-250 W013586943",
+        "description": "Пневмобаллон из резины для подвески прицепов и грузовиков. В предоставленном объявлении указаны H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250 и W013586943; перед заказом подтвердите размеры крепления и применение.",
+        "specs": [{ "label": "Тип", "value": "Резиновый пневмобаллон" }, { "label": "OEM / OE", "value": "H2B9-251P02 / FD200-25-426 / W01-358-6943 / 20F-22B9-250 / W013586943" }, { "label": "Применение", "value": "Подвеска прицепа и грузовика" }, { "label": "Конструкция", "value": "Двойная пневмокамера" }, { "label": "Поставка", "value": "OEM / замена" }],
+        "applications": ["Подвески прицепов", "Подвески грузовиков", "Замена пневмобаллонов"]
+      },
+      "ar": {
+        "title": "نابض هوائي H2B9-251P02 FD200-25-426 W01-358-6943 20F-22B9-250 W013586943",
+        "description": "نابض هوائي مطاطي للخدمة الشاقة لأنظمة تعليق المقطورات والشاحنات. تذكر القائمة المقدمة H2B9-251P02 وFD200-25-426 وW01-358-6943 و20F-22B9-250 وW013586943؛ يرجى تأكيد أبعاد التثبيت والتطبيق قبل الطلب.",
+        "specs": [{ "label": "النوع", "value": "نابض هوائي مطاطي" }, { "label": "OEM / OE", "value": "H2B9-251P02 / FD200-25-426 / W01-358-6943 / 20F-22B9-250 / W013586943" }, { "label": "التطبيق", "value": "تعليق المقطورات والشاحنات" }, { "label": "التصميم", "value": "غرفتا هواء مزدوجتان" }, { "label": "التوريد", "value": "OEM / بديل" }],
+        "applications": ["تعليق المقطورة", "تعليق الشاحنة", "استبدال النوابض الهوائية"]
+      },
+      "es": {
+        "title": "Muelle neumático H2B9-251P02 FD200-25-426 W01-358-6943 20F-22B9-250 W013586943",
+        "description": "Muelle neumático de caucho para sistemas de suspensión de remolques y camiones. El anuncio proporcionado incluye H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250 y W013586943; confirme las dimensiones de montaje y la aplicación antes de pedir.",
+        "specs": [{ "label": "Tipo", "value": "Muelle neumático de caucho" }, { "label": "OEM / OE", "value": "H2B9-251P02 / FD200-25-426 / W01-358-6943 / 20F-22B9-250 / W013586943" }, { "label": "Aplicación", "value": "Suspensión de remolque y camión" }, { "label": "Diseño", "value": "Doble cámara de aire" }, { "label": "Suministro", "value": "OEM / sustitución" }],
+        "applications": ["Suspensiones de remolque", "Suspensiones de camión", "Sustitución de muelles neumáticos"]
+      },
+      "pt": {
+        "title": "Mola pneumática H2B9-251P02 FD200-25-426 W01-358-6943 20F-22B9-250 W013586943",
+        "description": "Mola pneumática de borracha para sistemas de suspensão de reboques e caminhões. O anúncio fornecido indica H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250 e W013586943; confirme as dimensões de montagem e a aplicação antes do pedido.",
+        "specs": [{ "label": "Tipo", "value": "Mola pneumática de borracha" }, { "label": "OEM / OE", "value": "H2B9-251P02 / FD200-25-426 / W01-358-6943 / 20F-22B9-250 / W013586943" }, { "label": "Aplicação", "value": "Suspensão de reboque e caminhão" }, { "label": "Projeto", "value": "Câmara de ar dupla" }, { "label": "Fornecimento", "value": "OEM / reposição" }],
+        "applications": ["Suspensões de reboques", "Suspensões de caminhões", "Reposição de molas pneumáticas"]
+      },
+      "fr": {
+        "title": "Ressort pneumatique H2B9-251P02 FD200-25-426 W01-358-6943 20F-22B9-250 W013586943",
+        "description": "Ressort pneumatique en caoutchouc pour systèmes de suspension de remorques et de camions. L'annonce fournie indique H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250 et W013586943 ; confirmez les dimensions de montage et l'application avant commande.",
+        "specs": [{ "label": "Type", "value": "Ressort pneumatique en caoutchouc" }, { "label": "OEM / OE", "value": "H2B9-251P02 / FD200-25-426 / W01-358-6943 / 20F-22B9-250 / W013586943" }, { "label": "Application", "value": "Suspension de remorque et de camion" }, { "label": "Conception", "value": "Double chambre pneumatique" }, { "label": "Fourniture", "value": "OEM / remplacement" }],
+        "applications": ["Suspensions de remorques", "Suspensions de camions", "Remplacement de ressorts pneumatiques"]
+      },
+      "ja": {
+        "title": "エアスプリング H2B9-251P02 FD200-25-426 W01-358-6943 20F-22B9-250 W013586943",
+        "description": "トレーラーおよびトラックのサスペンション用ゴム製エアスプリング。提供資料にはH2B9-251P02、FD200-25-426、W01-358-6943、20F-22B9-250、W013586943が記載されています。注文前に取付寸法と適用サスペンションを確認してください。",
+        "specs": [{ "label": "タイプ", "value": "ゴム製エアスプリング" }, { "label": "OEM / OE", "value": "H2B9-251P02 / FD200-25-426 / W01-358-6943 / 20F-22B9-250 / W013586943" }, { "label": "適用", "value": "トレーラー・トラックサスペンション" }, { "label": "構造", "value": "二重エアチャンバー" }, { "label": "供給", "value": "OEM交換" }],
+        "applications": ["トレーラーサスペンション", "トラックサスペンション", "エアスプリング交換"]
+      },
+      "ko": {
+        "title": "에어 스프링 H2B9-251P02 FD200-25-426 W01-358-6943 20F-22B9-250 W013586943",
+        "description": "트레일러 및 트럭 서스펜션 시스템용 고하중 고무 에어 스프링입니다. 제공 자료에는 H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250, W013586943가 표시되어 있으므로 주문 전 장착 치수와 적용 서스펜션을 확인하십시오.",
+        "specs": [{ "label": "유형", "value": "고무 에어 스프링" }, { "label": "OEM / OE", "value": "H2B9-251P02 / FD200-25-426 / W01-358-6943 / 20F-22B9-250 / W013586943" }, { "label": "적용", "value": "트레일러 및 트럭 서스펜션" }, { "label": "구조", "value": "이중 에어 챔버" }, { "label": "공급", "value": "OEM 교체" }],
+        "applications": ["트레일러 서스펜션", "트럭 서스펜션", "에어 스프링 교체"]
+      },
+      "de": {
+        "title": "Luftfeder H2B9-251P02 FD200-25-426 W01-358-6943 20F-22B9-250 W013586943",
+        "description": "Gummi-Luftfeder für die Aufhängung von Anhängern und Lkw. Die bereitgestellte Anzeige nennt H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250 und W013586943; Montageabmessungen und Anwendung vor der Bestellung bestätigen.",
+        "specs": [{ "label": "Typ", "value": "Gummi-Luftfeder" }, { "label": "OEM / OE", "value": "H2B9-251P02 / FD200-25-426 / W01-358-6943 / 20F-22B9-250 / W013586943" }, { "label": "Anwendung", "value": "Anhänger- und Lkw-Aufhängung" }, { "label": "Bauart", "value": "Doppel-Luftkammer" }, { "label": "Lieferung", "value": "OEM-Ersatz" }],
+        "applications": ["Anhängeraufhängungen", "Lkw-Aufhängungen", "Luftfeder-Ersatz"]
+      },
+      "it": {
+        "title": "Molla pneumatica H2B9-251P02 FD200-25-426 W01-358-6943 20F-22B9-250 W013586943",
+        "description": "Molla pneumatica in gomma per sistemi di sospensione di rimorchi e autocarri. L'annuncio fornito indica H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250 e W013586943; verificare dimensioni di montaggio e applicazione prima dell'ordine.",
+        "specs": [{ "label": "Tipo", "value": "Molla pneumatica in gomma" }, { "label": "OEM / OE", "value": "H2B9-251P02 / FD200-25-426 / W01-358-6943 / 20F-22B9-250 / W013586943" }, { "label": "Applicazione", "value": "Sospensione di rimorchio e autocarro" }, { "label": "Struttura", "value": "Doppia camera d'aria" }, { "label": "Fornitura", "value": "Sostituzione OEM" }],
+        "applications": ["Sospensioni per rimorchi", "Sospensioni per autocarri", "Sostituzione molle pneumatiche"]
+      },
+      "nl": {
+        "title": "Luchtveer H2B9-251P02 FD200-25-426 W01-358-6943 20F-22B9-250 W013586943",
+        "description": "Rubberen luchtveer voor veersystemen van trailers en vrachtwagens. De aangeleverde advertentie noemt H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250 en W013586943; controleer montageafmetingen en toepassing vóór bestelling.",
+        "specs": [{ "label": "Type", "value": "Rubberen luchtveer" }, { "label": "OEM / OE", "value": "H2B9-251P02 / FD200-25-426 / W01-358-6943 / 20F-22B9-250 / W013586943" }, { "label": "Toepassing", "value": "Trailer- en vrachtwagenvering" }, { "label": "Constructie", "value": "Dubbele luchtkamer" }, { "label": "Levering", "value": "OEM-vervanging" }],
+        "applications": ["Trailervering", "Vrachtwagenvering", "Vervanging van luchtveren"]
+      },
+      "tr": {
+        "title": "Hava yayı H2B9-251P02 FD200-25-426 W01-358-6943 20F-22B9-250 W013586943",
+        "description": "Römork ve kamyon süspansiyon sistemleri için ağır hizmet tipi kauçuk hava yayı. Sağlanan ilanda H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250 ve W013586943 yer alır; siparişten önce montaj ölçülerini ve uygulamayı doğrulayın.",
+        "specs": [{ "label": "Tip", "value": "Kauçuk hava yayı" }, { "label": "OEM / OE", "value": "H2B9-251P02 / FD200-25-426 / W01-358-6943 / 20F-22B9-250 / W013586943" }, { "label": "Uygulama", "value": "Römork ve kamyon süspansiyonu" }, { "label": "Yapı", "value": "Çift hava haznesi" }, { "label": "Tedarik", "value": "OEM değişimi" }],
+        "applications": ["Römork süspansiyonları", "Kamyon süspansiyonları", "Hava yayı değişimi"]
+      },
+      "pl": {
+        "title": "Sprężyna pneumatyczna H2B9-251P02 FD200-25-426 W01-358-6943 20F-22B9-250 W013586943",
+        "description": "Gumowa sprężyna pneumatyczna do układów zawieszenia przyczep i ciężarówek. Dostarczona oferta podaje H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250 i W013586943; przed zamówieniem potwierdź wymiary montażowe i zastosowanie.",
+        "specs": [{ "label": "Typ", "value": "Gumowa sprężyna pneumatyczna" }, { "label": "OEM / OE", "value": "H2B9-251P02 / FD200-25-426 / W01-358-6943 / 20F-22B9-250 / W013586943" }, { "label": "Zastosowanie", "value": "Zawieszenie przyczepy i ciężarówki" }, { "label": "Konstrukcja", "value": "Podwójna komora powietrzna" }, { "label": "Dostawa", "value": "Zamiennik OEM" }],
+        "applications": ["Zawieszenia przyczep", "Zawieszenia ciężarówek", "Wymiana sprężyn pneumatycznych"]
+      },
+      "id": {
+        "title": "Pegas udara H2B9-251P02 FD200-25-426 W01-358-6943 20F-22B9-250 W013586943",
+        "description": "Pegas udara karet untuk sistem suspensi trailer dan truk. Daftar yang diberikan mencantumkan H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250, dan W013586943; pastikan dimensi pemasangan dan aplikasinya sebelum memesan.",
+        "specs": [{ "label": "Jenis", "value": "Pegas udara karet" }, { "label": "OEM / OE", "value": "H2B9-251P02 / FD200-25-426 / W01-358-6943 / 20F-22B9-250 / W013586943" }, { "label": "Aplikasi", "value": "Suspensi trailer dan truk" }, { "label": "Konstruksi", "value": "Ruang udara ganda" }, { "label": "Pasokan", "value": "Pengganti OEM" }],
+        "applications": ["Suspensi trailer", "Suspensi truk", "Penggantian pegas udara"]
+      }
+    }
   }
 ]

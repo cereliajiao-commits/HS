@@ -2281,4 +2281,21 @@ export const importedProductDetails = {
       'Oil filtration',
     ],
   },
+  'new-air-spring-w013586943-h2b9-251p02': {
+    image: '/images/products/wabco-w013586943-h2b9-251p02-air-spring.webp',
+    category: 'Air Spring Shock Absorber',
+    title: 'Air Spring H2B9-251P02 FD200-25-426 W01-358-6943 20F-22B9-250 W013586943',
+    description: 'Heavy-duty air spring shock absorber for SINOTRUK SITRAK truck suspension and cab support applications.',
+    specs: [
+      { label: 'Type', value: 'Air spring shock absorber' },
+      { label: 'Application', value: 'Truck suspension and cab support' },
+      { label: 'Platform', value: 'SINOTRUK SITRAK' },
+      { label: 'Supply', value: 'OEM / aftermarket' },
+    ],
+    applications: [
+      'SINOTRUK SITRAK trucks',
+      'Truck suspension systems',
+      'Cab support replacement',
+    ],
+  },
 } as const;

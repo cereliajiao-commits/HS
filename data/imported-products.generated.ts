@@ -1187,4 +1187,13 @@ export const importedProductCards = [
     tag: 'Engine Filter',
     title: 'WEICHAI Fuel / Oil Filter 1000424916A 1000442956A 1000424655A',
   },
+  {
+    id: 'new-air-spring-w013586943-h2b9-251p02',
+    category: 'air-spring',
+    brand: 'others',
+    image: '/images/products/wabco-w013586943-h2b9-251p02-air-spring.webp',
+    description: 'Heavy-duty rubber air spring for trailer and truck suspension systems. The supplied listing references H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250 and W013586943; confirm mounting dimensions and suspension application before ordering.',
+    tag: 'Air Spring Shock Absorber',
+    title: 'Air Spring H2B9-251P02 FD200-25-426 W01-358-6943 20F-22B9-250 W013586943',
+  },
 ] as const;

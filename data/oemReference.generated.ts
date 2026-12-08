@@ -1479,4 +1479,13 @@ export const oemReferences: Record<string, OemReference> = {
     note: 'Product image and listing screenshot supplied by the user. The listing shows fuel/oil filter references 1000424916A, 1000442956A and 1000424655A; confirm filter type and engine application before ordering.',
   },
 
+  'new-air-spring-w013586943-h2b9-251p02': {
+    productId: 'new-air-spring-w013586943-h2b9-251p02',
+    oemNumbers: ['H2B9-251P02', 'FD200-25-426', 'W01-358-6943', '20F-22B9-250', 'W013586943'],
+    vehicleApplication: 'Trailer and heavy-duty truck suspension air spring replacement applications',
+    confidence: '用户提供',
+    sourceUrl: '',
+    note: 'Product image and listing screenshot supplied by the user. The listing references H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250 and W013586943; confirm mounting dimensions and suspension application before ordering.',
+  },
+
 };

@@ -1152,7 +1152,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SINOTRUK HOWO T7H, SITRAK C7H/C9H, TX, G7S heavy-duty trucks',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Three product images and catalog screenshot supplied by the user.',
+    note: 'Four product images and catalog screenshot supplied by the user.',
   },
 
   'new-torque-rod-002': {

@@ -1620,6 +1620,7 @@ export const importedProductDetails = {
       '/images/products/howo-az9231320271-differential.webp',
       '/images/products/imported-differential-assembly-001-view2.webp',
       '/images/products/imported-differential-assembly-001-view3.webp',
+      '/images/products/howo-az9231320271-differential-view4.webp',
     ],
     category: 'Differential Assembly',
     title: 'HOWO AZ9231320271 Differential Assembly',

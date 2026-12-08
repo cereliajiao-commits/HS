@@ -1142,4 +1142,13 @@ export const importedProductCards = [
     tag: 'Tie Rod End',
     title: 'Dongfeng EQ153 Tie Rod End / Drag Link End 3303N-059 / 3303N-060',
   },
+  {
+    id: 'new-differential-shacman-f81-35100-659302',
+    category: 'differential',
+    brand: 'shaanxi',
+    image: '/images/products/shacman-f81-35100-659302-differential-assembly.webp',
+    description: 'Differential assembly for SHACMAN heavy-duty truck axle and drivetrain applications, OEM reference F81.35100.659302.',
+    tag: 'Differential Assembly',
+    title: 'SHACMAN F81.35100.659302 Differential Assembly',
+  },
 ] as const;

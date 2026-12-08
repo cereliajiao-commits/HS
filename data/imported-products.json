@@ -2869,5 +2869,178 @@
         "applications": ["Truk Dongfeng EQ153", "Penggantian komponen kemudi", "Pasokan OEM / purnajual"]
       }
     }
+  },
+  {
+    "id": "new-differential-shacman-f81-35100-659302",
+    "category": "differential",
+    "brand": "shaanxi",
+    "image": "/images/products/shacman-f81-35100-659302-differential-assembly.webp",
+    "title": "SHACMAN F81.35100.659302 Differential Assembly",
+    "description": "Differential assembly for SHACMAN heavy-duty truck axle and drivetrain applications, OEM reference F81.35100.659302.",
+    "tag": "Differential Assembly",
+    "titleEn": "SHACMAN F81.35100.659302 Differential Assembly",
+    "titleZh": "SHACMAN F81.35100.659302 差速器总成",
+    "descriptionEn": "Differential assembly for SHACMAN heavy-duty truck axle and drivetrain applications, OEM reference F81.35100.659302. Confirm axle type, gear ratio and spline dimensions before ordering.",
+    "descriptionZh": "适用于 SHACMAN 重卡车桥和传动系统的差速器总成，OEM号为 F81.35100.659302。下单前请核对桥型、速比和花键尺寸。",
+    "categoryLabelEn": "Differential Assembly",
+    "categoryLabelZh": "差速器总成",
+    "localized": {
+      "ru": {
+        "title": "Дифференциал SHACMAN F81.35100.659302",
+        "description": "Дифференциал для мостов и трансмиссии тяжелых грузовиков SHACMAN, номер OEM F81.35100.659302. Перед заказом проверьте тип моста, передаточное число и размеры шлицов.",
+        "specs": [
+          { "label": "Тип", "value": "Дифференциал в сборе" },
+          { "label": "Применение", "value": "Мост и трансмиссия тяжелого грузовика SHACMAN" },
+          { "label": "OEM / OE", "value": "F81.35100.659302" },
+          { "label": "Бренд", "value": "SHACMAN" },
+          { "label": "Поставка", "value": "OEM / вторичный рынок" }
+        ],
+        "applications": ["Тяжелые грузовики SHACMAN", "Дифференциал ведущего моста", "Замена OEM / поставка aftermarket"]
+      },
+      "ar": {
+        "title": "مجموعة تروس تفاضلية SHACMAN F81.35100.659302",
+        "description": "مجموعة تروس تفاضلية لمحاور وأنظمة نقل الحركة في شاحنات SHACMAN الثقيلة، برقم OEM ‏F81.35100.659302. يرجى تأكيد نوع المحور ونسبة التروس وأبعاد التخديد قبل الطلب.",
+        "specs": [
+          { "label": "النوع", "value": "مجموعة تروس تفاضلية" },
+          { "label": "التطبيق", "value": "محور ونظام نقل حركة لشاحنة SHACMAN ثقيلة" },
+          { "label": "OEM / OE", "value": "F81.35100.659302" },
+          { "label": "العلامة التجارية", "value": "SHACMAN" },
+          { "label": "التوريد", "value": "OEM / سوق ما بعد البيع" }
+        ],
+        "applications": ["شاحنات SHACMAN الثقيلة", "محاور الدفع التفاضلية", "استبدال OEM / توريد ما بعد البيع"]
+      },
+      "es": {
+        "title": "Diferencial SHACMAN F81.35100.659302",
+        "description": "Conjunto diferencial para ejes y transmisiones de camiones pesados SHACMAN, referencia OEM F81.35100.659302. Confirme el tipo de eje, la relación de transmisión y las dimensiones de los estriados antes de pedir.",
+        "specs": [
+          { "label": "Tipo", "value": "Conjunto diferencial" },
+          { "label": "Aplicación", "value": "Eje y transmisión de camión pesado SHACMAN" },
+          { "label": "OEM / OE", "value": "F81.35100.659302" },
+          { "label": "Marca", "value": "SHACMAN" },
+          { "label": "Suministro", "value": "OEM / posventa" }
+        ],
+        "applications": ["Camiones pesados SHACMAN", "Diferencial del eje motriz", "Sustitución OEM / suministro posventa"]
+      },
+      "pt": {
+        "title": "Diferencial SHACMAN F81.35100.659302",
+        "description": "Conjunto do diferencial para eixos e transmissões de caminhões pesados SHACMAN, referência OEM F81.35100.659302. Confirme o tipo de eixo, a relação de transmissão e as dimensões das estrias antes do pedido.",
+        "specs": [
+          { "label": "Tipo", "value": "Conjunto do diferencial" },
+          { "label": "Aplicação", "value": "Eixo e transmissão de caminhão pesado SHACMAN" },
+          { "label": "OEM / OE", "value": "F81.35100.659302" },
+          { "label": "Marca", "value": "SHACMAN" },
+          { "label": "Fornecimento", "value": "OEM / reposição" }
+        ],
+        "applications": ["Caminhões pesados SHACMAN", "Diferencial do eixo de tração", "Reposição OEM / fornecimento aftermarket"]
+      },
+      "fr": {
+        "title": "Différentiel SHACMAN F81.35100.659302",
+        "description": "Ensemble différentiel pour les ponts et transmissions des poids lourds SHACMAN, référence OEM F81.35100.659302. Vérifiez le type de pont, le rapport de transmission et les dimensions des cannelures avant commande.",
+        "specs": [
+          { "label": "Type", "value": "Ensemble différentiel" },
+          { "label": "Application", "value": "Pont et transmission de poids lourd SHACMAN" },
+          { "label": "OEM / OE", "value": "F81.35100.659302" },
+          { "label": "Marque", "value": "SHACMAN" },
+          { "label": "Fourniture", "value": "OEM / rechange adaptable" }
+        ],
+        "applications": ["Poids lourds SHACMAN", "Différentiel de pont moteur", "Remplacement OEM / fourniture aftermarket"]
+      },
+      "ja": {
+        "title": "SHACMAN F81.35100.659302 デファレンシャルアセンブリ",
+        "description": "SHACMAN大型トラックのアクスルおよび駆動系用デファレンシャルアセンブリ。OEM番号はF81.35100.659302です。注文前にアクスル形式、ギヤ比、スプライン寸法を確認してください。",
+        "specs": [
+          { "label": "タイプ", "value": "デファレンシャルアセンブリ" },
+          { "label": "用途", "value": "SHACMAN大型トラックのアクスル・駆動系" },
+          { "label": "OEM / OE", "value": "F81.35100.659302" },
+          { "label": "ブランド", "value": "SHACMAN" },
+          { "label": "供給", "value": "OEM / 補修品" }
+        ],
+        "applications": ["SHACMAN大型トラック", "駆動アクスル用デファレンシャル", "OEM交換 / アフターマーケット供給"]
+      },
+      "ko": {
+        "title": "SHACMAN F81.35100.659302 디퍼렌셜 어셈블리",
+        "description": "SHACMAN 대형 트럭 차축 및 구동계용 디퍼렌셜 어셈블리입니다. OEM 번호는 F81.35100.659302입니다. 주문 전에 차축 형식, 기어비와 스플라인 치수를 확인하십시오.",
+        "specs": [
+          { "label": "유형", "value": "디퍼렌셜 어셈블리" },
+          { "label": "적용", "value": "SHACMAN 대형 트럭 차축 및 구동계" },
+          { "label": "OEM / OE", "value": "F81.35100.659302" },
+          { "label": "브랜드", "value": "SHACMAN" },
+          { "label": "공급", "value": "OEM / 애프터마켓 교체품" }
+        ],
+        "applications": ["SHACMAN 대형 트럭", "구동 차축 디퍼렌셜", "OEM 교체 / 애프터마켓 공급"]
+      },
+      "de": {
+        "title": "Differenzial für SHACMAN F81.35100.659302",
+        "description": "Differenzialbaugruppe für Achsen und Antriebsstränge schwerer SHACMAN-Lkw, OEM-Referenz F81.35100.659302. Bitte vor der Bestellung Achstyp, Übersetzung und Verzahnungsmaße prüfen.",
+        "specs": [
+          { "label": "Typ", "value": "Differenzialbaugruppe" },
+          { "label": "Anwendung", "value": "Achse und Antriebsstrang eines schweren SHACMAN-Lkw" },
+          { "label": "OEM / OE", "value": "F81.35100.659302" },
+          { "label": "Marke", "value": "SHACMAN" },
+          { "label": "Lieferung", "value": "OEM / Aftermarket-Ersatz" }
+        ],
+        "applications": ["Schwere SHACMAN-Lkw", "Differenzial der Antriebsachse", "OEM-Ersatz / Aftermarket-Lieferung"]
+      },
+      "it": {
+        "title": "Differenziale SHACMAN F81.35100.659302",
+        "description": "Gruppo differenziale per assali e trasmissioni di autocarri pesanti SHACMAN, riferimento OEM F81.35100.659302. Verificare tipo di assale, rapporto e dimensioni delle scanalature prima dell'ordine.",
+        "specs": [
+          { "label": "Tipo", "value": "Gruppo differenziale" },
+          { "label": "Applicazione", "value": "Assale e trasmissione di autocarro pesante SHACMAN" },
+          { "label": "OEM / OE", "value": "F81.35100.659302" },
+          { "label": "Marca", "value": "SHACMAN" },
+          { "label": "Fornitura", "value": "OEM / ricambio aftermarket" }
+        ],
+        "applications": ["Autocarri pesanti SHACMAN", "Differenziale dell'assale motore", "Sostituzione OEM / fornitura aftermarket"]
+      },
+      "nl": {
+        "title": "Differentieel SHACMAN F81.35100.659302",
+        "description": "Differentieel voor assen en aandrijflijnen van zware SHACMAN-vrachtwagens, OEM-referentie F81.35100.659302. Controleer vóór bestelling het astype, de overbrengingsverhouding en de vertandingsmaten.",
+        "specs": [
+          { "label": "Type", "value": "Differentieeleenheid" },
+          { "label": "Toepassing", "value": "As en aandrijflijn van zware SHACMAN-vrachtwagen" },
+          { "label": "OEM / OE", "value": "F81.35100.659302" },
+          { "label": "Merk", "value": "SHACMAN" },
+          { "label": "Levering", "value": "OEM / aftermarket-vervanging" }
+        ],
+        "applications": ["Zware SHACMAN-vrachtwagens", "Differentieel van aangedreven as", "OEM-vervanging / aftermarket-levering"]
+      },
+      "tr": {
+        "title": "SHACMAN F81.35100.659302 diferansiyel grubu",
+        "description": "Ağır hizmet SHACMAN kamyonlarının aks ve aktarma organları için diferansiyel grubu, OEM referansı F81.35100.659302. Siparişten önce aks tipini, dişli oranını ve kanallı mil ölçülerini doğrulayın.",
+        "specs": [
+          { "label": "Tip", "value": "Diferansiyel grubu" },
+          { "label": "Uygulama", "value": "SHACMAN ağır hizmet kamyonu aksı ve aktarma sistemi" },
+          { "label": "OEM / OE", "value": "F81.35100.659302" },
+          { "label": "Marka", "value": "SHACMAN" },
+          { "label": "Tedarik", "value": "OEM / satış sonrası yedek" }
+        ],
+        "applications": ["SHACMAN ağır hizmet kamyonları", "Tahrik aksı diferansiyeli", "OEM değişim / satış sonrası tedarik"]
+      },
+      "pl": {
+        "title": "Mechanizm różnicowy SHACMAN F81.35100.659302",
+        "description": "Kompletny mechanizm różnicowy do osi i układów napędowych ciężkich samochodów ciężarowych SHACMAN, numer OEM F81.35100.659302. Przed zamówieniem potwierdź typ osi, przełożenie i wymiary wielowypustu.",
+        "specs": [
+          { "label": "Typ", "value": "Mechanizm różnicowy w komplecie" },
+          { "label": "Zastosowanie", "value": "Oś i układ napędowy ciężarówki SHACMAN" },
+          { "label": "OEM / OE", "value": "F81.35100.659302" },
+          { "label": "Marka", "value": "SHACMAN" },
+          { "label": "Dostawa", "value": "OEM / zamiennik aftermarket" }
+        ],
+        "applications": ["Ciężkie ciężarówki SHACMAN", "Mechanizm różnicowy osi napędowej", "Wymiana OEM / dostawa aftermarket"]
+      },
+      "id": {
+        "title": "Rakitan diferensial SHACMAN F81.35100.659302",
+        "description": "Rakitan diferensial untuk gandar dan drivetrain truk berat SHACMAN, referensi OEM F81.35100.659302. Pastikan tipe gandar, rasio gigi, dan ukuran spline sebelum memesan.",
+        "specs": [
+          { "label": "Jenis", "value": "Rakitan diferensial" },
+          { "label": "Aplikasi", "value": "Gandar dan drivetrain truk berat SHACMAN" },
+          { "label": "OEM / OE", "value": "F81.35100.659302" },
+          { "label": "Merek", "value": "SHACMAN" },
+          { "label": "Pasokan", "value": "OEM / pengganti purnajual" }
+        ],
+        "applications": ["Truk berat SHACMAN", "Diferensial gandar penggerak", "Penggantian OEM / pasokan aftermarket"]
+      }
+    }
   }
 ]

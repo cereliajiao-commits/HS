@@ -1434,4 +1434,13 @@ export const oemReferences: Record<string, OemReference> = {
     note: 'Product photos and OE references supplied by the user; public catalog listing used to cross-reference the Dongfeng EQ153 tie-rod-end application. Confirm left/right position, thread and mounting dimensions before ordering.',
   },
 
+  'new-differential-shacman-f81-35100-659302': {
+    productId: 'new-differential-shacman-f81-35100-659302',
+    oemNumbers: ['F81.35100.659302'],
+    vehicleApplication: 'SHACMAN heavy-duty truck axle and drivetrain differential assembly',
+    confidence: '用户提供',
+    sourceUrl: '',
+    note: 'Product image and listing screenshot supplied by the user. Confirm axle type, gear ratio and spline dimensions before ordering.',
+  },
+
 };

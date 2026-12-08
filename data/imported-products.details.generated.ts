@@ -2195,4 +2195,21 @@ export const importedProductDetails = {
       'OEM / aftermarket supply',
     ],
   },
+  'new-differential-shacman-f81-35100-659302': {
+    image: '/images/products/shacman-f81-35100-659302-differential-assembly.webp',
+    category: 'Differential Assembly',
+    title: 'SHACMAN F81.35100.659302 Differential Assembly',
+    description: 'Differential assembly for heavy-duty truck drivetrain and axle applications.',
+    specs: [
+      { label: 'Type', value: 'Differential assembly' },
+      { label: 'Application', value: 'Truck drivetrain and axles' },
+      { label: 'Platform', value: 'HOWO heavy-duty trucks' },
+      { label: 'Supply', value: 'OEM / aftermarket' },
+    ],
+    applications: [
+      'HOWO trucks',
+      'Truck drivetrain and axles',
+      'Differential replacement',
+    ],
+  },
 } as const;

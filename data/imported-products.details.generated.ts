@@ -1620,7 +1620,7 @@ export const importedProductDetails = {
       '/images/products/howo-az9231320271-differential.webp',
       '/images/products/imported-differential-assembly-001-view2.webp',
       '/images/products/imported-differential-assembly-001-view3.webp',
-      '/images/products/howo-az9231320271-differential-view4.webp',
+      '/images/products/howo-az9231320271-differential-view5.webp',
     ],
     category: 'Differential Assembly',
     title: 'HOWO AZ9231320271 Differential Assembly',
@@ -2214,7 +2214,7 @@ export const importedProductDetails = {
     ],
   },
   'new-clutch-shacman-dz93189160307': {
-    image: '/images/products/shacman-dz93189160307-clutch-disc-v2.webp',
+    image: '/images/products/shacman-dz93189160307-clutch-disc-v6.webp',
     category: 'Clutch Disc',
     title: 'SHACMAN DZ93189160307 Clutch Disc / Cover Assembly F2000 F3000 X3000',
     description: 'Heavy-duty clutch disc for truck clutch and transmission applications.',
@@ -2231,7 +2231,7 @@ export const importedProductDetails = {
     ],
   },
   'new-steering-gear-howo-1425334033002': {
-    image: '/images/products/howo-1425334033002-power-steering-gear.webp',
+    image: '/images/products/howo-1425334033002-power-steering-gear-v5.webp',
     category: 'Power Steering Gear',
     title: 'BOSHI 1425334033002 8098 HOWO Power Steering Gear',
     description: 'Power steering gear for HOWO heavy-duty truck steering systems and replacement applications.',
@@ -2245,6 +2245,23 @@ export const importedProductDetails = {
       'HOWO heavy-duty trucks',
       'Truck steering systems',
       'OEM replacement',
+    ],
+  },
+  'new-steering-knuckle-howo-wg4095415002': {
+    image: '/images/products/howo-wg4095415002-steering-knuckle-pin-bushing-kit-v3.webp',
+    category: 'Steering Knuckle',
+    title: 'HOWO WG4095415002 / WG4071415005 Steering Knuckle King Pin Bushing Kit for 371',
+    description: 'Durable steering knuckle engineered for stable steering transfer and long service life in heavy-duty vehicles.',
+    specs: [
+      { label: 'Type', value: 'Steering knuckle' },
+      { label: 'Application', value: 'Heavy-duty truck' },
+      { label: 'Material', value: 'Forged steel' },
+      { label: 'Supply', value: 'OEM / aftermarket' },
+    ],
+    applications: [
+      'Truck axle assemblies',
+      'Steering linkage replacement',
+      'OEM supply',
     ],
   },
 } as const;

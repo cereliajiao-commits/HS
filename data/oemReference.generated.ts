@@ -1461,4 +1461,13 @@ export const oemReferences: Record<string, OemReference> = {
     note: 'Product image and listing screenshot supplied by the user. The screenshot shows brand ZHONGLE and size 110 × 150 × 90; confirm mounting and shaft dimensions before ordering.',
   },
 
+  'new-steering-knuckle-howo-wg4095415002': {
+    productId: 'new-steering-knuckle-howo-wg4095415002',
+    oemNumbers: ['WG4095415002', 'WG4071415005'],
+    vehicleApplication: 'SINOTRUK HOWO 371 steering knuckle king pin and bushing repair kit',
+    confidence: '用户提供',
+    sourceUrl: '',
+    note: 'The supplied listing title and label show WG4095415002, while the core-attribute screenshot shows WG4071415005. Confirm the correct OEM reference, dimensions and kit contents before ordering.',
+  },
+
 };

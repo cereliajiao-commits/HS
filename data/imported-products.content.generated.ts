@@ -5235,4 +5235,233 @@ export const importedProductContent = {
       },
     },
   },
+  'new-steering-knuckle-howo-wg4095415002': {
+    en: {
+      title: 'HOWO WG4095415002 / WG4071415005 Steering Knuckle King Pin Bushing Kit for 371',
+      description: 'Durable steering knuckle engineered for stable steering transfer and long service life in heavy-duty vehicles.',
+      specs: [
+        { label: 'Type', value: 'Steering knuckle' },
+        { label: 'Application', value: 'Heavy-duty truck' },
+        { label: 'Material', value: 'Forged steel' },
+        { label: 'Supply', value: 'OEM / aftermarket' },
+      ],
+      applications: [
+        'Truck axle assemblies',
+        'Steering linkage replacement',
+        'OEM supply',
+      ],
+    },
+    zh: {
+      title: '中国重汽豪沃371 WG4095415002 / WG4071415005 转向节销套件',
+      description: '耐用型羊角，专为重型车辆稳定转向传递和长寿命使用而设计。',
+      specs: [
+        { label: '类型', value: '羊角' },
+        { label: '适用', value: '重型卡车' },
+        { label: '材质', value: '锻造钢' },
+        { label: '供货', value: 'OEM / 售后市场' },
+      ],
+      applications: [
+        '卡车车桥总成',
+        'Steering linkage replacement',
+        'OEM 供货',
+      ],
+    },
+    localized: {
+      ru: {
+        title: 'Комплект шкворня и втулок HOWO WG4095415002 / WG4071415005 для 371',
+        description: 'Ремонтный комплект шкворня и втулок поворотного кулака для грузовиков SINOTRUK HOWO 371. В материалах указаны два номера OEM: WG4095415002 и WG4071415005; перед заказом подтвердите правильный номер и состав комплекта.',
+        specs: [
+          { label: 'Тип', value: 'Комплект шкворня и втулок' },
+          { label: 'OEM / OE', value: 'WG4095415002 / WG4071415005' },
+          { label: 'Платформа', value: 'SINOTRUK HOWO 371' },
+          { label: 'Применение', value: 'Поворотный кулак грузовика' },
+        ],
+        applications: [
+          'SINOTRUK HOWO 371',
+          'Рулевой поворотный кулак',
+          'Ремонт OEM / замена',
+        ],
+      },
+      ar: {
+        title: 'طقم مسمار مفصل التوجيه والجلب HOWO WG4095415002 / WG4071415005 للطراز 371',
+        description: 'طقم إصلاح لمسمار مفصل التوجيه والجلب لشاحنات SINOTRUK HOWO 371. تعرض المواد رقمي OEM مختلفين WG4095415002 وWG4071415005؛ يرجى تأكيد الرقم الصحيح ومحتويات الطقم قبل الطلب.',
+        specs: [
+          { label: 'النوع', value: 'طقم مسمار وجلب مفصل التوجيه' },
+          { label: 'OEM / OE', value: 'WG4095415002 / WG4071415005' },
+          { label: 'المنصة', value: 'SINOTRUK HOWO 371' },
+          { label: 'التطبيق', value: 'مفصل توجيه الشاحنة' },
+        ],
+        applications: [
+          'SINOTRUK HOWO 371',
+          'مفصل التوجيه',
+          'إصلاح واستبدال OEM',
+        ],
+      },
+      es: {
+        title: 'Kit de pasador y casquillos de mangueta HOWO WG4095415002 / WG4071415005 para 371',
+        description: 'Kit de reparación del pasador y casquillos de la mangueta para camiones SINOTRUK HOWO 371. Los materiales muestran dos referencias OEM, WG4095415002 y WG4071415005; confirme el número y el contenido antes de pedir.',
+        specs: [
+          { label: 'Tipo', value: 'Kit de pasador y casquillos de mangueta' },
+          { label: 'OEM / OE', value: 'WG4095415002 / WG4071415005' },
+          { label: 'Plataforma', value: 'SINOTRUK HOWO 371' },
+          { label: 'Aplicación', value: 'Mangueta de camión' },
+        ],
+        applications: [
+          'SINOTRUK HOWO 371',
+          'Mangueta de dirección',
+          'Reparación y sustitución OEM',
+        ],
+      },
+      pt: {
+        title: 'Kit de pino mestre e buchas da manga HOWO WG4095415002 / WG4071415005 para 371',
+        description: 'Kit de reparo do pino mestre e buchas da manga de eixo para caminhões SINOTRUK HOWO 371. Os materiais indicam duas referências OEM, WG4095415002 e WG4071415005; confirme o número e o conteúdo antes do pedido.',
+        specs: [
+          { label: 'Tipo', value: 'Kit de pino mestre e buchas' },
+          { label: 'OEM / OE', value: 'WG4095415002 / WG4071415005' },
+          { label: 'Plataforma', value: 'SINOTRUK HOWO 371' },
+          { label: 'Aplicação', value: 'Manga de eixo do caminhão' },
+        ],
+        applications: [
+          'SINOTRUK HOWO 371',
+          'Manga de direção',
+          'Reparo e substituição OEM',
+        ],
+      },
+      fr: {
+        title: 'Kit de pivot et bagues de fusée HOWO WG4095415002 / WG4071415005 pour 371',
+        description: 'Kit de réparation du pivot et des bagues de fusée pour camions SINOTRUK HOWO 371. Les éléments fournis indiquent deux références OEM, WG4095415002 et WG4071415005 ; confirmez le numéro et le contenu avant commande.',
+        specs: [
+          { label: 'Type', value: 'Kit de pivot et bagues de fusée' },
+          { label: 'OEM / OE', value: 'WG4095415002 / WG4071415005' },
+          { label: 'Plateforme', value: 'SINOTRUK HOWO 371' },
+          { label: 'Application', value: 'Fusée de camion' },
+        ],
+        applications: [
+          'SINOTRUK HOWO 371',
+          'Fusée de direction',
+          'Réparation et remplacement OEM',
+        ],
+      },
+      ja: {
+        title: 'HOWO WG4095415002 / WG4071415005 371用ステアリングナックルキングピンブッシュキット',
+        description: 'SINOTRUK HOWO 371トラック用のステアリングナックルキングピン・ブッシュ修理キット。提供資料にはWG4095415002とWG4071415005の2つのOEM番号があるため、注文前に正しい番号とキット内容を確認してください。',
+        specs: [
+          { label: 'タイプ', value: 'キングピン・ブッシュキット' },
+          { label: 'OEM / OE', value: 'WG4095415002 / WG4071415005' },
+          { label: 'プラットフォーム', value: 'SINOTRUK HOWO 371' },
+          { label: '適用', value: 'トラックステアリングナックル' },
+        ],
+        applications: [
+          'SINOTRUK HOWO 371',
+          'ステアリングナックル',
+          'OEM修理・交換',
+        ],
+      },
+      ko: {
+        title: 'HOWO WG4095415002 / WG4071415005 371용 스티어링 너클 킹핀 부싱 키트',
+        description: 'SINOTRUK HOWO 371 트럭용 스티어링 너클 킹핀 및 부싱 수리 키트입니다. 제공 자료에 WG4095415002와 WG4071415005 두 OEM 번호가 표시되어 있으므로 주문 전 정확한 번호와 구성품을 확인하십시오.',
+        specs: [
+          { label: '유형', value: '킹핀 및 부싱 키트' },
+          { label: 'OEM / OE', value: 'WG4095415002 / WG4071415005' },
+          { label: '플랫폼', value: 'SINOTRUK HOWO 371' },
+          { label: '적용', value: '트럭 스티어링 너클' },
+        ],
+        applications: [
+          'SINOTRUK HOWO 371',
+          '스티어링 너클',
+          'OEM 수리 및 교체',
+        ],
+      },
+      de: {
+        title: 'Achsschenkel-Kingpin-Buchsenkit HOWO WG4095415002 / WG4071415005 für 371',
+        description: 'Reparatursatz für Achsschenkelbolzen und Buchsen an SINOTRUK HOWO 371-Lkw. Die bereitgestellten Angaben nennen zwei OEM-Referenzen, WG4095415002 und WG4071415005; bitte Nummer und Satzinhalt vor der Bestellung bestätigen.',
+        specs: [
+          { label: 'Typ', value: 'Kingpin- und Buchsenkit' },
+          { label: 'OEM / OE', value: 'WG4095415002 / WG4071415005' },
+          { label: 'Plattform', value: 'SINOTRUK HOWO 371' },
+          { label: 'Anwendung', value: 'Lkw-Achsschenkel' },
+        ],
+        applications: [
+          'SINOTRUK HOWO 371',
+          'Lenk-Achsschenkel',
+          'OEM-Reparatur und Ersatz',
+        ],
+      },
+      it: {
+        title: 'Kit per perno fuso e boccole HOWO WG4095415002 / WG4071415005 per 371',
+        description: 'Kit di riparazione per perno fuso e boccole del fuso a snodo per camion SINOTRUK HOWO 371. I materiali forniti indicano due riferimenti OEM, WG4095415002 e WG4071415005; confermare numero e contenuto prima dell\'ordine.',
+        specs: [
+          { label: 'Tipo', value: 'Kit per perno fuso e boccole' },
+          { label: 'OEM / OE', value: 'WG4095415002 / WG4071415005' },
+          { label: 'Piattaforma', value: 'SINOTRUK HOWO 371' },
+          { label: 'Applicazione', value: 'Fuso a snodo del camion' },
+        ],
+        applications: [
+          'SINOTRUK HOWO 371',
+          'Fuso dello sterzo',
+          'Riparazione e sostituzione OEM',
+        ],
+      },
+      nl: {
+        title: 'Stuurknokkel-kingpin-bussenkit HOWO WG4095415002 / WG4071415005 voor 371',
+        description: 'Reparatieset voor kingpin en bussen van de stuurknokkel voor SINOTRUK HOWO 371-vrachtwagens. De aangeleverde gegevens noemen twee OEM-referenties, WG4095415002 en WG4071415005; bevestig nummer en inhoud vóór bestelling.',
+        specs: [
+          { label: 'Type', value: 'Kingpin- en bussenkit' },
+          { label: 'OEM / OE', value: 'WG4095415002 / WG4071415005' },
+          { label: 'Platform', value: 'SINOTRUK HOWO 371' },
+          { label: 'Toepassing', value: 'Stuurknokkel van vrachtwagen' },
+        ],
+        applications: [
+          'SINOTRUK HOWO 371',
+          'Stuurknokkel',
+          'OEM-reparatie en vervanging',
+        ],
+      },
+      tr: {
+        title: 'HOWO WG4095415002 / WG4071415005 371 direksiyon mafsalı king pin burç kiti',
+        description: 'SINOTRUK HOWO 371 kamyonları için direksiyon mafsalı king pin ve burç onarım kiti. Sağlanan bilgilerde WG4095415002 ve WG4071415005 olmak üzere iki OEM referansı bulunur; siparişten önce numarayı ve kit içeriğini doğrulayın.',
+        specs: [
+          { label: 'Tip', value: 'King pin ve burç kiti' },
+          { label: 'OEM / OE', value: 'WG4095415002 / WG4071415005' },
+          { label: 'Platform', value: 'SINOTRUK HOWO 371' },
+          { label: 'Uygulama', value: 'Kamyon direksiyon mafsalı' },
+        ],
+        applications: [
+          'SINOTRUK HOWO 371',
+          'Direksiyon mafsalı',
+          'OEM onarım ve değişim',
+        ],
+      },
+      pl: {
+        title: 'Zestaw sworznia i tulei zwrotnicy HOWO WG4095415002 / WG4071415005 do 371',
+        description: 'Zestaw naprawczy sworznia i tulei zwrotnicy do ciężarówek SINOTRUK HOWO 371. Dostarczone materiały podają dwa numery OEM, WG4095415002 i WG4071415005; przed zamówieniem potwierdź numer i zawartość zestawu.',
+        specs: [
+          { label: 'Typ', value: 'Zestaw sworznia i tulei' },
+          { label: 'OEM / OE', value: 'WG4095415002 / WG4071415005' },
+          { label: 'Platforma', value: 'SINOTRUK HOWO 371' },
+          { label: 'Zastosowanie', value: 'Zwrotnica ciężarówki' },
+        ],
+        applications: [
+          'SINOTRUK HOWO 371',
+          'Zwrotnica układu kierowniczego',
+          'Naprawa i zamiennik OEM',
+        ],
+      },
+      id: {
+        title: 'Kit king pin dan bushing steering knuckle HOWO WG4095415002 / WG4071415005 untuk 371',
+        description: 'Kit perbaikan king pin dan bushing steering knuckle untuk truk SINOTRUK HOWO 371. Informasi yang diberikan mencantumkan dua referensi OEM, WG4095415002 dan WG4071415005; pastikan nomor dan isi kit sebelum memesan.',
+        specs: [
+          { label: 'Jenis', value: 'Kit king pin dan bushing' },
+          { label: 'OEM / OE', value: 'WG4095415002 / WG4071415005' },
+          { label: 'Platform', value: 'SINOTRUK HOWO 371' },
+          { label: 'Aplikasi', value: 'Steering knuckle truk' },
+        ],
+        applications: [
+          'SINOTRUK HOWO 371',
+          'Steering knuckle',
+          'Perbaikan dan pengganti OEM',
+        ],
+      },
+    },
+  },
 } as const;

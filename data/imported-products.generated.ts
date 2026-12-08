@@ -930,7 +930,7 @@ export const importedProductCards = [
     id: 'new-shock-absorber-003',
     category: 'shock-absorber',
     brand: 'howo',
-    image: '/images/products/sinotruk-811w41722-6022-2-front-shock-absorber-v2.webp',
+    image: '/images/products/sinotruk-811w41722-6022-2-front-shock-absorber-v3.webp',
     description: 'Front shock absorber assembly for SINOTRUK HOWO and SITRAK C7H, T5G, and TX truck suspension applications.',
     tag: 'Shock Absorber Assembly',
     title: 'SINOTRUK HOWO / SITRAK C7H T5G TX Front Shock Absorber Assembly 811W41722-6022/2',

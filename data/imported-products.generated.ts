@@ -1155,7 +1155,7 @@ export const importedProductCards = [
     id: 'new-clutch-shacman-dz93189160307',
     category: 'clutch',
     brand: 'shaanxi',
-    image: '/images/products/shacman-dz93189160307-clutch-disc.webp',
+    image: '/images/products/shacman-dz93189160307-clutch-disc-v2.webp',
     description: 'Clutch disc / cover assembly for SHACMAN F2000, F3000 and X3000 trucks, OEM reference DZ93189160307.',
     tag: 'Clutch Disc',
     title: 'SHACMAN DZ93189160307 Clutch Disc / Cover Assembly F2000 F3000 X3000',

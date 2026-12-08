@@ -2214,7 +2214,7 @@ export const importedProductDetails = {
     ],
   },
   'new-clutch-shacman-dz93189160307': {
-    image: '/images/products/shacman-dz93189160307-clutch-disc.webp',
+    image: '/images/products/shacman-dz93189160307-clutch-disc-v2.webp',
     category: 'Clutch Disc',
     title: 'SHACMAN DZ93189160307 Clutch Disc / Cover Assembly F2000 F3000 X3000',
     description: 'Heavy-duty clutch disc for truck clutch and transmission applications.',

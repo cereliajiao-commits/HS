@@ -88,6 +88,15 @@ CATEGORY_RULES = {
     'specs': [('Type', 'Power steering gear', '类型', '动力转向器'), ('Application', 'HOWO truck steering system', '适用', '豪沃卡车转向系统'), ('Model', '8098', '型号', '8098'), ('Supply', 'OEM / aftermarket', '供货', 'OEM / 售后市场')],
     'applications': ['HOWO heavy-duty trucks', 'Truck steering systems', 'OEM replacement'],
   },
+  'filter': {
+    'tag': 'Engine Filter',
+    'title_en': 'Engine Filter',
+    'title_zh': '发动机滤清器',
+    'desc_en': 'Fuel and oil filter elements for heavy-duty truck engine maintenance and OEM replacement.',
+    'desc_zh': '适用于重型卡车发动机维护和 OEM 替换的燃油及机油滤清器。',
+    'specs': [('Type', 'Fuel / oil filter', '类型', '燃油 / 机油滤清器'), ('Application', 'Heavy-duty truck engine', '适用', '重型卡车发动机'), ('Brand', 'WEICHAI', '品牌', '潍柴'), ('Supply', 'OEM / aftermarket', '供货', 'OEM / 售后市场')],
+    'applications': ['WEICHAI truck engines', 'Fuel filtration', 'Oil filtration'],
+  },
   'steering-knuckle': {
     'tag': 'Steering Knuckle',
     'title_en': 'Truck Steering Knuckle',

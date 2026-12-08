@@ -5464,4 +5464,246 @@ export const importedProductContent = {
       },
     },
   },
+  'new-filter-weichai-1000424655a': {
+    en: {
+      title: 'WEICHAI Fuel / Oil Filter 1000424916A 1000442956A 1000424655A',
+      description: 'Fuel and oil filter elements for heavy-duty truck engine maintenance and OEM replacement.',
+      specs: [
+        { label: 'Type', value: 'Fuel / oil filter' },
+        { label: 'Application', value: 'Heavy-duty truck engine' },
+        { label: 'Brand', value: 'WEICHAI' },
+        { label: 'Supply', value: 'OEM / aftermarket' },
+      ],
+      applications: [
+        'WEICHAI truck engines',
+        'Fuel filtration',
+        'Oil filtration',
+      ],
+    },
+    zh: {
+      title: '潍柴燃油 / 机油滤清器 1000424916A 1000442956A 1000424655A',
+      description: '适用于重型卡车发动机维护和 OEM 替换的燃油及机油滤清器。',
+      specs: [
+        { label: '类型', value: '燃油 / 机油滤清器' },
+        { label: '适用', value: '重型卡车发动机' },
+        { label: '品牌', value: '潍柴' },
+        { label: '供货', value: 'OEM / 售后市场' },
+      ],
+      applications: [
+        'WEICHAI truck engines',
+        'Fuel filtration',
+        'Oil filtration',
+      ],
+    },
+    localized: {
+      ru: {
+        title: 'Топливный / масляный фильтр WEICHAI 1000424916A 1000442956A 1000424655A',
+        description: 'Топливный и масляный фильтр WEICHAI для обслуживания двигателей тяжёлых грузовиков и OEM-замены. В материалах указаны номера 1000424916A, 1000442956A и 1000424655A; перед заказом подтвердите тип фильтра и двигатель.',
+        specs: [
+          { label: 'Тип', value: 'Топливный / масляный фильтр' },
+          { label: 'OEM / OE', value: '1000424916A / 1000442956A / 1000424655A' },
+          { label: 'Бренд', value: 'WEICHAI' },
+          { label: 'Применение', value: 'Двигатель тяжёлого грузовика' },
+          { label: 'Поставка', value: 'OEM-замена' },
+        ],
+        applications: [
+          'Двигатели грузовиков WEICHAI',
+          'Топливная фильтрация',
+          'Масляная фильтрация',
+        ],
+      },
+      ar: {
+        title: 'فلتر وقود / زيت WEICHAI 1000424916A 1000442956A 1000424655A',
+        description: 'عناصر فلتر الوقود والزيت من WEICHAI لصيانة محركات الشاحنات الثقيلة والاستبدال وفق OEM. تشير البيانات المقدمة إلى 1000424916A و1000442956A و1000424655A؛ يرجى تأكيد نوع الفلتر والمحرك قبل الطلب.',
+        specs: [
+          { label: 'النوع', value: 'فلتر وقود / زيت' },
+          { label: 'OEM / OE', value: '1000424916A / 1000442956A / 1000424655A' },
+          { label: 'العلامة', value: 'WEICHAI' },
+          { label: 'التطبيق', value: 'محرك شاحنة ثقيلة' },
+          { label: 'التوريد', value: 'بديل OEM' },
+        ],
+        applications: [
+          'محركات شاحنات WEICHAI',
+          'ترشيح الوقود',
+          'ترشيح الزيت',
+        ],
+      },
+      es: {
+        title: 'Filtro de combustible / aceite WEICHAI 1000424916A 1000442956A 1000424655A',
+        description: 'Elementos de filtro de combustible y aceite WEICHAI para mantenimiento de motores de camiones pesados y sustitución OEM. La información proporcionada incluye 1000424916A, 1000442956A y 1000424655A; confirme el tipo de filtro y el motor antes de pedir.',
+        specs: [
+          { label: 'Tipo', value: 'Filtro de combustible / aceite' },
+          { label: 'OEM / OE', value: '1000424916A / 1000442956A / 1000424655A' },
+          { label: 'Marca', value: 'WEICHAI' },
+          { label: 'Aplicación', value: 'Motor de camión pesado' },
+          { label: 'Suministro', value: 'Sustitución OEM' },
+        ],
+        applications: [
+          'Motores de camiones WEICHAI',
+          'Filtración de combustible',
+          'Filtración de aceite',
+        ],
+      },
+      pt: {
+        title: 'Filtro de combustível / óleo WEICHAI 1000424916A 1000442956A 1000424655A',
+        description: 'Elementos de filtro de combustível e óleo WEICHAI para manutenção de motores de caminhões pesados e reposição OEM. Os dados fornecidos incluem 1000424916A, 1000442956A e 1000424655A; confirme o tipo de filtro e o motor antes do pedido.',
+        specs: [
+          { label: 'Tipo', value: 'Filtro de combustível / óleo' },
+          { label: 'OEM / OE', value: '1000424916A / 1000442956A / 1000424655A' },
+          { label: 'Marca', value: 'WEICHAI' },
+          { label: 'Aplicação', value: 'Motor de caminhão pesado' },
+          { label: 'Fornecimento', value: 'Reposição OEM' },
+        ],
+        applications: [
+          'Motores de caminhões WEICHAI',
+          'Filtragem de combustível',
+          'Filtragem de óleo',
+        ],
+      },
+      fr: {
+        title: 'Filtre à carburant / huile WEICHAI 1000424916A 1000442956A 1000424655A',
+        description: 'Éléments de filtre à carburant et à huile WEICHAI pour l\'entretien des moteurs de poids lourds et le remplacement OEM. Les informations fournies indiquent 1000424916A, 1000442956A et 1000424655A ; confirmez le type de filtre et le moteur avant commande.',
+        specs: [
+          { label: 'Type', value: 'Filtre à carburant / huile' },
+          { label: 'OEM / OE', value: '1000424916A / 1000442956A / 1000424655A' },
+          { label: 'Marque', value: 'WEICHAI' },
+          { label: 'Application', value: 'Moteur de poids lourd' },
+          { label: 'Fourniture', value: 'Remplacement OEM' },
+        ],
+        applications: [
+          'Moteurs de camions WEICHAI',
+          'Filtration du carburant',
+          'Filtration de l\'huile',
+        ],
+      },
+      ja: {
+        title: 'WEICHAI 1000424916A 1000442956A 1000424655A 燃料 / オイルフィルター',
+        description: '大型トラックのエンジン整備およびOEM交換に対応するWEICHAI燃料・オイルフィルター。提供資料には1000424916A、1000442956A、1000424655Aが記載されています。注文前にフィルター種類とエンジンプラットフォームを確認してください。',
+        specs: [
+          { label: 'タイプ', value: '燃料 / オイルフィルター' },
+          { label: 'OEM / OE', value: '1000424916A / 1000442956A / 1000424655A' },
+          { label: 'ブランド', value: 'WEICHAI' },
+          { label: '適用', value: '大型トラックエンジン' },
+          { label: '供給', value: 'OEM交換' },
+        ],
+        applications: [
+          'WEICHAIトラックエンジン',
+          '燃料ろ過',
+          'オイルろ過',
+        ],
+      },
+      ko: {
+        title: 'WEICHAI 1000424916A 1000442956A 1000424655A 연료 / 오일 필터',
+        description: '대형 트럭 엔진 정비 및 OEM 교체용 WEICHAI 연료·오일 필터입니다. 제공 자료에는 1000424916A, 1000442956A, 1000424655A가 표시되어 있으므로 주문 전 필터 종류와 엔진 플랫폼을 확인하십시오.',
+        specs: [
+          { label: '유형', value: '연료 / 오일 필터' },
+          { label: 'OEM / OE', value: '1000424916A / 1000442956A / 1000424655A' },
+          { label: '브랜드', value: 'WEICHAI' },
+          { label: '적용', value: '대형 트럭 엔진' },
+          { label: '공급', value: 'OEM 교체' },
+        ],
+        applications: [
+          'WEICHAI 트럭 엔진',
+          '연료 여과',
+          '오일 여과',
+        ],
+      },
+      de: {
+        title: 'WEICHAI Kraftstoff- / Ölfilter 1000424916A 1000442956A 1000424655A',
+        description: 'WEICHAI Kraftstoff- und Ölfilterelemente für die Wartung von Motoren schwerer Lkw und den OEM-Ersatz. Die bereitgestellten Angaben nennen 1000424916A, 1000442956A und 1000424655A; Filtertyp und Motorplattform vor der Bestellung bestätigen.',
+        specs: [
+          { label: 'Typ', value: 'Kraftstoff- / Ölfilter' },
+          { label: 'OEM / OE', value: '1000424916A / 1000442956A / 1000424655A' },
+          { label: 'Marke', value: 'WEICHAI' },
+          { label: 'Anwendung', value: 'Schwerlast-Lkw-Motor' },
+          { label: 'Lieferung', value: 'OEM-Ersatz' },
+        ],
+        applications: [
+          'WEICHAI-Lkw-Motoren',
+          'Kraftstofffiltration',
+          'Ölfiltration',
+        ],
+      },
+      it: {
+        title: 'Filtro carburante / olio WEICHAI 1000424916A 1000442956A 1000424655A',
+        description: 'Elementi filtranti carburante e olio WEICHAI per la manutenzione dei motori di autocarri pesanti e la sostituzione OEM. I dati forniti indicano 1000424916A, 1000442956A e 1000424655A; verificare tipo di filtro e motore prima dell\'ordine.',
+        specs: [
+          { label: 'Tipo', value: 'Filtro carburante / olio' },
+          { label: 'OEM / OE', value: '1000424916A / 1000442956A / 1000424655A' },
+          { label: 'Marca', value: 'WEICHAI' },
+          { label: 'Applicazione', value: 'Motore di autocarro pesante' },
+          { label: 'Fornitura', value: 'Sostituzione OEM' },
+        ],
+        applications: [
+          'Motori per autocarri WEICHAI',
+          'Filtrazione carburante',
+          'Filtrazione olio',
+        ],
+      },
+      nl: {
+        title: 'WEICHAI brandstof- / oliefilter 1000424916A 1000442956A 1000424655A',
+        description: 'WEICHAI-brandstof- en oliefilterelementen voor onderhoud van motoren van zware vrachtwagens en OEM-vervanging. De aangeleverde gegevens noemen 1000424916A, 1000442956A en 1000424655A; bevestig filtertype en motorplatform vóór bestelling.',
+        specs: [
+          { label: 'Type', value: 'Brandstof- / oliefilter' },
+          { label: 'OEM / OE', value: '1000424916A / 1000442956A / 1000424655A' },
+          { label: 'Merk', value: 'WEICHAI' },
+          { label: 'Toepassing', value: 'Motor van zware vrachtwagen' },
+          { label: 'Levering', value: 'OEM-vervanging' },
+        ],
+        applications: [
+          'WEICHAI-vrachtwagenmotoren',
+          'Brandstoffiltratie',
+          'Oliefiltratie',
+        ],
+      },
+      tr: {
+        title: 'WEICHAI 1000424916A 1000442956A 1000424655A yakıt / yağ filtresi',
+        description: 'Ağır hizmet kamyonu motor bakımı ve OEM değişimi için WEICHAI yakıt ve yağ filtre elemanları. Sağlanan listede 1000424916A, 1000442956A ve 1000424655A yer alır; siparişten önce filtre tipini ve motor platformunu doğrulayın.',
+        specs: [
+          { label: 'Tip', value: 'Yakıt / yağ filtresi' },
+          { label: 'OEM / OE', value: '1000424916A / 1000442956A / 1000424655A' },
+          { label: 'Marka', value: 'WEICHAI' },
+          { label: 'Uygulama', value: 'Ağır hizmet kamyonu motoru' },
+          { label: 'Tedarik', value: 'OEM değişimi' },
+        ],
+        applications: [
+          'WEICHAI kamyon motorları',
+          'Yakıt filtrasyonu',
+          'Yağ filtrasyonu',
+        ],
+      },
+      pl: {
+        title: 'Filtr paliwa / oleju WEICHAI 1000424916A 1000442956A 1000424655A',
+        description: 'Filtry paliwa i oleju WEICHAI do serwisowania silników ciężkich ciężarówek i zamienników OEM. Dostarczone dane zawierają numery 1000424916A, 1000442956A i 1000424655A; przed zamówieniem potwierdź typ filtra i platformę silnika.',
+        specs: [
+          { label: 'Typ', value: 'Filtr paliwa / oleju' },
+          { label: 'OEM / OE', value: '1000424916A / 1000442956A / 1000424655A' },
+          { label: 'Marka', value: 'WEICHAI' },
+          { label: 'Zastosowanie', value: 'Silnik ciężkiej ciężarówki' },
+          { label: 'Dostawa', value: 'Zamiennik OEM' },
+        ],
+        applications: [
+          'Silniki ciężarówek WEICHAI',
+          'Filtracja paliwa',
+          'Filtracja oleju',
+        ],
+      },
+      id: {
+        title: 'Filter bahan bakar / oli WEICHAI 1000424916A 1000442956A 1000424655A',
+        description: 'Elemen filter bahan bakar dan oli WEICHAI untuk perawatan mesin truk berat dan penggantian OEM. Data yang diberikan mencantumkan 1000424916A, 1000442956A, dan 1000424655A; pastikan jenis filter dan platform mesin sebelum memesan.',
+        specs: [
+          { label: 'Jenis', value: 'Filter bahan bakar / oli' },
+          { label: 'OEM / OE', value: '1000424916A / 1000442956A / 1000424655A' },
+          { label: 'Merek', value: 'WEICHAI' },
+          { label: 'Aplikasi', value: 'Mesin truk berat' },
+          { label: 'Pasokan', value: 'Pengganti OEM' },
+        ],
+        applications: [
+          'Mesin truk WEICHAI',
+          'Filtrasi bahan bakar',
+          'Filtrasi oli',
+        ],
+      },
+    },
+  },
 } as const;

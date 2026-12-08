@@ -156,6 +156,18 @@ export const categoryPages: CategoryPage[] = [
     ],
   },
   {
+    slug: 'filter',
+    name: 'Engine Filters',
+    title: 'Heavy-Duty Truck Fuel and Oil Filters | OEM Supplier',
+    description: 'Fuel and oil filter elements for WEICHAI and other commercial truck engine applications.',
+    intro: 'Browse engine fuel and oil filters by OEM/OE reference and truck engine application. Confirm the filter number, media type and engine platform before ordering.',
+    faq: [
+      { question: 'Which filter details should be confirmed?', answer: 'Confirm the OEM/OE number, filter type, engine platform, dimensions, thread or seal configuration and whether the part is a fuel or oil filter.' },
+      { question: 'Can you supply WEICHAI filter replacements?', answer: 'Yes. Send the filter number, engine model, quantity and a clear product photo for quotation review.' },
+      { question: fitmentQuestion, answer: fitmentAnswer },
+    ],
+  },
+  {
     slug: 'agricultural',
     name: 'Agricultural Machinery Parts',
     title: 'Agricultural Machinery Parts Manufacturer | OEM',

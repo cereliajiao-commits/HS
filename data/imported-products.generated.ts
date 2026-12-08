@@ -1178,4 +1178,13 @@ export const importedProductCards = [
     tag: 'Steering Knuckle',
     title: 'HOWO WG4095415002 / WG4071415005 Steering Knuckle King Pin Bushing Kit for 371',
   },
+  {
+    id: 'new-filter-weichai-1000424655a',
+    category: 'filter',
+    brand: 'others',
+    image: '/images/products/weichai-1000424655a-fuel-oil-filter.webp',
+    description: 'WEICHAI fuel and oil filter elements for heavy-duty truck engine maintenance and OEM replacement. The supplied listing references 1000424916A, 1000442956A and 1000424655A; confirm the filter type and engine platform before ordering.',
+    tag: 'Engine Filter',
+    title: 'WEICHAI Fuel / Oil Filter 1000424916A 1000442956A 1000424655A',
+  },
 ] as const;

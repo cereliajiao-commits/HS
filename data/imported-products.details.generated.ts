@@ -2264,4 +2264,21 @@ export const importedProductDetails = {
       'OEM supply',
     ],
   },
+  'new-filter-weichai-1000424655a': {
+    image: '/images/products/weichai-1000424655a-fuel-oil-filter.webp',
+    category: 'Engine Filter',
+    title: 'WEICHAI Fuel / Oil Filter 1000424916A 1000442956A 1000424655A',
+    description: 'Fuel and oil filter elements for heavy-duty truck engine maintenance and OEM replacement.',
+    specs: [
+      { label: 'Type', value: 'Fuel / oil filter' },
+      { label: 'Application', value: 'Heavy-duty truck engine' },
+      { label: 'Brand', value: 'WEICHAI' },
+      { label: 'Supply', value: 'OEM / aftermarket' },
+    ],
+    applications: [
+      'WEICHAI truck engines',
+      'Fuel filtration',
+      'Oil filtration',
+    ],
+  },
 } as const;

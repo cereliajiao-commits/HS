@@ -60,6 +60,14 @@ CATEGORY_MAP = {
         "desc_en": "Power steering gear for HOWO heavy-duty truck steering systems and replacement applications.",
         "desc_zh": "适用于豪沃重卡转向系统及替换应用的动力转向器。",
     },
+    "滤清器_处理图": {
+        "category": "filter",
+        "tag": "Engine Filter",
+        "title_en": "Engine Filter",
+        "title_zh": "发动机滤清器",
+        "desc_en": "Fuel and oil filter elements for heavy-duty truck engine maintenance and OEM replacement.",
+        "desc_zh": "适用于重型卡车发动机维护和 OEM 替换的燃油及机油滤清器。",
+    },
     "羊角系列_处理图片": {
         "category": "steering-knuckle",
         "tag": "Steering Knuckle",

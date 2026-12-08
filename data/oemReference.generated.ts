@@ -1470,4 +1470,13 @@ export const oemReferences: Record<string, OemReference> = {
     note: 'The supplied listing title and label show WG4095415002, while the core-attribute screenshot shows WG4071415005. Confirm the correct OEM reference, dimensions and kit contents before ordering.',
   },
 
+  'new-filter-weichai-1000424655a': {
+    productId: 'new-filter-weichai-1000424655a',
+    oemNumbers: ['1000424916A', '1000442956A', '1000424655A'],
+    vehicleApplication: 'WEICHAI heavy-duty truck fuel and oil filter replacement applications',
+    confidence: '用户提供',
+    sourceUrl: '',
+    note: 'Product image and listing screenshot supplied by the user. The listing shows fuel/oil filter references 1000424916A, 1000442956A and 1000424655A; confirm filter type and engine application before ordering.',
+  },
+
 };

@@ -46,7 +46,7 @@ export default function HomeStructuredData({ lang = 'en' }: { lang?: Language })
         foundingDate: '1996',
         description: 'ISO 9001 certified manufacturer of steering, suspension, driveline, chassis, agricultural machinery, and custom forged components.',
         image: `${SITE_URL}/images/company/og-hongsheng-auto-parts.jpg`,
-        email: 'chinahs@hotmail.com',
+        email: 'hongsheng_parts@outlook.com',
         telephone: '+86 177 5109 7209',
         address: {
           '@type': 'PostalAddress',
@@ -59,7 +59,7 @@ export default function HomeStructuredData({ lang = 'en' }: { lang?: Language })
           '@type': 'ContactPoint',
           contactType: 'sales',
           telephone: '+86 177 5109 7209',
-          email: 'chinahs@hotmail.com',
+          email: 'hongsheng_parts@outlook.com',
           availableLanguage: ['English', 'Chinese', 'Russian', 'Arabic', 'Spanish', 'Portuguese', 'French', 'Japanese', 'Korean', 'German', 'Italian', 'Dutch', 'Turkish', 'Polish', 'Indonesian'],
           areaServed: 'Worldwide',
         },

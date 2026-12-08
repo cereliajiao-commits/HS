@@ -77,7 +77,7 @@ export default function ContactSection() {
             ) : (
               <div style={{ textAlign: 'center', padding: '2rem' }}><div style={{ fontSize: '3rem', marginBottom: '1rem' }}>&#10003;</div><h3>{t('contact.success')}</h3><p>{t('contact.successMsg')}</p></div>
             )}
-            <div className="contact-direct"><a href="https://wa.me/8617751097209" onClick={() => trackEvent('whatsapp_click', { location: 'contact_section' })} target="_blank" rel="noopener noreferrer">WhatsApp</a><span>·</span><a href="mailto:chinahs@hotmail.com">chinahs@hotmail.com</a><span>·</span><button type="button" onClick={openWeChatModal}>WeChat</button></div>
+            <div className="contact-direct"><a href="https://wa.me/8617751097209" onClick={() => trackEvent('whatsapp_click', { location: 'contact_section' })} target="_blank" rel="noopener noreferrer">WhatsApp</a><span>·</span><a href="mailto:hongsheng_parts@outlook.com">hongsheng_parts@outlook.com</a><span>·</span><button type="button" onClick={openWeChatModal}>WeChat</button></div>
           </div>
         </div>
       </div>

@@ -35,7 +35,7 @@ export default function ContactPage() {
         <h1>Talk to a Truck Parts Manufacturer</h1>
         <p className="category-page-intro">{description} Tell us the OEM/OE number, vehicle application, quantity and destination market so we can route your inquiry to the right product or manufacturing team.</p>
         <div className="category-directory-grid">
-          <section className="category-directory-card"><h2>Email</h2><p>Send product references, drawings, photos and order requirements to our sales team.</p><a href="mailto:chinahs@hotmail.com">chinahs@hotmail.com</a></section>
+          <section className="category-directory-card"><h2>Email</h2><p>Send product references, drawings, photos and order requirements to our sales team.</p><a href="mailto:hongsheng_parts@outlook.com">hongsheng_parts@outlook.com</a></section>
           <section className="category-directory-card"><h2>WhatsApp</h2><p>For a quick fitment or quotation discussion, contact the international sales team.</p><a href="https://wa.me/8617751097209" target="_blank" rel="noopener noreferrer">+86 177 5109 7209</a></section>
           <section className="category-directory-card"><h2>Factory Location</h2><p>Hengshui Hongsheng Auto Parts is located in Anping County, Hebei, China.</p><span>Mapdian Development Zone, Hebei, China</span></section>
         </div>

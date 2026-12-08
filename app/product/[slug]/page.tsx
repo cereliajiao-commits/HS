@@ -29,7 +29,7 @@ type ProductPageProps = {
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.hsaxle.com';
 const COMPANY_NAME = 'Hengshui Hongsheng Auto Parts Co., Ltd.';
 const WHATSAPP_URL = 'https://wa.me/8617751097209';
-const CONTACT_EMAIL = 'chinahs@hotmail.com';
+const CONTACT_EMAIL = 'hongsheng_parts@outlook.com';
 
 const importedDetails = importedProductDetails as unknown as Record<string, ProductDetailRecord>;
 const baseDetails = productDetails as Record<string, ProductDetailRecord>;

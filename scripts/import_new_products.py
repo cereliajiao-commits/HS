@@ -44,6 +44,14 @@ CATEGORY_MAP = {
         "desc_en": "Differential assembly for heavy-duty truck drivetrain and axle applications.",
         "desc_zh": "适用于重型卡车传动系统和车桥的差速器总成。",
     },
+    "离合器_处理图": {
+        "category": "clutch",
+        "tag": "Clutch Disc",
+        "title_en": "Clutch Disc",
+        "title_zh": "离合器片",
+        "desc_en": "Heavy-duty clutch disc for truck clutch and transmission applications.",
+        "desc_zh": "适用于重型卡车离合器及传动系统的离合器片。",
+    },
     "羊角系列_处理图片": {
         "category": "steering-knuckle",
         "tag": "Steering Knuckle",

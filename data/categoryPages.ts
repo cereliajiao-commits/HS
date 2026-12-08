@@ -132,6 +132,18 @@ export const categoryPages: CategoryPage[] = [
     ],
   },
   {
+    slug: 'clutch',
+    name: 'Clutch Discs',
+    title: 'Heavy-Duty Truck Clutch Discs | OEM Supplier',
+    description: 'Heavy-duty truck clutch discs and cover assemblies for SHACMAN and other commercial vehicle applications.',
+    intro: 'Browse clutch discs and related clutch assemblies by OEM/OE reference and truck platform. Confirm spline, dimensions and clutch configuration before ordering.',
+    faq: [
+      { question: 'Which clutch disc details should be confirmed?', answer: 'Confirm the OEM/OE number, truck model, spline dimensions, outside diameter, friction material and clutch configuration before ordering.' },
+      { question: 'Can clutch components be supplied for fleet replacement?', answer: 'Yes. Send the truck model, OEM/OE number, quantity, dimensions and a clear product photo for quotation review.' },
+      { question: fitmentQuestion, answer: fitmentAnswer },
+    ],
+  },
+  {
     slug: 'agricultural',
     name: 'Agricultural Machinery Parts',
     title: 'Agricultural Machinery Parts Manufacturer | OEM',

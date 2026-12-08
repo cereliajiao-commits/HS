@@ -1443,4 +1443,13 @@ export const oemReferences: Record<string, OemReference> = {
     note: 'Product image and listing screenshot supplied by the user. Confirm axle type, gear ratio and spline dimensions before ordering.',
   },
 
+  'new-clutch-shacman-dz93189160307': {
+    productId: 'new-clutch-shacman-dz93189160307',
+    oemNumbers: ['DZ93189160307'],
+    vehicleApplication: 'SHACMAN F2000, F3000 and X3000 truck clutch disc / cover assembly',
+    confidence: '用户提供',
+    sourceUrl: '',
+    note: 'Product image and listing screenshot supplied by the user. The screenshot shows 32 × 25 × 32; confirm spline and clutch dimensions before ordering.',
+  },
+
 };

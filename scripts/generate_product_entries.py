@@ -70,6 +70,15 @@ CATEGORY_RULES = {
     'specs': [('Type', 'Differential assembly', '类型', '差速器总成'), ('Application', 'Truck drivetrain and axles', '适用', '卡车传动与车桥'), ('Platform', 'HOWO heavy-duty trucks', '平台', '豪沃重卡'), ('Supply', 'OEM / aftermarket', '供货', 'OEM / 售后市场')],
     'applications': ['HOWO trucks', 'Truck drivetrain and axles', 'Differential replacement'],
   },
+  'clutch': {
+    'tag': 'Clutch Disc',
+    'title_en': 'Clutch Disc',
+    'title_zh': '离合器片',
+    'desc_en': 'Heavy-duty clutch disc for truck clutch and transmission applications.',
+    'desc_zh': '适用于重型卡车离合器及传动系统的离合器片。',
+    'specs': [('Type', 'Clutch disc / cover assembly', '类型', '离合器片 / 压盘盖总成'), ('Application', 'Truck clutch and transmission', '适用', '卡车离合器及传动系统'), ('Platform', 'SHACMAN F2000 / F3000 / X3000', '平台', '陕汽 F2000 / F3000 / X3000'), ('Supply', 'OEM / aftermarket', '供货', 'OEM / 售后市场')],
+    'applications': ['SHACMAN F2000 trucks', 'SHACMAN F3000 trucks', 'SHACMAN X3000 trucks'],
+  },
   'steering-knuckle': {
     'tag': 'Steering Knuckle',
     'title_en': 'Truck Steering Knuckle',

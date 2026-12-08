@@ -3043,5 +3043,178 @@
         "applications": ["Truk berat SHACMAN", "Diferensial gandar penggerak", "Penggantian OEM / pasokan aftermarket"]
       }
     }
+  },
+  {
+    "id": "new-clutch-shacman-dz93189160307",
+    "category": "clutch",
+    "brand": "shaanxi",
+    "image": "/images/products/shacman-dz93189160307-clutch-disc.webp",
+    "title": "SHACMAN DZ93189160307 Clutch Disc / Cover Assembly",
+    "description": "Clutch disc / cover assembly for SHACMAN F2000, F3000 and X3000 trucks, OEM reference DZ93189160307.",
+    "tag": "Clutch Disc",
+    "titleEn": "SHACMAN DZ93189160307 Clutch Disc / Cover Assembly F2000 F3000 X3000",
+    "titleZh": "陕汽 F2000 / F3000 / X3000 DZ93189160307 离合器片 / 压盘盖总成",
+    "descriptionEn": "Clutch disc / cover assembly for SHACMAN F2000, F3000 and X3000 trucks, OEM reference DZ93189160307. The supplied listing screenshot shows specification 32 × 25 × 32; confirm spline and clutch dimensions before ordering.",
+    "descriptionZh": "适用于陕汽 F2000、F3000 和 X3000 卡车的离合器片 / 压盘盖总成，OEM号为 DZ93189160307。用户提供的商品截图显示规格 32 × 25 × 32，下单前请核对花键和离合器尺寸。",
+    "categoryLabelEn": "Clutch Disc",
+    "categoryLabelZh": "离合器片",
+    "localized": {
+      "ru": {
+        "title": "Диск сцепления SHACMAN DZ93189160307 F2000 F3000 X3000",
+        "description": "Диск сцепления / крышка сцепления для грузовиков SHACMAN F2000, F3000 и X3000, номер OEM DZ93189160307. На предоставленном скриншоте указана спецификация 32 × 25 × 32; перед заказом проверьте шлицы и размеры сцепления.",
+        "specs": [
+          { "label": "Тип", "value": "Диск / крышка сцепления в сборе" },
+          { "label": "Применение", "value": "Сцепление грузовиков SHACMAN F2000 / F3000 / X3000" },
+          { "label": "OEM / OE", "value": "DZ93189160307" },
+          { "label": "Размер по каталогу", "value": "32 × 25 × 32" },
+          { "label": "Поставка", "value": "OEM / вторичный рынок" }
+        ],
+        "applications": ["SHACMAN F2000", "SHACMAN F3000", "SHACMAN X3000"]
+      },
+      "ar": {
+        "title": "قرص / مجموعة غطاء القابض SHACMAN DZ93189160307 F2000 F3000 X3000",
+        "description": "قرص / مجموعة غطاء قابض لشاحنات SHACMAN F2000 وF3000 وX3000، برقم OEM ‏DZ93189160307. يوضح مستند المنتج المقدم المواصفة 32 × 25 × 32؛ يرجى تأكيد التخديد وأبعاد القابض قبل الطلب.",
+        "specs": [
+          { "label": "النوع", "value": "مجموعة قرص / غطاء القابض" },
+          { "label": "التطبيق", "value": "قابض شاحنات SHACMAN F2000 / F3000 / X3000" },
+          { "label": "OEM / OE", "value": "DZ93189160307" },
+          { "label": "المقاس في القائمة", "value": "32 × 25 × 32" },
+          { "label": "التوريد", "value": "OEM / سوق ما بعد البيع" }
+        ],
+        "applications": ["SHACMAN F2000", "SHACMAN F3000", "SHACMAN X3000"]
+      },
+      "es": {
+        "title": "Disco / conjunto de tapa de embrague SHACMAN DZ93189160307 F2000 F3000 X3000",
+        "description": "Disco / conjunto de tapa de embrague para camiones SHACMAN F2000, F3000 y X3000, referencia OEM DZ93189160307. La ficha suministrada muestra la especificación 32 × 25 × 32; confirme estriado y dimensiones del embrague antes de pedir.",
+        "specs": [
+          { "label": "Tipo", "value": "Conjunto de disco / tapa de embrague" },
+          { "label": "Aplicación", "value": "Embrague de camiones SHACMAN F2000 / F3000 / X3000" },
+          { "label": "OEM / OE", "value": "DZ93189160307" },
+          { "label": "Medida indicada", "value": "32 × 25 × 32" },
+          { "label": "Suministro", "value": "OEM / posventa" }
+        ],
+        "applications": ["SHACMAN F2000", "SHACMAN F3000", "SHACMAN X3000"]
+      },
+      "pt": {
+        "title": "Disco / conjunto de tampa de embreagem SHACMAN DZ93189160307 F2000 F3000 X3000",
+        "description": "Disco / conjunto de tampa de embreagem para caminhões SHACMAN F2000, F3000 e X3000, referência OEM DZ93189160307. A ficha fornecida mostra a especificação 32 × 25 × 32; confirme estrias e dimensões da embreagem antes do pedido.",
+        "specs": [
+          { "label": "Tipo", "value": "Conjunto do disco / tampa da embreagem" },
+          { "label": "Aplicação", "value": "Embreagem de caminhões SHACMAN F2000 / F3000 / X3000" },
+          { "label": "OEM / OE", "value": "DZ93189160307" },
+          { "label": "Medida indicada", "value": "32 × 25 × 32" },
+          { "label": "Fornecimento", "value": "OEM / reposição" }
+        ],
+        "applications": ["SHACMAN F2000", "SHACMAN F3000", "SHACMAN X3000"]
+      },
+      "fr": {
+        "title": "Disque / couvercle d'embrayage SHACMAN DZ93189160307 F2000 F3000 X3000",
+        "description": "Disque / ensemble de couvercle d'embrayage pour les camions SHACMAN F2000, F3000 et X3000, référence OEM DZ93189160307. La fiche fournie indique 32 × 25 × 32 ; vérifiez les cannelures et les dimensions de l'embrayage avant commande.",
+        "specs": [
+          { "label": "Type", "value": "Ensemble disque / couvercle d'embrayage" },
+          { "label": "Application", "value": "Embrayage de camions SHACMAN F2000 / F3000 / X3000" },
+          { "label": "OEM / OE", "value": "DZ93189160307" },
+          { "label": "Dimension indiquée", "value": "32 × 25 × 32" },
+          { "label": "Fourniture", "value": "OEM / rechange adaptable" }
+        ],
+        "applications": ["SHACMAN F2000", "SHACMAN F3000", "SHACMAN X3000"]
+      },
+      "ja": {
+        "title": "SHACMAN DZ93189160307 クラッチディスク / カバーASSY F2000 F3000 X3000",
+        "description": "SHACMAN F2000、F3000、X3000トラック用のクラッチディスク / カバーASSY。OEM番号はDZ93189160307です。提供資料の仕様は32 × 25 × 32です。注文前にスプラインとクラッチ寸法を確認してください。",
+        "specs": [
+          { "label": "タイプ", "value": "クラッチディスク / カバーASSY" },
+          { "label": "用途", "value": "SHACMAN F2000 / F3000 / X3000トラックのクラッチ" },
+          { "label": "OEM / OE", "value": "DZ93189160307" },
+          { "label": "記載寸法", "value": "32 × 25 × 32" },
+          { "label": "供給", "value": "OEM / 補修品" }
+        ],
+        "applications": ["SHACMAN F2000", "SHACMAN F3000", "SHACMAN X3000"]
+      },
+      "ko": {
+        "title": "SHACMAN DZ93189160307 클러치 디스크 / 커버 어셈블리 F2000 F3000 X3000",
+        "description": "SHACMAN F2000, F3000, X3000 트럭용 클러치 디스크 / 커버 어셈블리입니다. OEM 번호는 DZ93189160307입니다. 제공된 자료의 규격은 32 × 25 × 32이며 주문 전 스플라인과 클러치 치수를 확인하십시오.",
+        "specs": [
+          { "label": "유형", "value": "클러치 디스크 / 커버 어셈블리" },
+          { "label": "적용", "value": "SHACMAN F2000 / F3000 / X3000 트럭 클러치" },
+          { "label": "OEM / OE", "value": "DZ93189160307" },
+          { "label": "표시 규격", "value": "32 × 25 × 32" },
+          { "label": "공급", "value": "OEM / 애프터마켓 교체품" }
+        ],
+        "applications": ["SHACMAN F2000", "SHACMAN F3000", "SHACMAN X3000"]
+      },
+      "de": {
+        "title": "Kupplungsscheibe / Kupplungsdeckel SHACMAN DZ93189160307 F2000 F3000 X3000",
+        "description": "Kupplungsscheibe / Kupplungsdeckel-Baugruppe für SHACMAN F2000, F3000 und X3000 Lkw, OEM-Referenz DZ93189160307. Die bereitgestellte Produktangabe nennt 32 × 25 × 32; bitte Verzahnung und Kupplungsmaße vor der Bestellung prüfen.",
+        "specs": [
+          { "label": "Typ", "value": "Kupplungsscheibe / Kupplungsdeckel-Baugruppe" },
+          { "label": "Anwendung", "value": "Kupplung von SHACMAN F2000 / F3000 / X3000 Lkw" },
+          { "label": "OEM / OE", "value": "DZ93189160307" },
+          { "label": "Angegebene Größe", "value": "32 × 25 × 32" },
+          { "label": "Lieferung", "value": "OEM / Aftermarket-Ersatz" }
+        ],
+        "applications": ["SHACMAN F2000", "SHACMAN F3000", "SHACMAN X3000"]
+      },
+      "it": {
+        "title": "Disco / gruppo coperchio frizione SHACMAN DZ93189160307 F2000 F3000 X3000",
+        "description": "Disco / gruppo coperchio frizione per camion SHACMAN F2000, F3000 e X3000, riferimento OEM DZ93189160307. La scheda fornita indica 32 × 25 × 32; verificare scanalature e dimensioni della frizione prima dell'ordine.",
+        "specs": [
+          { "label": "Tipo", "value": "Gruppo disco / coperchio frizione" },
+          { "label": "Applicazione", "value": "Frizione di camion SHACMAN F2000 / F3000 / X3000" },
+          { "label": "OEM / OE", "value": "DZ93189160307" },
+          { "label": "Misura indicata", "value": "32 × 25 × 32" },
+          { "label": "Fornitura", "value": "OEM / ricambio aftermarket" }
+        ],
+        "applications": ["SHACMAN F2000", "SHACMAN F3000", "SHACMAN X3000"]
+      },
+      "nl": {
+        "title": "Koppelingsplaat / koppelingsdeksel SHACMAN DZ93189160307 F2000 F3000 X3000",
+        "description": "Koppelingsplaat / koppelingsdeksel voor SHACMAN F2000-, F3000- en X3000-vrachtwagens, OEM-referentie DZ93189160307. De verstrekte productinformatie vermeldt 32 × 25 × 32; controleer vertanding en koppelingsmaten vóór bestelling.",
+        "specs": [
+          { "label": "Type", "value": "Koppelingsplaat / koppelingsdeksel" },
+          { "label": "Toepassing", "value": "Koppeling van SHACMAN F2000 / F3000 / X3000-vrachtwagens" },
+          { "label": "OEM / OE", "value": "DZ93189160307" },
+          { "label": "Vermelde maat", "value": "32 × 25 × 32" },
+          { "label": "Levering", "value": "OEM / aftermarket-vervanging" }
+        ],
+        "applications": ["SHACMAN F2000", "SHACMAN F3000", "SHACMAN X3000"]
+      },
+      "tr": {
+        "title": "SHACMAN DZ93189160307 debriyaj diski / kapak grubu F2000 F3000 X3000",
+        "description": "SHACMAN F2000, F3000 ve X3000 kamyonları için debriyaj diski / kapak grubu, OEM referansı DZ93189160307. Sağlanan ürün bilgisinde 32 × 25 × 32 ölçüsü yer alır; siparişten önce kanallı mil ve debriyaj ölçülerini doğrulayın.",
+        "specs": [
+          { "label": "Tip", "value": "Debriyaj diski / kapak grubu" },
+          { "label": "Uygulama", "value": "SHACMAN F2000 / F3000 / X3000 kamyon debriyajı" },
+          { "label": "OEM / OE", "value": "DZ93189160307" },
+          { "label": "Belirtilen ölçü", "value": "32 × 25 × 32" },
+          { "label": "Tedarik", "value": "OEM / satış sonrası yedek" }
+        ],
+        "applications": ["SHACMAN F2000", "SHACMAN F3000", "SHACMAN X3000"]
+      },
+      "pl": {
+        "title": "Tarcza / pokrywa sprzęgła SHACMAN DZ93189160307 F2000 F3000 X3000",
+        "description": "Tarcza / zespół pokrywy sprzęgła do ciężarówek SHACMAN F2000, F3000 i X3000, numer OEM DZ93189160307. Dostarczona karta podaje wymiar 32 × 25 × 32; przed zamówieniem potwierdź wielowypust i wymiary sprzęgła.",
+        "specs": [
+          { "label": "Typ", "value": "Tarcza / zespół pokrywy sprzęgła" },
+          { "label": "Zastosowanie", "value": "Sprzęgło ciężarówki SHACMAN F2000 / F3000 / X3000" },
+          { "label": "OEM / OE", "value": "DZ93189160307" },
+          { "label": "Podany wymiar", "value": "32 × 25 × 32" },
+          { "label": "Dostawa", "value": "OEM / zamiennik aftermarket" }
+        ],
+        "applications": ["SHACMAN F2000", "SHACMAN F3000", "SHACMAN X3000"]
+      },
+      "id": {
+        "title": "Cakram / rakitan penutup kopling SHACMAN DZ93189160307 F2000 F3000 X3000",
+        "description": "Cakram / rakitan penutup kopling untuk truk SHACMAN F2000, F3000, dan X3000, referensi OEM DZ93189160307. Informasi produk yang diberikan mencantumkan ukuran 32 × 25 × 32; pastikan spline dan ukuran kopling sebelum memesan.",
+        "specs": [
+          { "label": "Jenis", "value": "Cakram / rakitan penutup kopling" },
+          { "label": "Aplikasi", "value": "Kopling truk SHACMAN F2000 / F3000 / X3000" },
+          { "label": "OEM / OE", "value": "DZ93189160307" },
+          { "label": "Ukuran tercantum", "value": "32 × 25 × 32" },
+          { "label": "Pasokan", "value": "OEM / pengganti purnajual" }
+        ],
+        "applications": ["SHACMAN F2000", "SHACMAN F3000", "SHACMAN X3000"]
+      }
+    }
   }
 ]

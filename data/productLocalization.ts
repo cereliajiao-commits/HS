@@ -571,6 +571,7 @@ const categoryLabelMap: Record<string, Record<string, string>> = {
     'control-arm': 'Control Arm',
     'torque-rod': 'Torque Rod',
     differential: 'Differential Assembly',
+    clutch: 'Clutch Disc',
     'steering-knuckle': 'Steering Knuckle',
     agricultural: 'Agricultural Part',
     'john-deere': 'John Deere Assembly',
@@ -586,6 +587,7 @@ const categoryLabelMap: Record<string, Record<string, string>> = {
     'control-arm': '控制臂',
     'torque-rod': '扭矩杆',
     differential: '差速器总成',
+    clutch: '离合器片',
     'steering-knuckle': '转向节',
     agricultural: '农机配件',
     'john-deere': '约翰迪尔总成',
@@ -601,6 +603,7 @@ const categoryLabelMap: Record<string, Record<string, string>> = {
     'control-arm': 'Рычаг подвески',
     'torque-rod': 'Реактивная штанга',
     differential: 'Дифференциал в сборе',
+    clutch: 'Диск сцепления',
     'steering-knuckle': 'Поворотный кулак',
     agricultural: 'Деталь сельхозтехники',
     'john-deere': 'Узел John Deere',
@@ -616,6 +619,7 @@ const categoryLabelMap: Record<string, Record<string, string>> = {
     'control-arm': 'Brazo de suspensión',
     'torque-rod': 'Barra de reacción',
     differential: 'Conjunto diferencial',
+    clutch: 'Disco de embrague',
     'steering-knuckle': 'Mangueta de dirección',
     agricultural: 'Pieza agrícola',
     'john-deere': 'Conjunto John Deere',
@@ -631,6 +635,7 @@ const categoryLabelMap: Record<string, Record<string, string>> = {
     'control-arm': 'Bras de suspension',
     'torque-rod': 'Barre de poussée',
     differential: 'Ensemble différentiel',
+    clutch: "Disque d'embrayage",
     'steering-knuckle': 'Fusée de direction',
     agricultural: 'Pièce agricole',
     'john-deere': 'Ensemble John Deere',
@@ -646,6 +651,7 @@ const categoryLabelMap: Record<string, Record<string, string>> = {
     'control-arm': 'ذراع تعليق',
     'torque-rod': 'قضيب عزم',
     differential: 'مجموعة الترس التفاضلي',
+    clutch: 'قرص القابض',
     'steering-knuckle': 'مفصل توجيه',
     agricultural: 'قطعة زراعية',
     'john-deere': 'مجموعة جون دير',
@@ -661,6 +667,7 @@ const categoryLabelMap: Record<string, Record<string, string>> = {
     'control-arm': 'Braço de suspensão',
     'torque-rod': 'Barra de torque',
     differential: 'Conjunto do diferencial',
+    clutch: 'Disco de embreagem',
     'steering-knuckle': 'Manga de direção',
     agricultural: 'Peça agrícola',
     'john-deere': 'Conjunto John Deere',
@@ -668,21 +675,21 @@ const categoryLabelMap: Record<string, Record<string, string>> = {
     'long-shaft': 'Eixo longo',
   },
   ja: {
-    vertical: '垂直アーム', 'steering-arm': 'ステアリングアーム', 'tie-rod': 'タイロッドASSY', 'shock-absorber': 'ショックアブソーバーASSY', 'air-spring': 'エアスプリングショックアブソーバー', 'control-arm': 'コントロールアーム', 'torque-rod': 'トルクロッド', differential: 'デファレンシャルASSY', 'steering-knuckle': 'ステアリングナックル', agricultural: '農業機械部品', 'john-deere': 'John Deere ASSY', shaft: 'ドライブシャフト', 'long-shaft': 'ロングシャフトASSY',
+    vertical: '垂直アーム', 'steering-arm': 'ステアリングアーム', 'tie-rod': 'タイロッドASSY', 'shock-absorber': 'ショックアブソーバーASSY', 'air-spring': 'エアスプリングショックアブソーバー', 'control-arm': 'コントロールアーム', 'torque-rod': 'トルクロッド', differential: 'デファレンシャルASSY', clutch: 'クラッチディスク', 'steering-knuckle': 'ステアリングナックル', agricultural: '農業機械部品', 'john-deere': 'John Deere ASSY', shaft: 'ドライブシャフト', 'long-shaft': 'ロングシャフトASSY',
   },
   ko: {
-    vertical: '버티컬 암', 'steering-arm': '스티어링 암', 'tie-rod': '타이로드 어셈블리', 'shock-absorber': '쇼크 업소버 어셈블리', 'air-spring': '에어 스프링 쇼크 업소버', 'control-arm': '컨트롤 암', 'torque-rod': '토크 로드', differential: '디퍼렌셜 어셈블리', 'steering-knuckle': '스티어링 너클', agricultural: '농기계 부품', 'john-deere': 'John Deere 어셈블리', shaft: '드라이브 샤프트', 'long-shaft': '롱 샤프트 어셈블리',
+    vertical: '버티컬 암', 'steering-arm': '스티어링 암', 'tie-rod': '타이로드 어셈블리', 'shock-absorber': '쇼크 업소버 어셈블리', 'air-spring': '에어 스프링 쇼크 업소버', 'control-arm': '컨트롤 암', 'torque-rod': '토크 로드', differential: '디퍼렌셜 어셈블리', clutch: '클러치 디스크', 'steering-knuckle': '스티어링 너클', agricultural: '농기계 부품', 'john-deere': 'John Deere 어셈블리', shaft: '드라이브 샤프트', 'long-shaft': '롱 샤프트 어셈블리',
   },
   de: {
-    vertical: 'Vertikalhebel', 'steering-arm': 'Lenkhebel', 'tie-rod': 'Spurstangen-Baugruppe', 'shock-absorber': 'Stoßdämpfer-Baugruppe', 'air-spring': 'Luftfeder-Stoßdämpfer', 'control-arm': 'Querlenker', 'torque-rod': 'Drehmomentstrebe', differential: 'Differenzial-Baugruppe', 'steering-knuckle': 'Achsschenkel', agricultural: 'Landmaschinenbauteil', 'john-deere': 'John-Deere-Baugruppe', shaft: 'Antriebswelle', 'long-shaft': 'Langwellen-Baugruppe',
+    vertical: 'Vertikalhebel', 'steering-arm': 'Lenkhebel', 'tie-rod': 'Spurstangen-Baugruppe', 'shock-absorber': 'Stoßdämpfer-Baugruppe', 'air-spring': 'Luftfeder-Stoßdämpfer', 'control-arm': 'Querlenker', 'torque-rod': 'Drehmomentstrebe', differential: 'Differenzial-Baugruppe', clutch: 'Kupplungsscheibe', 'steering-knuckle': 'Achsschenkel', agricultural: 'Landmaschinenbauteil', 'john-deere': 'John-Deere-Baugruppe', shaft: 'Antriebswelle', 'long-shaft': 'Langwellen-Baugruppe',
   },
 };
 
-categoryLabelMap.it = { vertical: 'Braccio verticale', 'steering-arm': 'Braccio dello sterzo', 'tie-rod': 'Gruppo barra dello sterzo', 'shock-absorber': 'Gruppo ammortizzatore', 'air-spring': 'Ammortizzatore pneumatico', 'control-arm': 'Braccio sospensione', 'torque-rod': 'Barra di torsione', differential: 'Gruppo differenziale', 'steering-knuckle': 'Fusello dello sterzo', agricultural: 'Ricambio agricolo', shaft: 'Albero di trasmissione', 'long-shaft': 'Gruppo albero lungo' };
-categoryLabelMap.nl = { vertical: 'Verticale arm', 'steering-arm': 'Stuurarm', 'tie-rod': 'Stuurstangassemblage', 'shock-absorber': 'Schokdemperassemblage', 'air-spring': 'Luchtvering-schokdemper', 'control-arm': 'Draagarm', 'torque-rod': 'Reactiestang', differential: 'Differentieelassemblage', 'steering-knuckle': 'Stuurknokkel', agricultural: 'Onderdeel voor landbouwmachines', shaft: 'Aandrijfas', 'long-shaft': 'Lange-asassemblage' };
-categoryLabelMap.tr = { vertical: 'Dikey kol', 'steering-arm': 'Direksiyon kolu', 'tie-rod': 'Rot kolu grubu', 'shock-absorber': 'Amortisör grubu', 'air-spring': 'Havalı yay amortisörü', 'control-arm': 'Salıncak', 'torque-rod': 'Tork çubuğu', differential: 'Diferansiyel grubu', 'steering-knuckle': 'Direksiyon mafsalı', agricultural: 'Tarım makinesi parçası', shaft: 'Tahrik mili', 'long-shaft': 'Uzun mil grubu' };
-categoryLabelMap.pl = { vertical: 'Ramię pionowe', 'steering-arm': 'Ramię kierownicze', 'tie-rod': 'Zespół drążka kierowniczego', 'shock-absorber': 'Zespół amortyzatora', 'air-spring': 'Amortyzator pneumatyczny', 'control-arm': 'Wahacz', 'torque-rod': 'Drążek reakcyjny', differential: 'Zespół mechanizmu różnicowego', 'steering-knuckle': 'Zwrotnica', agricultural: 'Część rolnicza', shaft: 'Wał napędowy', 'long-shaft': 'Zespół długiego wału' };
-categoryLabelMap.id = { vertical: 'Lengan vertikal', 'steering-arm': 'Lengan kemudi', 'tie-rod': 'Rakitan tie rod', 'shock-absorber': 'Rakitan peredam kejut', 'air-spring': 'Peredam kejut pegas udara', 'control-arm': 'Lengan kontrol', 'torque-rod': 'Batang torsi', differential: 'Rakitan diferensial', 'steering-knuckle': 'Steering knuckle', agricultural: 'Komponen mesin pertanian', shaft: 'Poros penggerak', 'long-shaft': 'Rakitan poros panjang' };
+categoryLabelMap.it = { vertical: 'Braccio verticale', 'steering-arm': 'Braccio dello sterzo', 'tie-rod': 'Gruppo barra dello sterzo', 'shock-absorber': 'Gruppo ammortizzatore', 'air-spring': 'Ammortizzatore pneumatico', 'control-arm': 'Braccio sospensione', 'torque-rod': 'Barra di torsione', differential: 'Gruppo differenziale', clutch: 'Disco frizione', 'steering-knuckle': 'Fusello dello sterzo', agricultural: 'Ricambio agricolo', shaft: 'Albero di trasmissione', 'long-shaft': 'Gruppo albero lungo' };
+categoryLabelMap.nl = { vertical: 'Verticale arm', 'steering-arm': 'Stuurarm', 'tie-rod': 'Stuurstangassemblage', 'shock-absorber': 'Schokdemperassemblage', 'air-spring': 'Luchtvering-schokdemper', 'control-arm': 'Draagarm', 'torque-rod': 'Reactiestang', differential: 'Differentieelassemblage', clutch: 'Koppelingsplaat', 'steering-knuckle': 'Stuurknokkel', agricultural: 'Onderdeel voor landbouwmachines', shaft: 'Aandrijfas', 'long-shaft': 'Lange-asassemblage' };
+categoryLabelMap.tr = { vertical: 'Dikey kol', 'steering-arm': 'Direksiyon kolu', 'tie-rod': 'Rot kolu grubu', 'shock-absorber': 'Amortisör grubu', 'air-spring': 'Havalı yay amortisörü', 'control-arm': 'Salıncak', 'torque-rod': 'Tork çubuğu', differential: 'Diferansiyel grubu', clutch: 'Debriyaj diski', 'steering-knuckle': 'Direksiyon mafsalı', agricultural: 'Tarım makinesi parçası', shaft: 'Tahrik mili', 'long-shaft': 'Uzun mil grubu' };
+categoryLabelMap.pl = { vertical: 'Ramię pionowe', 'steering-arm': 'Ramię kierownicze', 'tie-rod': 'Zespół drążka kierowniczego', 'shock-absorber': 'Zespół amortyzatora', 'air-spring': 'Amortyzator pneumatyczny', 'control-arm': 'Wahacz', 'torque-rod': 'Drążek reakcyjny', differential: 'Zespół mechanizmu różnicowego', clutch: 'Tarcza sprzęgła', 'steering-knuckle': 'Zwrotnica', agricultural: 'Część rolnicza', shaft: 'Wał napędowy', 'long-shaft': 'Zespół długiego wału' };
+categoryLabelMap.id = { vertical: 'Lengan vertikal', 'steering-arm': 'Lengan kemudi', 'tie-rod': 'Rakitan tie rod', 'shock-absorber': 'Rakitan peredam kejut', 'air-spring': 'Peredam kejut pegas udara', 'control-arm': 'Lengan kontrol', 'torque-rod': 'Batang torsi', differential: 'Rakitan diferensial', clutch: 'Cakram kopling', 'steering-knuckle': 'Steering knuckle', agricultural: 'Komponen mesin pertanian', shaft: 'Poros penggerak', 'long-shaft': 'Rakitan poros panjang' };
 
 const extraProductDescriptionMap: Partial<Record<Language, Array<[string, string]>>> = {
   ru: [

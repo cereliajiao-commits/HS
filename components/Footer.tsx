@@ -66,9 +66,9 @@ export default function Footer() {
           <div className="footer-col">
             <h4>{t('footer.contact')}</h4>
             <ul>
-              <li><a href="tel:+8613613183888">+86 136 1318 3888</a></li>
+              <li><span className="footer-contact-line">+86 136 1318 3888 <span className="footer-contact-label">({t('contact.wechat')})</span></span></li>
+              <li><a href="https://wa.me/8617751097209" target="_blank" rel="noopener noreferrer">+86 177 5109 7209 <span className="footer-contact-label">({t('contact.whatsapp')} / {t('contact.wechat')})</span></a></li>
               <li><a href="mailto:hongsheng_parts@outlook.com">hongsheng_parts@outlook.com</a></li>
-              <li><a href="https://wa.me/8617751097209" target="_blank" rel="noopener noreferrer">{t('contact.whatsapp')}</a></li>
               <li><a href="#">{t('contact.addressValue')}</a></li>
             </ul>
             <div className="footer-socials" aria-label="HONGSHENG social profiles">

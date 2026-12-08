@@ -52,6 +52,14 @@ CATEGORY_MAP = {
         "desc_en": "Heavy-duty clutch disc for truck clutch and transmission applications.",
         "desc_zh": "适用于重型卡车离合器及传动系统的离合器片。",
     },
+    "动力转向器_处理图": {
+        "category": "steering-gear",
+        "tag": "Power Steering Gear",
+        "title_en": "Power Steering Gear",
+        "title_zh": "动力转向器",
+        "desc_en": "Power steering gear for HOWO heavy-duty truck steering systems and replacement applications.",
+        "desc_zh": "适用于豪沃重卡转向系统及替换应用的动力转向器。",
+    },
     "羊角系列_处理图片": {
         "category": "steering-knuckle",
         "tag": "Steering Knuckle",

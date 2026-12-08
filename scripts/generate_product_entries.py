@@ -79,6 +79,15 @@ CATEGORY_RULES = {
     'specs': [('Type', 'Clutch disc / cover assembly', '类型', '离合器片 / 压盘盖总成'), ('Application', 'Truck clutch and transmission', '适用', '卡车离合器及传动系统'), ('Platform', 'SHACMAN F2000 / F3000 / X3000', '平台', '陕汽 F2000 / F3000 / X3000'), ('Supply', 'OEM / aftermarket', '供货', 'OEM / 售后市场')],
     'applications': ['SHACMAN F2000 trucks', 'SHACMAN F3000 trucks', 'SHACMAN X3000 trucks'],
   },
+  'steering-gear': {
+    'tag': 'Power Steering Gear',
+    'title_en': 'Power Steering Gear',
+    'title_zh': '动力转向器',
+    'desc_en': 'Power steering gear for HOWO heavy-duty truck steering systems and replacement applications.',
+    'desc_zh': '适用于豪沃重卡转向系统及替换应用的动力转向器。',
+    'specs': [('Type', 'Power steering gear', '类型', '动力转向器'), ('Application', 'HOWO truck steering system', '适用', '豪沃卡车转向系统'), ('Model', '8098', '型号', '8098'), ('Supply', 'OEM / aftermarket', '供货', 'OEM / 售后市场')],
+    'applications': ['HOWO heavy-duty trucks', 'Truck steering systems', 'OEM replacement'],
+  },
   'steering-knuckle': {
     'tag': 'Steering Knuckle',
     'title_en': 'Truck Steering Knuckle',

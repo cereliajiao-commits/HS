@@ -1452,4 +1452,13 @@ export const oemReferences: Record<string, OemReference> = {
     note: 'Product image and listing screenshot supplied by the user. The screenshot shows 32 × 25 × 32; confirm spline and clutch dimensions before ordering.',
   },
 
+  'new-steering-gear-howo-1425334033002': {
+    productId: 'new-steering-gear-howo-1425334033002',
+    oemNumbers: ['1425334033002'],
+    vehicleApplication: 'HOWO 8098 heavy-duty truck power steering gear and steering system replacement',
+    confidence: '用户提供',
+    sourceUrl: '',
+    note: 'Product image and listing screenshot supplied by the user. The screenshot shows brand ZHONGLE and size 110 × 150 × 90; confirm mounting and shaft dimensions before ordering.',
+  },
+
 };

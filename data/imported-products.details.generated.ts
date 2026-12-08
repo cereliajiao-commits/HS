@@ -2230,4 +2230,21 @@ export const importedProductDetails = {
       'SHACMAN X3000 trucks',
     ],
   },
+  'new-steering-gear-howo-1425334033002': {
+    image: '/images/products/howo-1425334033002-power-steering-gear.webp',
+    category: 'Power Steering Gear',
+    title: 'BOSHI 1425334033002 8098 HOWO Power Steering Gear',
+    description: 'Power steering gear for HOWO heavy-duty truck steering systems and replacement applications.',
+    specs: [
+      { label: 'Type', value: 'Power steering gear' },
+      { label: 'Application', value: 'HOWO truck steering system' },
+      { label: 'Model', value: '8098' },
+      { label: 'Supply', value: 'OEM / aftermarket' },
+    ],
+    applications: [
+      'HOWO heavy-duty trucks',
+      'Truck steering systems',
+      'OEM replacement',
+    ],
+  },
 } as const;

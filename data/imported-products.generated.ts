@@ -1160,4 +1160,13 @@ export const importedProductCards = [
     tag: 'Clutch Disc',
     title: 'SHACMAN DZ93189160307 Clutch Disc / Cover Assembly F2000 F3000 X3000',
   },
+  {
+    id: 'new-steering-gear-howo-1425334033002',
+    category: 'steering-gear',
+    brand: 'others',
+    image: '/images/products/howo-1425334033002-power-steering-gear.webp',
+    description: 'Power steering gear for HOWO heavy-duty truck steering systems, OEM reference 1425334033002 and model 8098.',
+    tag: 'Power Steering Gear',
+    title: 'BOSHI 1425334033002 8098 HOWO Power Steering Gear',
+  },
 ] as const;

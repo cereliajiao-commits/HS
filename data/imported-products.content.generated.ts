@@ -4993,4 +4993,246 @@ export const importedProductContent = {
       },
     },
   },
+  'new-steering-gear-howo-1425334033002': {
+    en: {
+      title: 'BOSHI 1425334033002 8098 HOWO Power Steering Gear',
+      description: 'Power steering gear for HOWO heavy-duty truck steering systems and replacement applications.',
+      specs: [
+        { label: 'Type', value: 'Power steering gear' },
+        { label: 'Application', value: 'HOWO truck steering system' },
+        { label: 'Model', value: '8098' },
+        { label: 'Supply', value: 'OEM / aftermarket' },
+      ],
+      applications: [
+        'HOWO heavy-duty trucks',
+        'Truck steering systems',
+        'OEM replacement',
+      ],
+    },
+    zh: {
+      title: '动力转向器 BOSHI 1425334033002 8098 豪沃转向器',
+      description: '适用于豪沃重卡转向系统及替换应用的动力转向器。',
+      specs: [
+        { label: '类型', value: '动力转向器' },
+        { label: '适用', value: '豪沃卡车转向系统' },
+        { label: '型号', value: '8098' },
+        { label: '供货', value: 'OEM / 售后市场' },
+      ],
+      applications: [
+        'HOWO heavy-duty trucks',
+        'Truck steering systems',
+        'OEM 替换',
+      ],
+    },
+    localized: {
+      ru: {
+        title: 'Гидроусилитель руля BOSHI 1425334033002 8098 HOWO',
+        description: 'Гидроусилитель руля для тяжелых грузовиков HOWO, OEM 1425334033002, модель 8098. В предоставленной карточке указаны бренд ZHONGLE и размер 110 × 150 × 90; перед заказом проверьте крепления и размеры вала.',
+        specs: [
+          { label: 'Тип', value: 'Гидроусилитель рулевого управления' },
+          { label: 'OEM / OE', value: '1425334033002' },
+          { label: 'Модель', value: '8098' },
+          { label: 'Применение', value: 'Грузовики HOWO' },
+          { label: 'Размер', value: '110 × 150 × 90' },
+        ],
+        applications: [
+          'Тяжелые грузовики HOWO',
+          'Системы рулевого управления',
+          'Замена OEM',
+        ],
+      },
+      ar: {
+        title: 'علبة توجيه هيدروليكية BOSHI 1425334033002 8098 HOWO',
+        description: 'علبة توجيه هيدروليكية لشاحنات HOWO الثقيلة، رقم OEM هو 1425334033002 والطراز 8098. يوضح العرض المقدم العلامة ZHONGLE والمقاس 110 × 150 × 90؛ يرجى تأكيد نقاط التثبيت وأبعاد العمود قبل الطلب.',
+        specs: [
+          { label: 'النوع', value: 'علبة توجيه هيدروليكية' },
+          { label: 'OEM / OE', value: '1425334033002' },
+          { label: 'الطراز', value: '8098' },
+          { label: 'التطبيق', value: 'شاحنات HOWO' },
+          { label: 'المقاس', value: '110 × 150 × 90' },
+        ],
+        applications: [
+          'شاحنات HOWO الثقيلة',
+          'أنظمة التوجيه',
+          'بديل OEM',
+        ],
+      },
+      es: {
+        title: 'Caja de dirección asistida BOSHI 1425334033002 8098 HOWO',
+        description: 'Caja de dirección asistida para camiones HOWO pesados, referencia OEM 1425334033002 y modelo 8098. La ficha suministrada indica la marca ZHONGLE y el tamaño 110 × 150 × 90; confirme fijaciones y dimensiones del eje antes de pedir.',
+        specs: [
+          { label: 'Tipo', value: 'Caja de dirección asistida' },
+          { label: 'OEM / OE', value: '1425334033002' },
+          { label: 'Modelo', value: '8098' },
+          { label: 'Aplicación', value: 'Camiones HOWO' },
+          { label: 'Tamaño', value: '110 × 150 × 90' },
+        ],
+        applications: [
+          'Camiones HOWO pesados',
+          'Sistemas de dirección',
+          'Repuesto OEM',
+        ],
+      },
+      pt: {
+        title: 'Caixa de direção hidráulica BOSHI 1425334033002 8098 HOWO',
+        description: 'Caixa de direção hidráulica para caminhões pesados HOWO, referência OEM 1425334033002 e modelo 8098. A ficha fornecida indica a marca ZHONGLE e o tamanho 110 × 150 × 90; confirme fixações e dimensões do eixo antes do pedido.',
+        specs: [
+          { label: 'Tipo', value: 'Caixa de direção hidráulica' },
+          { label: 'OEM / OE', value: '1425334033002' },
+          { label: 'Modelo', value: '8098' },
+          { label: 'Aplicação', value: 'Caminhões HOWO' },
+          { label: 'Tamanho', value: '110 × 150 × 90' },
+        ],
+        applications: [
+          'Caminhões HOWO pesados',
+          'Sistemas de direção',
+          'Substituição OEM',
+        ],
+      },
+      fr: {
+        title: 'Boîtier de direction assistée BOSHI 1425334033002 8098 HOWO',
+        description: 'Boîtier de direction assistée pour poids lourds HOWO, référence OEM 1425334033002 et modèle 8098. La fiche fournie indique la marque ZHONGLE et la dimension 110 × 150 × 90 ; vérifiez les fixations et les dimensions de l\'arbre avant commande.',
+        specs: [
+          { label: 'Type', value: 'Boîtier de direction assistée' },
+          { label: 'OEM / OE', value: '1425334033002' },
+          { label: 'Modèle', value: '8098' },
+          { label: 'Application', value: 'Camions HOWO' },
+          { label: 'Dimension', value: '110 × 150 × 90' },
+        ],
+        applications: [
+          'Poids lourds HOWO',
+          'Systèmes de direction',
+          'Remplacement OEM',
+        ],
+      },
+      ja: {
+        title: 'BOSHI 1425334033002 8098 HOWO パワーステアリングギア',
+        description: 'HOWO大型トラックのステアリングシステム用パワーステアリングギア。OEM番号は1425334033002、モデルは8098です。提供資料ではブランドZHONGLE、サイズ110 × 150 × 90と示されています。注文前に取付部とシャフト寸法を確認してください。',
+        specs: [
+          { label: 'タイプ', value: 'パワーステアリングギア' },
+          { label: 'OEM / OE', value: '1425334033002' },
+          { label: 'モデル', value: '8098' },
+          { label: '適用', value: 'HOWOトラック' },
+          { label: 'サイズ', value: '110 × 150 × 90' },
+        ],
+        applications: [
+          'HOWO大型トラック',
+          'ステアリングシステム',
+          'OEM交換',
+        ],
+      },
+      ko: {
+        title: 'BOSHI 1425334033002 8098 HOWO 파워 스티어링 기어',
+        description: 'HOWO 대형 트럭 조향 시스템용 파워 스티어링 기어입니다. OEM 번호는 1425334033002, 모델은 8098입니다. 제공된 자료에는 브랜드 ZHONGLE, 크기 110 × 150 × 90으로 표시되어 있으므로 주문 전 장착부와 샤프트 치수를 확인하십시오.',
+        specs: [
+          { label: '유형', value: '파워 스티어링 기어' },
+          { label: 'OEM / OE', value: '1425334033002' },
+          { label: '모델', value: '8098' },
+          { label: '적용', value: 'HOWO 트럭' },
+          { label: '크기', value: '110 × 150 × 90' },
+        ],
+        applications: [
+          'HOWO 대형 트럭',
+          '조향 시스템',
+          'OEM 교체',
+        ],
+      },
+      de: {
+        title: 'Servolenkgetriebe BOSHI 1425334033002 8098 HOWO',
+        description: 'Servolenkgetriebe für schwere HOWO-Lkw, OEM-Referenz 1425334033002, Modell 8098. Die bereitgestellte Produktangabe nennt die Marke ZHONGLE und die Größe 110 × 150 × 90; bitte Befestigungen und Wellenmaße vor der Bestellung prüfen.',
+        specs: [
+          { label: 'Typ', value: 'Servolenkgetriebe' },
+          { label: 'OEM / OE', value: '1425334033002' },
+          { label: 'Modell', value: '8098' },
+          { label: 'Anwendung', value: 'HOWO-Lkw' },
+          { label: 'Größe', value: '110 × 150 × 90' },
+        ],
+        applications: [
+          'Schwere HOWO-Lkw',
+          'Lenksysteme',
+          'OEM-Ersatz',
+        ],
+      },
+      it: {
+        title: 'Scatola guida idraulica BOSHI 1425334033002 8098 HOWO',
+        description: 'Scatola guida idraulica per autocarri pesanti HOWO, riferimento OEM 1425334033002 e modello 8098. La scheda fornita indica il marchio ZHONGLE e la misura 110 × 150 × 90; verificare fissaggi e dimensioni dell\'albero prima dell\'ordine.',
+        specs: [
+          { label: 'Tipo', value: 'Scatola guida idraulica' },
+          { label: 'OEM / OE', value: '1425334033002' },
+          { label: 'Modello', value: '8098' },
+          { label: 'Applicazione', value: 'Autocarri HOWO' },
+          { label: 'Dimensione', value: '110 × 150 × 90' },
+        ],
+        applications: [
+          'Autocarri pesanti HOWO',
+          'Sistemi di sterzo',
+          'Ricambio OEM',
+        ],
+      },
+      nl: {
+        title: 'Hydraulisch stuurhuis BOSHI 1425334033002 8098 HOWO',
+        description: 'Hydraulisch stuurhuis voor zware HOWO-vrachtwagens, OEM-referentie 1425334033002, model 8098. De verstrekte productinformatie vermeldt merk ZHONGLE en maat 110 × 150 × 90; controleer bevestiging en asafmetingen vóór bestelling.',
+        specs: [
+          { label: 'Type', value: 'Hydraulisch stuurhuis' },
+          { label: 'OEM / OE', value: '1425334033002' },
+          { label: 'Model', value: '8098' },
+          { label: 'Toepassing', value: 'HOWO-vrachtwagens' },
+          { label: 'Maat', value: '110 × 150 × 90' },
+        ],
+        applications: [
+          'Zware HOWO-vrachtwagens',
+          'Stuursystemen',
+          'OEM-vervanging',
+        ],
+      },
+      tr: {
+        title: 'BOSHI 1425334033002 8098 HOWO hidrolik direksiyon kutusu',
+        description: 'Ağır hizmet HOWO kamyonlarının direksiyon sistemleri için hidrolik direksiyon kutusu; OEM referansı 1425334033002, model 8098. Sağlanan bilgilerde marka ZHONGLE ve ölçü 110 × 150 × 90 belirtilmiştir; siparişten önce bağlantıları ve mil ölçülerini doğrulayın.',
+        specs: [
+          { label: 'Tip', value: 'Hidrolik direksiyon kutusu' },
+          { label: 'OEM / OE', value: '1425334033002' },
+          { label: 'Model', value: '8098' },
+          { label: 'Uygulama', value: 'HOWO kamyonları' },
+          { label: 'Ölçü', value: '110 × 150 × 90' },
+        ],
+        applications: [
+          'Ağır hizmet HOWO kamyonları',
+          'Direksiyon sistemleri',
+          'OEM değişimi',
+        ],
+      },
+      pl: {
+        title: 'Przekładnia kierownicza ze wspomaganiem BOSHI 1425334033002 8098 HOWO',
+        description: 'Przekładnia kierownicza ze wspomaganiem do ciężkich ciężarówek HOWO, numer OEM 1425334033002, model 8098. Dostarczona karta podaje markę ZHONGLE i wymiar 110 × 150 × 90; przed zamówieniem potwierdź mocowania i wymiary wału.',
+        specs: [
+          { label: 'Typ', value: 'Przekładnia kierownicza ze wspomaganiem' },
+          { label: 'OEM / OE', value: '1425334033002' },
+          { label: 'Model', value: '8098' },
+          { label: 'Zastosowanie', value: 'Ciężarówki HOWO' },
+          { label: 'Wymiar', value: '110 × 150 × 90' },
+        ],
+        applications: [
+          'Ciężkie ciężarówki HOWO',
+          'Układy kierownicze',
+          'Zamiennik OEM',
+        ],
+      },
+      id: {
+        title: 'Gear kemudi hidrolik BOSHI 1425334033002 8098 HOWO',
+        description: 'Gear kemudi hidrolik untuk truk berat HOWO, referensi OEM 1425334033002, model 8098. Informasi produk yang diberikan mencantumkan merek ZHONGLE dan ukuran 110 × 150 × 90; pastikan dudukan dan ukuran poros sebelum memesan.',
+        specs: [
+          { label: 'Jenis', value: 'Gear kemudi hidrolik' },
+          { label: 'OEM / OE', value: '1425334033002' },
+          { label: 'Model', value: '8098' },
+          { label: 'Aplikasi', value: 'Truk HOWO' },
+          { label: 'Ukuran', value: '110 × 150 × 90' },
+        ],
+        applications: [
+          'Truk berat HOWO',
+          'Sistem kemudi',
+          'Pengganti OEM',
+        ],
+      },
+    },
+  },
 } as const;

@@ -144,6 +144,18 @@ export const categoryPages: CategoryPage[] = [
     ],
   },
   {
+    slug: 'steering-gear',
+    name: 'Power Steering Gears',
+    title: 'Heavy-Duty Truck Power Steering Gears | OEM Supplier',
+    description: 'Power steering gears for HOWO and other commercial truck steering system applications.',
+    intro: 'Browse power steering gears by OEM/OE reference and truck model. Confirm the steering gear model, mounting pattern and shaft dimensions before ordering.',
+    faq: [
+      { question: 'Which power steering gear details should be confirmed?', answer: 'Confirm the OEM/OE number, steering gear model, vehicle platform, mounting hole pattern, shaft dimensions and steering configuration.' },
+      { question: 'Can you supply HOWO steering gear replacements?', answer: 'Yes. Send the OEM/OE number, truck model, quantity and clear photos of the steering gear for quotation review.' },
+      { question: fitmentQuestion, answer: fitmentAnswer },
+    ],
+  },
+  {
     slug: 'agricultural',
     name: 'Agricultural Machinery Parts',
     title: 'Agricultural Machinery Parts Manufacturer | OEM',

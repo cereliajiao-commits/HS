@@ -967,11 +967,13 @@ export const oemReferences: Record<string, OemReference> = {
   },
   "new-agricultural-008": {
     "productId": "new-agricultural-008",
-    "oemNumbers": [],
-    "vehicleApplication": "外贸通用农机铲板/刮板（大铲子）",
-    "confidence": "未查到",
+    "oemNumbers": [
+      "T50-3001184"
+    ],
+    "vehicleApplication": "T-40拖拉机前桥及转向节轴替换应用",
+    "confidence": "用户提供",
     "sourceUrl": "",
-    "note": "'大铲子'疑为平地机/刮板运板或悬挂铲板类外贸件，无明确机型，未匹配到OE图号。"
+    "note": "根据用户提供的参考资料更新：产品为T-40拖拉机转向节轴替换件，OEM参考号T50-3001184，商品编号4778。资料显示现货，并支持14天内换货/退货；页面价格和乌克兰配送条件属于参考市场信息，下单前请重新确认。"
   },
   "new-agricultural-009": {
     "productId": "new-agricultural-009",

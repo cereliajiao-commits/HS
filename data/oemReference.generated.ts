@@ -983,11 +983,13 @@ export const oemReferences: Record<string, OemReference> = {
   },
   "new-agricultural-010": {
     "productId": "new-agricultural-010",
-    "oemNumbers": [],
-    "vehicleApplication": "外贸通用农机铲板左右（小铲子左右）",
-    "confidence": "未查到",
+    "oemNumbers": [
+      "25.31.133"
+    ],
+    "vehicleApplication": "T25/T40拖拉机叉头及转向连接机构替换应用",
+    "confidence": "用户提供",
     "sourceUrl": "",
-    "note": "'小铲子左右'疑为小型刮板/铲板左右件，无明确机型，未匹配到OE图号。"
+    "note": "根据用户提供的参考资料更新：产品标题及型号显示为T25/T40拖拉机零件25.31.133叉头，资料同时显示重量3.66 kg、质保1年、产地Hebei, China、机械测试报告不可用、可提供出厂视频验货。下单前请核对叉头方向、安装接口和关键尺寸。"
   },
   "new-john-deere-001": {
     "productId": "new-john-deere-001",

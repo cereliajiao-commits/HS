@@ -1369,7 +1369,6 @@ export const importedProductDetails = {
       { label: 'Reference weight', value: '3.66 kg' },
       { label: 'Origin', value: 'Hebei, China' },
       { label: 'Warranty', value: '1 year' },
-      { label: 'Testing / inspection', value: 'Mechanical testing report unavailable; factory video inspection available' },
     ],
     applications: [
       'T25 tractors',

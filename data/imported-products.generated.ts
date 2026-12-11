@@ -715,7 +715,7 @@ export const importedProductCards = [
     category: 'agricultural',
     brand: 'others',
     image: '/images/products/imported-agricultural-010-小铲子左右.webp',
-    description: 'Tractor fork head replacement for T25 and T40 agricultural machinery, OEM reference 25.31.133. The supplied listing indicates a 3.66 kg part with a 1-year warranty, factory video inspection available and no mechanical testing report; confirm fitment before ordering.',
+    description: 'Tractor fork head replacement for T25 and T40 agricultural machinery, OEM reference 25.31.133. The reference part is listed at 3.66 kg with a 1-year warranty; confirm fitment before ordering.',
     tag: 'Tractor Fork Head',
     title: 'T25 T40 Tractor Fork Head 25.31.133',
   },

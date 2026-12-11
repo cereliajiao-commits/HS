@@ -3424,7 +3424,7 @@ export const importedProductContent = {
   'new-agricultural-010': {
     en: {
       title: 'T25 T40 Tractor Fork Head 25.31.133',
-      description: 'Tractor fork head replacement for T25 and T40 agricultural machinery. The supplied reference listing identifies the part as 25.31.133, with a reference weight of 3.66 kg, a 1-year warranty, factory video inspection available and no mechanical testing report. Confirm the fork orientation, mounting interface and dimensions before ordering.',
+      description: 'Tractor fork head replacement for T25 and T40 agricultural machinery. The part reference is 25.31.133, with a reference weight of 3.66 kg and a 1-year warranty. Confirm the fork orientation, mounting interface and dimensions before ordering.',
       specs: [
         { label: 'Type', value: 'Tractor fork head replacement' },
         { label: 'OEM / OE reference', value: '25.31.133' },
@@ -3433,7 +3433,6 @@ export const importedProductContent = {
         { label: 'Reference weight', value: '3.66 kg' },
         { label: 'Origin', value: 'Hebei, China' },
         { label: 'Warranty', value: '1 year' },
-        { label: 'Testing / inspection', value: 'Mechanical testing report unavailable; factory video inspection available' },
       ],
       applications: [
         'T25 tractors',
@@ -3444,7 +3443,7 @@ export const importedProductContent = {
     },
     zh: {
       title: 'T25 T40拖拉机叉头 25.31.133',
-      description: '适用于 T25、T40 拖拉机及农机设备的叉头替换件。提供的参考资料将该产品标为 25.31.133，标注重量 3.66 kg、质保 1 年，可提供出厂视频验货，但机械测试报告不可用。下单前请确认左右方向、安装接口和关键尺寸。',
+      description: '适用于 T25、T40 拖拉机及农机设备的叉头替换件。产品型号为 25.31.133，参考重量 3.66 kg、质保 1 年。下单前请确认左右方向、安装接口和关键尺寸。',
       specs: [
         { label: '类型', value: '拖拉机叉头替换件' },
         { label: 'OEM / OE参考号', value: '25.31.133' },
@@ -3453,7 +3452,6 @@ export const importedProductContent = {
         { label: '参考重量', value: '3.66 kg' },
         { label: '产地', value: '中国河北' },
         { label: '质保', value: '1 年' },
-        { label: '检测 / 验货', value: '机械测试报告不可用；可提供出厂视频验货' },
       ],
       applications: [
         'T25 拖拉机',
@@ -3465,7 +3463,7 @@ export const importedProductContent = {
     localized: {
       ru: {
         title: 'Вилочная головка для тракторов T25 T40 25.31.133',
-        description: 'Замена вилочной головки для тракторов T25 и T40, справочный номер OEM 25.31.133. В предоставленном объявлении указаны масса 3,66 кг, гарантия 1 год, доступна видеопроверка на заводе, но протокол механических испытаний отсутствует; подтвердите совместимость перед заказом.',
+        description: 'Замена вилочной головки для тракторов T25 и T40, справочный номер OEM 25.31.133. Масса детали 3,66 кг, гарантия 1 год; подтвердите совместимость перед заказом.',
         specs: [
           { label: 'Тип', value: 'Замена вилочной головки трактора' },
           { label: 'OEM / OE', value: '25.31.133' },
@@ -3473,7 +3471,6 @@ export const importedProductContent = {
           { label: 'Масса', value: '3,66 кг' },
           { label: 'Происхождение', value: 'Хэбэй, Китай' },
           { label: 'Гарантия', value: '1 год' },
-          { label: 'Проверка', value: 'Протокол механических испытаний недоступен; видеопроверка на заводе доступна' },
         ],
         applications: [
           'Тракторы T25',
@@ -3483,7 +3480,7 @@ export const importedProductContent = {
       },
       ar: {
         title: 'رأس شوكة جرار T25 T40 25.31.133',
-        description: 'بديل رأس الشوكة لجرارات T25 وT40، برقم OEM المرجعي 25.31.133. يذكر الإعلان المقدم وزناً قدره 3.66 كجم وضماناً لمدة سنة، مع توفر فحص فيديو في المصنع وعدم توفر تقرير اختبار ميكانيكي؛ يرجى تأكيد التوافق قبل الطلب.',
+        description: 'بديل رأس الشوكة لجرارات T25 وT40، برقم OEM 25.31.133. يرجى تأكيد التوافق قبل الطلب.',
         specs: [
           { label: 'النوع', value: 'بديل رأس شوكة الجرار' },
           { label: 'OEM / OE', value: '25.31.133' },
@@ -3491,7 +3488,6 @@ export const importedProductContent = {
           { label: 'الوزن', value: '3.66 كجم' },
           { label: 'المنشأ', value: 'خبي، الصين' },
           { label: 'الضمان', value: 'سنة واحدة' },
-          { label: 'الفحص', value: 'تقرير الاختبار الميكانيكي غير متاح؛ فحص فيديو المصنع متاح' },
         ],
         applications: [
           'جرارات T25',
@@ -3501,7 +3497,7 @@ export const importedProductContent = {
       },
       es: {
         title: 'Horquilla para tractor T25 T40 25.31.133',
-        description: 'Repuesto de horquilla para tractores T25 y T40, referencia OEM 25.31.133. El anuncio proporcionado indica 3,66 kg, garantía de 1 año, inspección por vídeo de fábrica disponible y ausencia de informe de pruebas mecánicas; confirme la compatibilidad antes de pedir.',
+        description: 'Repuesto de horquilla para tractores T25 y T40, referencia OEM 25.31.133. Confirme la compatibilidad antes de pedir.',
         specs: [
           { label: 'Tipo', value: 'Repuesto de horquilla de tractor' },
           { label: 'OEM / OE', value: '25.31.133' },
@@ -3509,7 +3505,6 @@ export const importedProductContent = {
           { label: 'Peso', value: '3,66 kg' },
           { label: 'Origen', value: 'Hebei, China' },
           { label: 'Garantía', value: '1 año' },
-          { label: 'Inspección', value: 'Informe de pruebas mecánicas no disponible; inspección por vídeo de fábrica disponible' },
         ],
         applications: [
           'Tractores T25',
@@ -3519,7 +3514,7 @@ export const importedProductContent = {
       },
       pt: {
         title: 'Cabeça de garfo para trator T25 T40 25.31.133',
-        description: 'Substituição da cabeça de garfo para tratores T25 e T40, referência OEM 25.31.133. O anúncio fornecido indica 3,66 kg, garantia de 1 ano, inspeção por vídeo na fábrica disponível e ausência de relatório de testes mecânicos; confirme a compatibilidade antes do pedido.',
+        description: 'Substituição da cabeça de garfo para tratores T25 e T40, referência OEM 25.31.133. Confirme a compatibilidade antes do pedido.',
         specs: [
           { label: 'Tipo', value: 'Substituição da cabeça de garfo do trator' },
           { label: 'OEM / OE', value: '25.31.133' },
@@ -3527,7 +3522,6 @@ export const importedProductContent = {
           { label: 'Peso', value: '3,66 kg' },
           { label: 'Origem', value: 'Hebei, China' },
           { label: 'Garantia', value: '1 ano' },
-          { label: 'Inspeção', value: 'Relatório de testes mecânicos indisponível; inspeção por vídeo na fábrica disponível' },
         ],
         applications: [
           'Tratores T25',
@@ -3537,7 +3531,7 @@ export const importedProductContent = {
       },
       fr: {
         title: 'Tête de fourche pour tracteur T25 T40 25.31.133',
-        description: 'Pièce de remplacement de tête de fourche pour tracteurs T25 et T40, référence OEM 25.31.133. L\'annonce fournie indique 3,66 kg, une garantie d\'un an, une inspection vidéo en usine disponible et aucun rapport d\'essai mécanique ; confirmez la compatibilité avant commande.',
+        description: 'Pièce de remplacement de tête de fourche pour tracteurs T25 et T40, référence OEM 25.31.133. Confirmez la compatibilité avant commande.',
         specs: [
           { label: 'Type', value: 'Tête de fourche de tracteur' },
           { label: 'OEM / OE', value: '25.31.133' },
@@ -3545,7 +3539,6 @@ export const importedProductContent = {
           { label: 'Poids', value: '3,66 kg' },
           { label: 'Origine', value: 'Hebei, Chine' },
           { label: 'Garantie', value: '1 an' },
-          { label: 'Inspection', value: 'Rapport d\'essai mécanique indisponible ; inspection vidéo en usine disponible' },
         ],
         applications: [
           'Tracteurs T25',
@@ -3555,7 +3548,7 @@ export const importedProductContent = {
       },
       ja: {
         title: 'T25 T40トラクター用フォークヘッド 25.31.133',
-        description: 'T25およびT40トラクター用のフォークヘッド交換品、OEM参考番号25.31.133。提供資料には重量3.66 kg、1年保証、工場出荷前ビデオ検査対応、機械試験報告書なしと記載されています。注文前に適合を確認してください。',
+        description: 'T25およびT40トラクター用フォークヘッド交換品、OEM参考番号25.31.133。注文前に適合を確認してください。',
         specs: [
           { label: 'タイプ', value: 'トラクター用フォークヘッド交換品' },
           { label: 'OEM / OE', value: '25.31.133' },
@@ -3563,7 +3556,6 @@ export const importedProductContent = {
           { label: '重量', value: '3.66 kg' },
           { label: '原産地', value: '中国・河北省' },
           { label: '保証', value: '1年' },
-          { label: '検査', value: '機械試験報告書なし、工場ビデオ検査対応' },
         ],
         applications: [
           'T25トラクター',
@@ -3573,7 +3565,7 @@ export const importedProductContent = {
       },
       ko: {
         title: 'T25 T40 트랙터 포크 헤드 25.31.133',
-        description: 'T25 및 T40 트랙터용 포크 헤드 교체품이며 OEM 참고 번호는 25.31.133입니다. 제공 자료에는 중량 3.66 kg, 1년 보증, 공장 출하 영상 검사 가능, 기계 시험 보고서 없음이 표시되어 있으므로 주문 전 호환성을 확인하십시오.',
+        description: 'T25 및 T40 트랙터용 포크 헤드 교체품, OEM 참고 번호 25.31.133입니다. 주문 전 호환성을 확인하십시오.',
         specs: [
           { label: '유형', value: '트랙터 포크 헤드 교체품' },
           { label: 'OEM / OE', value: '25.31.133' },
@@ -3581,7 +3573,6 @@ export const importedProductContent = {
           { label: '중량', value: '3.66 kg' },
           { label: '원산지', value: '중국 허베이' },
           { label: '보증', value: '1년' },
-          { label: '검사', value: '기계 시험 보고서 없음; 공장 영상 검사 가능' },
         ],
         applications: [
           'T25 트랙터',
@@ -3591,7 +3582,7 @@ export const importedProductContent = {
       },
       de: {
         title: 'Gabelkopf für T25-T40-Traktor 25.31.133',
-        description: 'Gabelkopf-Ersatzteil für T25- und T40-Traktoren, OEM-Referenz 25.31.133. Die bereitgestellte Anzeige nennt 3,66 kg, ein Jahr Garantie, verfügbare Werksvideoinspektion und keinen mechanischen Prüfbericht; Kompatibilität vor der Bestellung bestätigen.',
+        description: 'Gabelkopf-Ersatzteil für T25- und T40-Traktoren, OEM-Referenz 25.31.133. Kompatibilität vor der Bestellung bestätigen.',
         specs: [
           { label: 'Typ', value: 'Gabelkopf-Ersatzteil für Traktoren' },
           { label: 'OEM / OE', value: '25.31.133' },
@@ -3599,7 +3590,6 @@ export const importedProductContent = {
           { label: 'Gewicht', value: '3,66 kg' },
           { label: 'Herkunft', value: 'Hebei, China' },
           { label: 'Garantie', value: '1 Jahr' },
-          { label: 'Prüfung', value: 'Kein mechanischer Prüfbericht; Werksvideoinspektion verfügbar' },
         ],
         applications: [
           'T25-Traktoren',
@@ -3609,7 +3599,7 @@ export const importedProductContent = {
       },
       it: {
         title: 'Testa a forcella per trattore T25 T40 25.31.133',
-        description: 'Ricambio della testa a forcella per trattori T25 e T40, riferimento OEM 25.31.133. L\'annuncio fornito indica 3,66 kg, garanzia di 1 anno, ispezione video in fabbrica disponibile e nessun rapporto di prova meccanica; verificare la compatibilità prima dell\'ordine.',
+        description: 'Ricambio della testa a forcella per trattori T25 e T40, riferimento OEM 25.31.133. Verificare la compatibilità prima dell\'ordine.',
         specs: [
           { label: 'Tipo', value: 'Ricambio testa a forcella per trattore' },
           { label: 'OEM / OE', value: '25.31.133' },
@@ -3617,7 +3607,6 @@ export const importedProductContent = {
           { label: 'Peso', value: '3,66 kg' },
           { label: 'Origine', value: 'Hebei, Cina' },
           { label: 'Garanzia', value: '1 anno' },
-          { label: 'Ispezione', value: 'Rapporto di prova meccanica non disponibile; ispezione video in fabbrica disponibile' },
         ],
         applications: [
           'Trattori T25',
@@ -3627,7 +3616,7 @@ export const importedProductContent = {
       },
       nl: {
         title: 'Vorkkop voor T25 T40-tractor 25.31.133',
-        description: 'Vervangende vorkkop voor T25- en T40-tractoren, OEM-referentie 25.31.133. De aangeleverde advertentie vermeldt 3,66 kg, 1 jaar garantie, video-inspectie in de fabriek beschikbaar en geen mechanisch testrapport; controleer de compatibiliteit vóór bestelling.',
+        description: 'Vervangende vorkkop voor T25- en T40-tractoren, OEM-referentie 25.31.133. Controleer de compatibiliteit vóór bestelling.',
         specs: [
           { label: 'Type', value: 'Vervangende vorkkop voor tractor' },
           { label: 'OEM / OE', value: '25.31.133' },
@@ -3635,7 +3624,6 @@ export const importedProductContent = {
           { label: 'Gewicht', value: '3,66 kg' },
           { label: 'Herkomst', value: 'Hebei, China' },
           { label: 'Garantie', value: '1 jaar' },
-          { label: 'Inspectie', value: 'Geen mechanisch testrapport; video-inspectie in de fabriek beschikbaar' },
         ],
         applications: [
           'T25-tractoren',
@@ -3645,7 +3633,7 @@ export const importedProductContent = {
       },
       tr: {
         title: 'T25 T40 traktör çatal başı 25.31.133',
-        description: 'T25 ve T40 traktörler için çatal başı yedek parçası, OEM referansı 25.31.133. Sağlanan ilanda 3,66 kg, 1 yıl garanti, fabrika video denetimi mevcut ve mekanik test raporu yok bilgileri yer alır; siparişten önce uyumluluğu doğrulayın.',
+        description: 'T25 ve T40 traktörler için çatal başı yedek parçası, OEM referansı 25.31.133. Siparişten önce uyumluluğu doğrulayın.',
         specs: [
           { label: 'Tip', value: 'Traktör çatal başı yedek parçası' },
           { label: 'OEM / OE', value: '25.31.133' },
@@ -3653,7 +3641,6 @@ export const importedProductContent = {
           { label: 'Ağırlık', value: '3,66 kg' },
           { label: 'Menşei', value: 'Hebei, Çin' },
           { label: 'Garanti', value: '1 yıl' },
-          { label: 'Denetim', value: 'Mekanik test raporu yok; fabrika video denetimi mevcut' },
         ],
         applications: [
           'T25 traktörleri',
@@ -3663,7 +3650,7 @@ export const importedProductContent = {
       },
       pl: {
         title: 'Główka widelca do ciągnika T25 T40 25.31.133',
-        description: 'Wymienna główka widelca do ciągników T25 i T40, numer referencyjny OEM 25.31.133. Dostarczona oferta podaje masę 3,66 kg, gwarancję 1 rok, kontrolę wideo w fabryce i brak raportu z testów mechanicznych; przed zamówieniem potwierdź kompatybilność.',
+        description: 'Wymienna główka widelca do ciągników T25 i T40, numer referencyjny OEM 25.31.133. Przed zamówieniem potwierdź kompatybilność.',
         specs: [
           { label: 'Typ', value: 'Wymienna główka widelca ciągnika' },
           { label: 'OEM / OE', value: '25.31.133' },
@@ -3671,7 +3658,6 @@ export const importedProductContent = {
           { label: 'Masa', value: '3,66 kg' },
           { label: 'Pochodzenie', value: 'Hebei, Chiny' },
           { label: 'Gwarancja', value: '1 rok' },
-          { label: 'Kontrola', value: 'Brak raportu z testów mechanicznych; kontrola wideo w fabryce dostępna' },
         ],
         applications: [
           'Ciągniki T25',
@@ -3681,7 +3667,7 @@ export const importedProductContent = {
       },
       id: {
         title: 'Kepala garpu traktor T25 T40 25.31.133',
-        description: 'Pengganti kepala garpu untuk traktor T25 dan T40, referensi OEM 25.31.133. Penawaran yang diberikan mencantumkan berat 3,66 kg, garansi 1 tahun, inspeksi video pabrik tersedia, dan laporan pengujian mekanis tidak tersedia; pastikan kompatibilitas sebelum memesan.',
+        description: 'Pengganti kepala garpu untuk traktor T25 dan T40, referensi OEM 25.31.133. Pastikan kompatibilitas sebelum memesan.',
         specs: [
           { label: 'Jenis', value: 'Pengganti kepala garpu traktor' },
           { label: 'OEM / OE', value: '25.31.133' },
@@ -3689,7 +3675,6 @@ export const importedProductContent = {
           { label: 'Berat', value: '3,66 kg' },
           { label: 'Asal', value: 'Hebei, Tiongkok' },
           { label: 'Garansi', value: '1 tahun' },
-          { label: 'Pemeriksaan', value: 'Laporan pengujian mekanis tidak tersedia; inspeksi video pabrik tersedia' },
         ],
         applications: [
           'Traktor T25',

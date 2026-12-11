@@ -166,13 +166,13 @@ function getProductFaq(product: NonNullable<ReturnType<typeof getLocalizedProduc
   }
   return isChinese
     ? [
-      { question: '这个产品对应哪些 OEM / OE 号？', answer: `当前页面列出的参考号：${oemText}。下单前请同时核对车型、桥型、左右侧和安装尺寸。` },
+      { question: '这个产品对应哪些 OEM / OE 号？', answer: `当前产品的 OEM / OE 号：${oemText}。下单前请同时核对车型、桥型、左右侧和安装尺寸。` },
       { question: '这个产品适用于哪些车型或系统？', answer: application ? `适配信息：${application}。如果车辆配置或桥型不确定，请提交车型铭牌、旧件照片和尺寸给销售确认。` : '页面暂未列出确定的车型适配信息，请提供车型、桥型和旧件照片给销售确认。' },
-      { question: '如何确认这个配件是否匹配？', answer: '请同时核对 OEM / OE 号、车型和年份、桥型或轴型、左右位置、孔距及花键等关键尺寸；OEM 号仅作为匹配参考，不替代装车确认。' },
+      { question: '如何确认这个配件是否匹配？', answer: '请同时核对 OEM / OE 号、车型和年份、桥型或轴型、左右位置、孔距及花键等关键尺寸；最终以车型和安装尺寸为准。' },
       { question: '可以做 OEM / ODM 或定制包装吗？', answer: 'HONGSHENG 支持 OEM / ODM 询价、产品标识和定制包装。请在询价时提供数量、目的市场、图纸或样件信息。' },
     ]
     : [
-      { question: 'Which OEM / OE numbers does this product reference?', answer: `The reference numbers listed on this page are: ${oemText}. Confirm the vehicle, axle, side and mounting dimensions before ordering.` },
+      { question: 'Which OEM / OE numbers does this product use?', answer: `The OEM / OE numbers for this product are: ${oemText}. Confirm the vehicle, axle, side and mounting dimensions before ordering.` },
       { question: 'What vehicle or steering system is it for?', answer: application ? `Listed application: ${application}. If the vehicle configuration or axle type is uncertain, send the vehicle plate, old-part photos and dimensions for fitment confirmation.` : 'The page does not list a verified vehicle application yet. Send the vehicle model, axle type and old-part photos for confirmation.' },
       { question: 'How should I confirm fitment before ordering?', answer: 'Check the OEM / OE number together with vehicle model and year, axle or bridge type, left/right position, hole spacing and spline details. An OEM number is a reference for matching and does not replace fitment verification.' },
       { question: 'Do you support OEM / ODM and custom packaging?', answer: 'HONGSHENG supports OEM / ODM inquiries, product marking and custom packaging. Include quantity, destination market, drawings or samples in the inquiry.' },

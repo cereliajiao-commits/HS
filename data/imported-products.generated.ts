@@ -1196,4 +1196,13 @@ export const importedProductCards = [
     tag: 'Air Spring Shock Absorber',
     title: 'Air Spring H2B9-251P02 FD200-25-426 W01-358-6943 20F-22B9-250 W013586943',
   },
+  {
+    id: 'new-air-spring-h6700-6700np-02',
+    category: 'air-spring',
+    brand: 'others',
+    image: '/images/products/h6700-air-spring.webp',
+    description: 'Heavy-duty rubber air spring for trailer and truck suspension systems. The supplied product material references H6700, 6700NP-02, W01-M58-3585 and 1R14-869; confirm mounting dimensions and suspension application before ordering.',
+    tag: 'Air Spring Shock Absorber',
+    title: 'Heavy-Duty Rubber Air Spring H6700 6700NP-02 W01-M58-3585 1R14-869',
+  },
 ] as const;

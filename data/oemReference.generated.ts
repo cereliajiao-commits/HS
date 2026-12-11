@@ -1488,4 +1488,13 @@ export const oemReferences: Record<string, OemReference> = {
     note: 'Product image and listing screenshot supplied by the user. The listing references H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250 and W013586943; confirm mounting dimensions and suspension application before ordering.',
   },
 
+  'new-air-spring-h6700-6700np-02': {
+    productId: 'new-air-spring-h6700-6700np-02',
+    oemNumbers: ['H6700', '6700NP-02', 'W01-M58-3585', '1R14-869'],
+    vehicleApplication: 'Trailer and heavy-duty truck suspension air spring replacement applications',
+    confidence: '用户提供',
+    sourceUrl: '',
+    note: 'Product images and dimension drawing supplied by the user. The supplied material references H6700, 6700NP-02, W01-M58-3585 and 1R14-869; confirm mounting pattern, working height and suspension application before ordering.',
+  },
+
 };

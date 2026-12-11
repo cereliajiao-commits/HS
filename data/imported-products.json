@@ -3674,5 +3674,132 @@
         "applications": ["Suspensi trailer", "Suspensi truk", "Penggantian pegas udara"]
       }
     }
+  },
+  {
+    "id": "new-air-spring-h6700-6700np-02",
+    "category": "air-spring",
+    "brand": "others",
+    "image": "/images/products/h6700-air-spring.webp",
+    "images": [
+      "/images/products/h6700-air-spring.webp",
+      "/images/products/h6700-air-spring-drawing.webp"
+    ],
+    "title": "Heavy-Duty Rubber Air Spring H6700 6700NP-02 W01-M58-3585 1R14-869",
+    "description": "Heavy-duty rubber air spring for trailer and truck suspension systems. The supplied product material references H6700, 6700NP-02, W01-M58-3585 and 1R14-869; confirm mounting dimensions and suspension application before ordering.",
+    "tag": "Air Spring Shock Absorber",
+    "titleEn": "Heavy-Duty Rubber Air Spring H6700 6700NP-02 W01-M58-3585 1R14-869",
+    "titleZh": "重型橡胶空气弹簧 H6700 6700NP-02 W01-M58-3585 1R14-869",
+    "descriptionEn": "Heavy-duty rubber air spring for trailer and truck suspension systems. The supplied product material references H6700, 6700NP-02, W01-M58-3585 and 1R14-869; confirm mounting dimensions and suspension application before ordering.",
+    "descriptionZh": "适用于拖车及卡车悬架系统的重型橡胶空气弹簧。提供的产品资料涉及 H6700、6700NP-02、W01-M58-3585 和 1R14-869；下单前请确认安装尺寸及悬架适配情况。",
+    "detailDescriptionEn": "Heavy-duty rubber air spring for trailer and truck suspension replacement. The drawing shows a 330 ± 5 mm outer diameter at 0.7 MPa, upper 2 × Ø12 fixing holes with M16 × 1.5 threading, and a lower Ø15 / M16 × 2 mounting detail. Confirm the complete mounting pattern, working height and vehicle application before ordering.",
+    "detailDescriptionZh": "适用于拖车及卡车悬架替换的重型橡胶空气弹簧。图纸显示在 0.7 MPa 条件下外径为 330 ± 5 mm，上部为 2 × Ø12 安装孔并带 M16 × 1.5 螺纹，下部标注 Ø15 / M16 × 2 安装结构。下单前请确认完整安装孔位、工作高度和车型适配情况。",
+    "specsEn": [
+      { "label": "Type", "value": "Rubber air spring" },
+      { "label": "Model", "value": "H6700 / 6700NP-02" },
+      { "label": "OEM / OE", "value": "H6700 / 6700NP-02 / W01-M58-3585 / 1R14-869" },
+      { "label": "Application", "value": "Trailer and heavy-duty truck suspension" },
+      { "label": "Drawing dimensions", "value": "Outer diameter Ø330 ±5 mm at 0.7 MPa; upper 2 × Ø12 holes; M16 × 1.5 and M16 × 2 threads" },
+      { "label": "Supply", "value": "OEM / aftermarket replacement" }
+    ],
+    "specsZh": [
+      { "label": "类型", "value": "橡胶空气弹簧" },
+      { "label": "型号", "value": "H6700 / 6700NP-02" },
+      { "label": "OEM / OE", "value": "H6700 / 6700NP-02 / W01-M58-3585 / 1R14-869" },
+      { "label": "适用", "value": "拖车及重型卡车悬架" },
+      { "label": "图纸尺寸", "value": "0.7 MPa 时外径 Ø330 ±5 mm；上部 2 × Ø12 孔；M16 × 1.5 与 M16 × 2 螺纹" },
+      { "label": "供货", "value": "OEM / 售后替换" }
+    ],
+    "applicationsEn": [
+      "Trailer suspension systems",
+      "Heavy-duty truck suspension",
+      "Air spring replacement and OEM supply"
+    ],
+    "applicationsZh": [
+      "拖车悬架系统",
+      "重型卡车悬架",
+      "空气弹簧替换及 OEM 供货"
+    ],
+    "categoryLabelEn": "Air Spring Shock Absorber",
+    "categoryLabelZh": "空气弹簧减震器",
+    "localized": {
+      "ru": {
+        "title": "Резиновый пневмобаллон H6700 6700NP-02 W01-M58-3585 1R14-869",
+        "description": "Резиновый пневмобаллон для подвески прицепов и грузовиков. В предоставленных материалах указаны H6700, 6700NP-02, W01-M58-3585 и 1R14-869; перед заказом подтвердите монтажные размеры и применение.",
+        "specs": [{ "label": "Тип", "value": "Резиновый пневмобаллон" }, { "label": "Модель", "value": "H6700 / 6700NP-02" }, { "label": "OEM / OE", "value": "H6700 / 6700NP-02 / W01-M58-3585 / 1R14-869" }, { "label": "Применение", "value": "Подвеска прицепов и тяжелых грузовиков" }, { "label": "Размеры по чертежу", "value": "Наружный диаметр Ø330 ±5 мм при 0,7 МПа; верхние отверстия 2 × Ø12; резьбы M16 × 1,5 и M16 × 2" }],
+        "applications": ["Подвески прицепов", "Подвески тяжелых грузовиков", "Замена пневмобаллонов и OEM-поставка"]
+      },
+      "ar": {
+        "title": "نابض هوائي مطاطي H6700 6700NP-02 W01-M58-3585 1R14-869",
+        "description": "نابض هوائي مطاطي لأنظمة تعليق المقطورات والشاحنات. تشير المواد المقدمة إلى H6700 و6700NP-02 وW01-M58-3585 و1R14-869؛ يرجى تأكيد أبعاد التثبيت والتطبيق قبل الطلب.",
+        "specs": [{ "label": "النوع", "value": "نابض هوائي مطاطي" }, { "label": "الموديل", "value": "H6700 / 6700NP-02" }, { "label": "OEM / OE", "value": "H6700 / 6700NP-02 / W01-M58-3585 / 1R14-869" }, { "label": "التطبيق", "value": "تعليق المقطورات والشاحنات الثقيلة" }, { "label": "أبعاد الرسم", "value": "قطر خارجي Ø330 ±5 مم عند 0.7 ميغاباسكال؛ فتحتا تثبيت علويتان 2 × Ø12؛ سنّا M16 × 1.5 وM16 × 2" }],
+        "applications": ["أنظمة تعليق المقطورات", "تعليق الشاحنات الثقيلة", "استبدال النوابض الهوائية وتوريد OEM"]
+      },
+      "es": {
+        "title": "Muelle neumático de caucho H6700 6700NP-02 W01-M58-3585 1R14-869",
+        "description": "Muelle neumático de caucho para suspensiones de remolques y camiones. Los materiales proporcionados indican H6700, 6700NP-02, W01-M58-3585 y 1R14-869; confirme las dimensiones de montaje y la aplicación antes de pedir.",
+        "specs": [{ "label": "Tipo", "value": "Muelle neumático de caucho" }, { "label": "Modelo", "value": "H6700 / 6700NP-02" }, { "label": "OEM / OE", "value": "H6700 / 6700NP-02 / W01-M58-3585 / 1R14-869" }, { "label": "Aplicación", "value": "Suspensión de remolques y camiones pesados" }, { "label": "Dimensiones del plano", "value": "Diámetro exterior Ø330 ±5 mm a 0,7 MPa; 2 × Ø12 orificios superiores; roscas M16 × 1,5 y M16 × 2" }],
+        "applications": ["Suspensiones de remolques", "Suspensiones de camiones pesados", "Sustitución de muelles neumáticos y suministro OEM"]
+      },
+      "pt": {
+        "title": "Mola pneumática de borracha H6700 6700NP-02 W01-M58-3585 1R14-869",
+        "description": "Mola pneumática de borracha para suspensões de reboques e caminhões. Os materiais fornecidos indicam H6700, 6700NP-02, W01-M58-3585 e 1R14-869; confirme as dimensões de montagem e a aplicação antes do pedido.",
+        "specs": [{ "label": "Tipo", "value": "Mola pneumática de borracha" }, { "label": "Modelo", "value": "H6700 / 6700NP-02" }, { "label": "OEM / OE", "value": "H6700 / 6700NP-02 / W01-M58-3585 / 1R14-869" }, { "label": "Aplicação", "value": "Suspensão de reboques e caminhões pesados" }, { "label": "Dimensões do desenho", "value": "Diâmetro externo Ø330 ±5 mm a 0,7 MPa; 2 × Ø12 furos superiores; roscas M16 × 1,5 e M16 × 2" }],
+        "applications": ["Suspensões de reboques", "Suspensões de caminhões pesados", "Reposição de molas pneumáticas e fornecimento OEM"]
+      },
+      "fr": {
+        "title": "Ressort pneumatique en caoutchouc H6700 6700NP-02 W01-M58-3585 1R14-869",
+        "description": "Ressort pneumatique en caoutchouc pour les suspensions de remorques et de camions. Les documents fournis indiquent H6700, 6700NP-02, W01-M58-3585 et 1R14-869 ; confirmez les dimensions de montage et l'application avant commande.",
+        "specs": [{ "label": "Type", "value": "Ressort pneumatique en caoutchouc" }, { "label": "Modèle", "value": "H6700 / 6700NP-02" }, { "label": "OEM / OE", "value": "H6700 / 6700NP-02 / W01-M58-3585 / 1R14-869" }, { "label": "Application", "value": "Suspension de remorque et de camion lourd" }, { "label": "Dimensions du plan", "value": "Diamètre extérieur Ø330 ±5 mm à 0,7 MPa ; 2 × Ø12 trous supérieurs ; filetages M16 × 1,5 et M16 × 2" }],
+        "applications": ["Suspensions de remorques", "Suspensions de camions lourds", "Remplacement de ressorts pneumatiques et fourniture OEM"]
+      },
+      "ja": {
+        "title": "ゴム製エアスプリング H6700 6700NP-02 W01-M58-3585 1R14-869",
+        "description": "トレーラーおよびトラックのサスペンション用ゴム製エアスプリング。提供資料にはH6700、6700NP-02、W01-M58-3585、1R14-869が記載されています。注文前に取付寸法と用途を確認してください。",
+        "specs": [{ "label": "タイプ", "value": "ゴム製エアスプリング" }, { "label": "モデル", "value": "H6700 / 6700NP-02" }, { "label": "OEM / OE", "value": "H6700 / 6700NP-02 / W01-M58-3585 / 1R14-869" }, { "label": "適用", "value": "トレーラーおよび大型トラックのサスペンション" }, { "label": "図面寸法", "value": "0.7 MPa時の外径Ø330 ±5 mm；上部2 × Ø12穴；M16 × 1.5およびM16 × 2ねじ" }],
+        "applications": ["トレーラーサスペンション", "大型トラックサスペンション", "エアスプリング交換およびOEM供給"]
+      },
+      "ko": {
+        "title": "고무 에어 스프링 H6700 6700NP-02 W01-M58-3585 1R14-869",
+        "description": "트레일러 및 트럭 서스펜션 시스템용 고무 에어 스프링입니다. 제공 자료에는 H6700, 6700NP-02, W01-M58-3585, 1R14-869가 표시되어 있으므로 주문 전 장착 치수와 적용을 확인하십시오.",
+        "specs": [{ "label": "유형", "value": "고무 에어 스프링" }, { "label": "모델", "value": "H6700 / 6700NP-02" }, { "label": "OEM / OE", "value": "H6700 / 6700NP-02 / W01-M58-3585 / 1R14-869" }, { "label": "적용", "value": "트레일러 및 대형 트럭 서스펜션" }, { "label": "도면 치수", "value": "0.7 MPa에서 외경 Ø330 ±5 mm; 상부 2 × Ø12 홀; M16 × 1.5 및 M16 × 2 나사" }],
+        "applications": ["트레일러 서스펜션", "대형 트럭 서스펜션", "에어 스프링 교체 및 OEM 공급"]
+      },
+      "de": {
+        "title": "Gummi-Luftfeder H6700 6700NP-02 W01-M58-3585 1R14-869",
+        "description": "Gummi-Luftfeder für Anhänger- und Lkw-Aufhängungen. Die bereitgestellten Unterlagen nennen H6700, 6700NP-02, W01-M58-3585 und 1R14-869; Montageabmessungen und Anwendung vor der Bestellung bestätigen.",
+        "specs": [{ "label": "Typ", "value": "Gummi-Luftfeder" }, { "label": "Modell", "value": "H6700 / 6700NP-02" }, { "label": "OEM / OE", "value": "H6700 / 6700NP-02 / W01-M58-3585 / 1R14-869" }, { "label": "Anwendung", "value": "Anhänger- und Schwerlast-Lkw-Aufhängung" }, { "label": "Zeichnungsmaße", "value": "Außendurchmesser Ø330 ±5 mm bei 0,7 MPa; oben 2 × Ø12 Bohrungen; Gewinde M16 × 1,5 und M16 × 2" }],
+        "applications": ["Anhängeraufhängungen", "Schwerlast-Lkw-Aufhängungen", "Luftfeder-Ersatz und OEM-Lieferung"]
+      },
+      "it": {
+        "title": "Molla pneumatica in gomma H6700 6700NP-02 W01-M58-3585 1R14-869",
+        "description": "Molla pneumatica in gomma per sospensioni di rimorchi e autocarri. I materiali forniti indicano H6700, 6700NP-02, W01-M58-3585 e 1R14-869; verificare dimensioni di montaggio e applicazione prima dell'ordine.",
+        "specs": [{ "label": "Tipo", "value": "Molla pneumatica in gomma" }, { "label": "Modello", "value": "H6700 / 6700NP-02" }, { "label": "OEM / OE", "value": "H6700 / 6700NP-02 / W01-M58-3585 / 1R14-869" }, { "label": "Applicazione", "value": "Sospensione di rimorchi e autocarri pesanti" }, { "label": "Dimensioni del disegno", "value": "Diametro esterno Ø330 ±5 mm a 0,7 MPa; 2 × Ø12 fori superiori; filettature M16 × 1,5 e M16 × 2" }],
+        "applications": ["Sospensioni per rimorchi", "Sospensioni per autocarri pesanti", "Sostituzione molle pneumatiche e fornitura OEM"]
+      },
+      "nl": {
+        "title": "Rubberen luchtveer H6700 6700NP-02 W01-M58-3585 1R14-869",
+        "description": "Rubberen luchtveer voor trailer- en vrachtwagenvering. De aangeleverde materialen noemen H6700, 6700NP-02, W01-M58-3585 en 1R14-869; controleer montageafmetingen en toepassing vóór bestelling.",
+        "specs": [{ "label": "Type", "value": "Rubberen luchtveer" }, { "label": "Model", "value": "H6700 / 6700NP-02" }, { "label": "OEM / OE", "value": "H6700 / 6700NP-02 / W01-M58-3585 / 1R14-869" }, { "label": "Toepassing", "value": "Trailer- en vrachtwagenvering" }, { "label": "Tekeningmaten", "value": "Buitendiameter Ø330 ±5 mm bij 0,7 MPa; boven 2 × Ø12 gaten; schroefdraad M16 × 1,5 en M16 × 2" }],
+        "applications": ["Trailervering", "Vering van zware vrachtwagens", "Vervanging van luchtveren en OEM-levering"]
+      },
+      "tr": {
+        "title": "Kauçuk hava yayı H6700 6700NP-02 W01-M58-3585 1R14-869",
+        "description": "Römork ve kamyon süspansiyon sistemleri için kauçuk hava yayı. Sağlanan materyallerde H6700, 6700NP-02, W01-M58-3585 ve 1R14-869 belirtilir; siparişten önce montaj ölçülerini ve uygulamayı doğrulayın.",
+        "specs": [{ "label": "Tip", "value": "Kauçuk hava yayı" }, { "label": "Model", "value": "H6700 / 6700NP-02" }, { "label": "OEM / OE", "value": "H6700 / 6700NP-02 / W01-M58-3585 / 1R14-869" }, { "label": "Uygulama", "value": "Römork ve ağır hizmet kamyonu süspansiyonu" }, { "label": "Çizim ölçüleri", "value": "0,7 MPa'da dış çap Ø330 ±5 mm; üstte 2 × Ø12 delik; M16 × 1,5 ve M16 × 2 dişler" }],
+        "applications": ["Römork süspansiyonları", "Ağır hizmet kamyonu süspansiyonları", "Hava yayı değişimi ve OEM tedariki"]
+      },
+      "pl": {
+        "title": "Gumowa sprężyna pneumatyczna H6700 6700NP-02 W01-M58-3585 1R14-869",
+        "description": "Gumowa sprężyna pneumatyczna do zawieszeń przyczep i ciężarówek. Dostarczone materiały podają H6700, 6700NP-02, W01-M58-3585 i 1R14-869; przed zamówieniem potwierdź wymiary montażowe i zastosowanie.",
+        "specs": [{ "label": "Typ", "value": "Gumowa sprężyna pneumatyczna" }, { "label": "Model", "value": "H6700 / 6700NP-02" }, { "label": "OEM / OE", "value": "H6700 / 6700NP-02 / W01-M58-3585 / 1R14-869" }, { "label": "Zastosowanie", "value": "Zawieszenie przyczepy i ciężkiej ciężarówki" }, { "label": "Wymiary z rysunku", "value": "Średnica zewnętrzna Ø330 ±5 mm przy 0,7 MPa; u góry 2 × Ø12 otwory; gwinty M16 × 1,5 i M16 × 2" }],
+        "applications": ["Zawieszenia przyczep", "Zawieszenia ciężkich ciężarówek", "Wymiana sprężyn pneumatycznych i dostawa OEM"]
+      },
+      "id": {
+        "title": "Pegas udara karet H6700 6700NP-02 W01-M58-3585 1R14-869",
+        "description": "Pegas udara karet untuk sistem suspensi trailer dan truk. Materi yang diberikan mencantumkan H6700, 6700NP-02, W01-M58-3585, dan 1R14-869; pastikan dimensi pemasangan dan aplikasinya sebelum memesan.",
+        "specs": [{ "label": "Jenis", "value": "Pegas udara karet" }, { "label": "Model", "value": "H6700 / 6700NP-02" }, { "label": "OEM / OE", "value": "H6700 / 6700NP-02 / W01-M58-3585 / 1R14-869" }, { "label": "Aplikasi", "value": "Suspensi trailer dan truk berat" }, { "label": "Dimensi gambar", "value": "Diameter luar Ø330 ±5 mm pada 0,7 MPa; 2 × Ø12 lubang atas; ulir M16 × 1,5 dan M16 × 2" }],
+        "applications": ["Suspensi trailer", "Suspensi truk berat", "Penggantian pegas udara dan pasokan OEM"]
+      }
+    }
   }
 ]

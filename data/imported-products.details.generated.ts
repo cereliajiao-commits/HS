@@ -2298,4 +2298,27 @@ export const importedProductDetails = {
       'Cab support replacement',
     ],
   },
+  'new-air-spring-h6700-6700np-02': {
+    image: '/images/products/h6700-air-spring.webp',
+    images: [
+      '/images/products/h6700-air-spring.webp',
+      '/images/products/h6700-air-spring-drawing.webp',
+    ],
+    category: 'Air Spring Shock Absorber',
+    title: 'Heavy-Duty Rubber Air Spring H6700 6700NP-02 W01-M58-3585 1R14-869',
+    description: 'Heavy-duty air spring shock absorber for SINOTRUK SITRAK truck suspension and cab support applications.',
+    specs: [
+      { label: 'Type', value: 'Rubber air spring' },
+      { label: 'Model', value: 'H6700 / 6700NP-02' },
+      { label: 'OEM / OE', value: 'H6700 / 6700NP-02 / W01-M58-3585 / 1R14-869' },
+      { label: 'Application', value: 'Trailer and heavy-duty truck suspension' },
+      { label: 'Drawing dimensions', value: 'Outer diameter Ø330 ±5 mm at 0.7 MPa; upper 2 × Ø12 holes; M16 × 1.5 and M16 × 2 threads' },
+      { label: 'Supply', value: 'OEM / aftermarket replacement' },
+    ],
+    applications: [
+      'Trailer suspension systems',
+      'Heavy-duty truck suspension',
+      'Air spring replacement and OEM supply',
+    ],
+  },
 } as const;

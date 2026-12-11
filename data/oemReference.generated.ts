@@ -977,11 +977,16 @@ export const oemReferences: Record<string, OemReference> = {
   },
   "new-agricultural-009": {
     "productId": "new-agricultural-009",
-    "oemNumbers": [],
-    "vehicleApplication": "外贸通用农机链板（小大链板）",
-    "confidence": "未查到",
+    "oemNumbers": [
+      "80-4605040-01",
+      "80-4605040",
+      "70-4605050",
+      "70-4605055"
+    ],
+    "vehicleApplication": "MTZ/白俄罗斯拖拉机左右连杆及连杆延伸件替换应用",
+    "confidence": "用户提供",
     "sourceUrl": "",
-    "note": "'小大链板'疑为悬挂限位链条板/链节板类外贸件，无明确机型，未匹配到OE图号。"
+    "note": "根据用户提供的两份参考资料整合更新：一份资料显示MTZ/白俄罗斯拖拉机左右杆80-4605040-01与80-4605040，另一份资料显示MTZ连杆OEM 70-4605050及左连杆70-4605055。资料同时显示拖拉机用途、质保3个月及不同采购数量价格区间。下单前请核对左右方向、拖拉机型号、安装尺寸和当前报价。"
   },
   "new-agricultural-010": {
     "productId": "new-agricultural-010",

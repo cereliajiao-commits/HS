@@ -706,9 +706,9 @@ export const importedProductCards = [
     category: 'agricultural',
     brand: 'others',
     image: '/images/products/imported-agricultural-009-小大链板.webp',
-    description: 'Agricultural machinery component for steering and linkage assemblies.',
-    tag: 'Agricultural',
-    title: 'Agricultural Machinery Part - Model',
+    description: 'Linkage rod and extension rod replacement set for MTZ / Belarus tractors. The supplied listings reference left and right rods 80-4605040-01 and 80-4605040, plus MTZ linkage references 70-4605050 and left rod 70-4605055; confirm the tractor model and side before ordering.',
+    tag: 'MTZ Tractor Linkage Rod',
+    title: 'MTZ Tractor Linkage Rod Set 80-4605040-01 80-4605040 70-4605050 70-4605055',
   },
   {
     id: 'new-agricultural-010',

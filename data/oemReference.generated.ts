@@ -298,16 +298,6 @@ export const oemReferences: Record<string, OemReference> = {
     "sourceUrl": "https://mobile-phone.taobao.com/chanpin/bdab1bc07615179424f04629aa2d0879.html",
     "note": "1061转直臂，淘宝见'东风1061方向机拐臂EQ1060方向拐臂五吨转向弯臂方向机转向臂直臂'，车型明确但无具体OE图号；抖音亦见'1061转向臂'"
   },
-  "new-steering-arm-005": {
-    "productId": "new-steering-arm-005",
-    "oemNumbers": [
-      "3001034-X141"
-    ],
-    "vehicleApplication": "青岛解放赛龙/赛虎(10款)",
-    "confidence": "高",
-    "sourceUrl": "https://www.taobao.com/list/item/wap/544332081886.htm",
-    "note": "10款赛龙弯臂，淘宝原厂'3001034-X141青岛解放赛龙赛虎转向节上臂直拉杆臂转向弯臂'；用户自有站hbhsdz.com亦收录此号为'解放赛龙-转向直拉杆臂(加强型)3001034-X141'"
-  },
   "new-steering-arm-006": {
     "productId": "new-steering-arm-006",
     "oemNumbers": [],

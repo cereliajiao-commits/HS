@@ -1302,15 +1302,129 @@
     "category": "agricultural",
     "brand": "others",
     "image": "/images/products/imported-agricultural-007-大小疙瘩臂.webp",
-    "title": "Agricultural Part - 大小疙瘩臂",
-    "description": "Agricultural machinery component for steering and linkage assemblies.",
-    "tag": "Agricultural",
-    "titleEn": "Agricultural Part - 大小疙瘩臂",
-    "titleZh": "大小疙瘩臂",
-    "descriptionEn": "Agricultural machinery component for steering and linkage assemblies.",
-    "descriptionZh": "农机转向及连接机构配件。",
+    "title": "MTZ 820 Tractor Left Steering Arm Rod Assembly 72-2308075-01",
+    "description": "Left steering arm rod assembly and steering knuckle arm replacement for MTZ 820 tractors, OEM reference 72-2308075-01. The supplied listing indicates a 50 kg part with a 1-year warranty, testing report and factory video inspection; confirm fitment before ordering.",
+    "tag": "Tractor Steering Arm",
+    "titleEn": "MTZ 820 Tractor Left Steering Arm Rod Assembly 72-2308075-01",
+    "titleZh": "MTZ 820拖拉机左转向臂杆总成 72-2308075-01",
+    "descriptionEn": "Left steering arm rod assembly and steering knuckle arm replacement for MTZ 820 tractors, OEM reference 72-2308075-01. The supplied listing indicates a 50 kg part with a 1-year warranty, testing report and factory video inspection; confirm fitment before ordering.",
+    "descriptionZh": "适用于 MTZ 820 拖拉机的左转向臂杆总成和转向节臂替换件，OEM参考号为 72-2308075-01。提供的商品资料显示重量 50 kg、质保 1 年，可提供机械测试报告和出厂视频验货；下单前请确认车型和安装尺寸。",
+    "detailDescriptionEn": "Left steering arm rod assembly for MTZ 820 tractor steering and front axle applications. The supplied reference listing identifies the part as a steering knuckle arm replacement with OEM number 72-2308075-01, a reference weight of 50 kg, a 1-year warranty, testing report availability and factory video inspection. Confirm the left-side configuration, mounting holes and dimensions before ordering.",
+    "detailDescriptionZh": "适用于 MTZ 820 拖拉机转向及前桥系统的左转向臂杆总成，可作为转向节臂替换件。提供的参考资料显示 OEM 号为 72-2308075-01、重量 50 kg、质保 1 年，并可提供机械测试报告和出厂视频验货。下单前请确认左侧配置、安装孔位和关键尺寸。",
+    "specsEn": [
+      { "label": "Type", "value": "Left steering arm rod assembly" },
+      { "label": "OEM / OE reference", "value": "72-2308075-01" },
+      { "label": "Replacement type", "value": "Steering knuckle arm replacement" },
+      { "label": "Compatible model", "value": "MTZ 820 tractor" },
+      { "label": "Application", "value": "Tractor steering and front axle system" },
+      { "label": "Reference weight", "value": "50 kg" },
+      { "label": "Warranty", "value": "1 year" },
+      { "label": "Testing / inspection", "value": "Testing report and factory video inspection available" }
+    ],
+    "specsZh": [
+      { "label": "类型", "value": "拖拉机左转向臂杆总成" },
+      { "label": "OEM / OE参考号", "value": "72-2308075-01" },
+      { "label": "替换类型", "value": "转向节臂替换件" },
+      { "label": "兼容车型", "value": "MTZ 820 拖拉机" },
+      { "label": "适用", "value": "拖拉机转向及前桥系统" },
+      { "label": "参考重量", "value": "50 kg" },
+      { "label": "质保", "value": "1 年" },
+      { "label": "检测 / 验货", "value": "可提供机械测试报告和出厂视频验货" }
+    ],
+    "applicationsEn": [
+      "MTZ 820 tractors",
+      "MTZ tractor steering and front axle systems",
+      "Left steering knuckle arm replacement",
+      "Agricultural machinery steering linkage repair"
+    ],
+    "applicationsZh": [
+      "MTZ 820 拖拉机",
+      "MTZ 拖拉机转向及前桥系统",
+      "左转向节臂替换",
+      "农机转向连接机构维修"
+    ],
     "categoryLabelEn": "Agricultural Part",
-    "categoryLabelZh": "农机配件"
+    "categoryLabelZh": "农机配件",
+    "localized": {
+      "ru": {
+        "title": "Левый рулевой рычаг в сборе для трактора MTZ 820 72-2308075-01",
+        "description": "Левый рулевой рычаг в сборе и замена поворотного рычага для тракторов MTZ 820, справочный номер OEM 72-2308075-01. В предоставленном объявлении указаны масса 50 кг, гарантия 1 год, протокол испытаний и видеопроверка перед отгрузкой; подтвердите совместимость перед заказом.",
+        "specs": [{ "label": "Тип", "value": "Левый рулевой рычаг в сборе" }, { "label": "OEM / OE", "value": "72-2308075-01" }, { "label": "Применение", "value": "Трактор MTZ 820" }, { "label": "Масса", "value": "50 кг" }, { "label": "Гарантия", "value": "1 год" }, { "label": "Проверка", "value": "Протокол испытаний и видеоосмотр доступны" }],
+        "applications": ["Тракторы MTZ 820", "Рулевые и передние мосты тракторов MTZ", "Замена левого поворотного рычага"]
+      },
+      "ar": {
+        "title": "مجموعة ذراع التوجيه الأيسر لجرار MTZ 820 72-2308075-01",
+        "description": "مجموعة ذراع التوجيه الأيسر وبديل ذراع مفصل التوجيه لجرارات MTZ 820، برقم OEM المرجعي 72-2308075-01. يذكر الإعلان المقدم وزناً قدره 50 كجم وضماناً لمدة سنة وتوفر تقرير اختبار وفحص فيديو للمصنع؛ يرجى تأكيد التوافق قبل الطلب.",
+        "specs": [{ "label": "النوع", "value": "مجموعة ذراع التوجيه الأيسر" }, { "label": "OEM / OE", "value": "72-2308075-01" }, { "label": "التطبيق", "value": "جرار MTZ 820" }, { "label": "الوزن", "value": "50 كجم" }, { "label": "الضمان", "value": "سنة واحدة" }, { "label": "الفحص", "value": "تقرير اختبار وفحص فيديو للمصنع متاحان" }],
+        "applications": ["جرارات MTZ 820", "أنظمة توجيه ومحاور أمامية لجرارات MTZ", "استبدال ذراع مفصل التوجيه الأيسر"]
+      },
+      "es": {
+        "title": "Conjunto de brazo de dirección izquierdo para tractor MTZ 820 72-2308075-01",
+        "description": "Conjunto de brazo de dirección izquierdo y repuesto del brazo de mangueta para tractores MTZ 820, referencia OEM 72-2308075-01. El anuncio proporcionado indica 50 kg, garantía de 1 año, informe de pruebas e inspección por vídeo de fábrica; confirme la compatibilidad antes de pedir.",
+        "specs": [{ "label": "Tipo", "value": "Conjunto de brazo de dirección izquierdo" }, { "label": "OEM / OE", "value": "72-2308075-01" }, { "label": "Aplicación", "value": "Tractor MTZ 820" }, { "label": "Peso", "value": "50 kg" }, { "label": "Garantía", "value": "1 año" }, { "label": "Inspección", "value": "Informe de pruebas e inspección por vídeo disponibles" }],
+        "applications": ["Tractores MTZ 820", "Sistemas de dirección y eje delantero MTZ", "Repuesto del brazo de mangueta izquierdo"]
+      },
+      "pt": {
+        "title": "Conjunto do braço de direção esquerdo para trator MTZ 820 72-2308075-01",
+        "description": "Conjunto do braço de direção esquerdo e substituição do braço da manga de eixo para tratores MTZ 820, referência OEM 72-2308075-01. O anúncio fornecido indica 50 kg, garantia de 1 ano, relatório de testes e inspeção por vídeo na fábrica; confirme a compatibilidade antes do pedido.",
+        "specs": [{ "label": "Tipo", "value": "Conjunto do braço de direção esquerdo" }, { "label": "OEM / OE", "value": "72-2308075-01" }, { "label": "Aplicação", "value": "Trator MTZ 820" }, { "label": "Peso", "value": "50 kg" }, { "label": "Garantia", "value": "1 ano" }, { "label": "Inspeção", "value": "Relatório de testes e inspeção por vídeo disponíveis" }],
+        "applications": ["Tratores MTZ 820", "Sistemas de direção e eixo dianteiro MTZ", "Substituição do braço esquerdo da manga de eixo"]
+      },
+      "fr": {
+        "title": "Ensemble de bras de direction gauche pour tracteur MTZ 820 72-2308075-01",
+        "description": "Ensemble de bras de direction gauche et remplacement du bras de fusée pour tracteurs MTZ 820, référence OEM 72-2308075-01. L'annonce fournie indique 50 kg, une garantie d'un an, un rapport d'essai et une inspection vidéo en usine ; confirmez la compatibilité avant commande.",
+        "specs": [{ "label": "Type", "value": "Ensemble de bras de direction gauche" }, { "label": "OEM / OE", "value": "72-2308075-01" }, { "label": "Application", "value": "Tracteur MTZ 820" }, { "label": "Poids", "value": "50 kg" }, { "label": "Garantie", "value": "1 an" }, { "label": "Inspection", "value": "Rapport d'essai et inspection vidéo disponibles" }],
+        "applications": ["Tracteurs MTZ 820", "Systèmes de direction et essieu avant MTZ", "Remplacement du bras de fusée gauche"]
+      },
+      "ja": {
+        "title": "MTZ 820トラクター用左ステアリングアームASSY 72-2308075-01",
+        "description": "MTZ 820トラクター用の左ステアリングアームASSYおよびステアリングナックルアーム交換品、OEM参考番号72-2308075-01。提供資料には重量50 kg、1年保証、試験報告書と工場出荷前ビデオ検査が記載されています。注文前に適合を確認してください。",
+        "specs": [{ "label": "タイプ", "value": "左ステアリングアームASSY" }, { "label": "OEM / OE", "value": "72-2308075-01" }, { "label": "適用", "value": "MTZ 820トラクター" }, { "label": "重量", "value": "50 kg" }, { "label": "保証", "value": "1年" }, { "label": "検査", "value": "試験報告書・工場ビデオ検査対応" }],
+        "applications": ["MTZ 820トラクター", "MTZトラクターのステアリング・フロントアクスル", "左ステアリングナックルアーム交換"]
+      },
+      "ko": {
+        "title": "MTZ 820 트랙터용 좌측 스티어링 암 로드 어셈블리 72-2308075-01",
+        "description": "MTZ 820 트랙터용 좌측 스티어링 암 로드 어셈블리 및 스티어링 너클 암 교체품이며 OEM 참고 번호는 72-2308075-01입니다. 제공 자료에는 중량 50 kg, 1년 보증, 시험 보고서 및 공장 출하 영상 검사가 표시되어 있으므로 주문 전 호환성을 확인하십시오.",
+        "specs": [{ "label": "유형", "value": "좌측 스티어링 암 로드 어셈블리" }, { "label": "OEM / OE", "value": "72-2308075-01" }, { "label": "적용", "value": "MTZ 820 트랙터" }, { "label": "중량", "value": "50 kg" }, { "label": "보증", "value": "1년" }, { "label": "검사", "value": "시험 보고서 및 공장 영상 검사 가능" }],
+        "applications": ["MTZ 820 트랙터", "MTZ 트랙터 스티어링 및 프론트 액슬 시스템", "좌측 스티어링 너클 암 교체"]
+      },
+      "de": {
+        "title": "Linke Lenkarm-Baugruppe für MTZ-820-Traktor 72-2308075-01",
+        "description": "Linke Lenkarm-Baugruppe und Ersatz für den Achsschenkelarm von MTZ-820-Traktoren, OEM-Referenz 72-2308075-01. Die bereitgestellte Anzeige nennt 50 kg, ein Jahr Garantie, Prüfbericht und Werksvideoinspektion; Kompatibilität vor der Bestellung bestätigen.",
+        "specs": [{ "label": "Typ", "value": "Linke Lenkarm-Baugruppe" }, { "label": "OEM / OE", "value": "72-2308075-01" }, { "label": "Anwendung", "value": "MTZ-820-Traktor" }, { "label": "Gewicht", "value": "50 kg" }, { "label": "Garantie", "value": "1 Jahr" }, { "label": "Prüfung", "value": "Prüfbericht und Werksvideoinspektion verfügbar" }],
+        "applications": ["MTZ-820-Traktoren", "Lenk- und Vorderachssysteme von MTZ-Traktoren", "Ersatz des linken Achsschenkelarms"]
+      },
+      "it": {
+        "title": "Gruppo braccio di sterzo sinistro per trattore MTZ 820 72-2308075-01",
+        "description": "Gruppo braccio di sterzo sinistro e ricambio del braccio del fuso per trattori MTZ 820, riferimento OEM 72-2308075-01. L'annuncio fornito indica 50 kg, garanzia di 1 anno, rapporto di prova e ispezione video in fabbrica; verificare la compatibilità prima dell'ordine.",
+        "specs": [{ "label": "Tipo", "value": "Gruppo braccio di sterzo sinistro" }, { "label": "OEM / OE", "value": "72-2308075-01" }, { "label": "Applicazione", "value": "Trattore MTZ 820" }, { "label": "Peso", "value": "50 kg" }, { "label": "Garanzia", "value": "1 anno" }, { "label": "Ispezione", "value": "Rapporto di prova e ispezione video disponibili" }],
+        "applications": ["Trattori MTZ 820", "Sistemi di sterzo e assale anteriore MTZ", "Sostituzione del braccio del fuso sinistro"]
+      },
+      "nl": {
+        "title": "Linker stuurarmassemblage voor MTZ 820-tractor 72-2308075-01",
+        "description": "Linker stuurarmassemblage en vervanging van de fuseearm voor MTZ 820-tractoren, OEM-referentie 72-2308075-01. De aangeleverde advertentie vermeldt 50 kg, 1 jaar garantie, testrapport en video-inspectie in de fabriek; controleer de compatibiliteit vóór bestelling.",
+        "specs": [{ "label": "Type", "value": "Linker stuurarmassemblage" }, { "label": "OEM / OE", "value": "72-2308075-01" }, { "label": "Toepassing", "value": "MTZ 820-tractor" }, { "label": "Gewicht", "value": "50 kg" }, { "label": "Garantie", "value": "1 jaar" }, { "label": "Inspectie", "value": "Testrapport en video-inspectie in de fabriek beschikbaar" }],
+        "applications": ["MTZ 820-tractoren", "Stuur- en voorassystemen van MTZ-tractoren", "Vervanging van de linker fuseearm"]
+      },
+      "tr": {
+        "title": "MTZ 820 traktör sol direksiyon kolu çubuk komple 72-2308075-01",
+        "description": "MTZ 820 traktörler için sol direksiyon kolu çubuk komple ve direksiyon mafsalı kolu yedek parçası, OEM referansı 72-2308075-01. Sağlanan ilanda 50 kg, 1 yıl garanti, test raporu ve fabrika video denetimi belirtilir; siparişten önce uyumluluğu doğrulayın.",
+        "specs": [{ "label": "Tip", "value": "Sol direksiyon kolu çubuk komple" }, { "label": "OEM / OE", "value": "72-2308075-01" }, { "label": "Uygulama", "value": "MTZ 820 traktörü" }, { "label": "Ağırlık", "value": "50 kg" }, { "label": "Garanti", "value": "1 yıl" }, { "label": "Denetim", "value": "Test raporu ve fabrika video denetimi mevcut" }],
+        "applications": ["MTZ 820 traktörleri", "MTZ traktör direksiyon ve ön aks sistemleri", "Sol direksiyon mafsalı kolu değişimi"]
+      },
+      "pl": {
+        "title": "Lewy zespół ramienia kierowniczego do ciągnika MTZ 820 72-2308075-01",
+        "description": "Lewy zespół ramienia kierowniczego i zamiennik ramienia zwrotnicy do ciągników MTZ 820, numer referencyjny OEM 72-2308075-01. Dostarczona oferta podaje masę 50 kg, gwarancję 1 rok, raport z testów i kontrolę wideo w fabryce; przed zamówieniem potwierdź kompatybilność.",
+        "specs": [{ "label": "Typ", "value": "Lewy zespół ramienia kierowniczego" }, { "label": "OEM / OE", "value": "72-2308075-01" }, { "label": "Zastosowanie", "value": "Ciągnik MTZ 820" }, { "label": "Masa", "value": "50 kg" }, { "label": "Gwarancja", "value": "1 rok" }, { "label": "Kontrola", "value": "Raport z testów i kontrola wideo w fabryce dostępne" }],
+        "applications": ["Ciągniki MTZ 820", "Układy kierownicze i przednie osie ciągników MTZ", "Wymiana lewego ramienia zwrotnicy"]
+      },
+      "id": {
+        "title": "Rakitan lengan kemudi kiri traktor MTZ 820 72-2308075-01",
+        "description": "Rakitan lengan kemudi kiri dan pengganti lengan knuckle kemudi untuk traktor MTZ 820, referensi OEM 72-2308075-01. Penawaran yang diberikan mencantumkan berat 50 kg, garansi 1 tahun, laporan pengujian, dan inspeksi video pabrik; pastikan kompatibilitas sebelum memesan.",
+        "specs": [{ "label": "Jenis", "value": "Rakitan lengan kemudi kiri" }, { "label": "OEM / OE", "value": "72-2308075-01" }, { "label": "Aplikasi", "value": "Traktor MTZ 820" }, { "label": "Berat", "value": "50 kg" }, { "label": "Garansi", "value": "1 tahun" }, { "label": "Pemeriksaan", "value": "Laporan pengujian dan inspeksi video pabrik tersedia" }],
+        "applications": ["Traktor MTZ 820", "Sistem kemudi dan gandar depan traktor MTZ", "Penggantian lengan knuckle kemudi kiri"]
+      }
+    }
   },
   {
     "id": "new-agricultural-008",

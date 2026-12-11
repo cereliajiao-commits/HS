@@ -688,9 +688,9 @@ export const importedProductCards = [
     category: 'agricultural',
     brand: 'others',
     image: '/images/products/imported-agricultural-007-大小疙瘩臂.webp',
-    description: 'Agricultural machinery component for steering and linkage assemblies.',
-    tag: 'Agricultural',
-    title: 'Agricultural Machinery Part - Model',
+    description: 'Left steering arm rod assembly and steering knuckle arm replacement for MTZ 820 tractors, OEM reference 72-2308075-01. The supplied listing indicates a 50 kg part with a 1-year warranty, testing report and factory video inspection; confirm fitment before ordering.',
+    tag: 'Tractor Steering Arm',
+    title: 'MTZ 820 Tractor Left Steering Arm Rod Assembly 72-2308075-01',
   },
   {
     id: 'new-agricultural-008',

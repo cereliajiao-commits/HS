@@ -957,11 +957,13 @@ export const oemReferences: Record<string, OemReference> = {
   },
   "new-agricultural-007": {
     "productId": "new-agricultural-007",
-    "oemNumbers": [],
-    "vehicleApplication": "外贸通用农机臂件（大小疙瘩臂）",
-    "confidence": "未查到",
+    "oemNumbers": [
+      "72-2308075-01"
+    ],
+    "vehicleApplication": "MTZ 820拖拉机左转向臂杆总成及转向节臂替换应用",
+    "confidence": "用户提供",
     "sourceUrl": "",
-    "note": "'大小疙瘩臂'为外贸俗称，指带凸起球头座的悬挂臂/转向臂，无明确机型，检索未匹配到OE图号。"
+    "note": "根据用户提供的参考资料及补充信息更新：产品为拖拉机左转向臂杆总成、转向节臂替换件，OEM参考号72-2308075-01，与MTZ 820兼容。资料同时显示重量50 kg、质保1年，可提供机械测试报告和出厂视频验货。下单前请核对左侧配置、安装孔位和关键尺寸。"
   },
   "new-agricultural-008": {
     "productId": "new-agricultural-008",

@@ -1233,8 +1233,8 @@ export const importedProductDetails = {
       { label: 'Application', value: 'MTZ tractor linkage' },
       { label: 'OEM / OE', value: '70-3001040' },
       { label: 'Material', value: 'Forged steel' },
-      { label: 'Reference weight', value: '8 kg' },
-      { label: 'Reference warranty', value: '6 months' },
+      { label: 'Weight', value: '8 kg' },
+      { label: 'Warranty', value: '6 months' },
       { label: 'Supply', value: 'OEM / aftermarket replacement' },
     ],
     applications: [
@@ -1305,9 +1305,8 @@ export const importedProductDetails = {
       { label: 'Replacement type', value: 'Steering knuckle arm replacement' },
       { label: 'Compatible model', value: 'MTZ 820 tractor' },
       { label: 'Application', value: 'Tractor steering and front axle system' },
-      { label: 'Reference weight', value: '50 kg' },
+      { label: 'Weight', value: '50 kg' },
       { label: 'Warranty', value: '1 year' },
-      { label: 'Testing / inspection', value: 'Testing report and factory video inspection available' },
     ],
     applications: [
       'MTZ 820 tractors',
@@ -1347,7 +1346,7 @@ export const importedProductDetails = {
       { label: 'Side / configuration', value: 'Left and right rods; left extension rod reference included' },
       { label: 'Compatible application', value: 'MTZ / Belarus tractors' },
       { label: 'Use', value: 'Tractor linkage and steering connection' },
-      { label: 'Reference warranty', value: '3 months' },
+      { label: 'Warranty', value: '3 months' },
     ],
     applications: [
       'MTZ tractors',
@@ -1366,8 +1365,7 @@ export const importedProductDetails = {
       { label: 'OEM / OE reference', value: '25.31.133' },
       { label: 'Compatible models', value: 'T25 / T40 tractors' },
       { label: 'Application', value: 'Tractor steering and linkage system' },
-      { label: 'Reference weight', value: '3.66 kg' },
-      { label: 'Origin', value: 'Hebei, China' },
+      { label: 'Weight', value: '3.66 kg' },
       { label: 'Warranty', value: '1 year' },
     ],
     applications: [

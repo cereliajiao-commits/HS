@@ -2306,14 +2306,14 @@ export const importedProductContent = {
   'new-agricultural-003': {
     en: {
       title: 'MTZ Tractor Lifting Arm 70-3001040',
-      description: 'Forged steel lifting arm for MTZ tractor agricultural machinery and linkage applications. The supplied reference listing identifies the part as 70-3001040, with an indicated weight of 8 kg and a 6-month warranty. Confirm the tractor series, mounting dimensions and complete linkage configuration before ordering.',
+      description: 'Forged steel lifting arm for MTZ tractor agricultural machinery and linkage applications. Model 70-3001040, weight 8 kg and 6-month warranty. Confirm the tractor series, mounting dimensions and complete linkage configuration before ordering.',
       specs: [
         { label: 'Type', value: 'Agricultural machinery lifting arm' },
         { label: 'Application', value: 'MTZ tractor linkage' },
         { label: 'OEM / OE', value: '70-3001040' },
         { label: 'Material', value: 'Forged steel' },
-        { label: 'Reference weight', value: '8 kg' },
-        { label: 'Reference warranty', value: '6 months' },
+        { label: 'Weight', value: '8 kg' },
+        { label: 'Warranty', value: '6 months' },
         { label: 'Supply', value: 'OEM / aftermarket replacement' },
       ],
       applications: [
@@ -2324,14 +2324,14 @@ export const importedProductContent = {
     },
     zh: {
       title: 'MTZ拖拉机提升臂 70-3001040',
-      description: '适用于 MTZ 拖拉机农机及连接机构的锻造钢提升臂。提供的参考资料将该产品标为 70-3001040，标注重量约 8 kg、质保期 6 个月。下单前请确认拖拉机系列、安装尺寸和完整连接机构配置。',
+      description: '适用于 MTZ 拖拉机农机及连接机构的锻造钢提升臂。型号 70-3001040，重量 8 kg，质保期 6 个月。下单前请确认拖拉机系列、安装尺寸和完整连接机构配置。',
       specs: [
         { label: '类型', value: '农机提升臂' },
         { label: '适用', value: 'MTZ 拖拉机连接机构' },
         { label: 'OEM / OE', value: '70-3001040' },
         { label: '材质', value: '锻造钢' },
-        { label: '参考重量', value: '8 kg' },
-        { label: '参考质保', value: '6 个月' },
+        { label: '重量', value: '8 kg' },
+        { label: '质保', value: '6 个月' },
         { label: '供货', value: 'OEM / 售后替换' },
       ],
       applications: [
@@ -2343,14 +2343,14 @@ export const importedProductContent = {
     localized: {
       ru: {
         title: 'Подъемный рычаг для трактора MTZ 70-3001040',
-        description: 'Подъемный рычаг из кованой стали для механизмов навески тракторов MTZ, OEM-номер 70-3001040. В предоставленном объявлении указаны масса 8 кг и гарантия 6 месяцев; перед заказом подтвердите модель трактора и монтажные размеры.',
+        description: 'Подъемный рычаг из кованой стали для механизмов навески тракторов MTZ, OEM-номер 70-3001040. Товар весит 8 кг, гарантия составляет 6 месяцев; перед заказом подтвердите модель трактора и монтажные размеры.',
         specs: [
           { label: 'Тип', value: 'Подъемный рычаг сельхозтехники' },
           { label: 'Применение', value: 'Навеска трактора MTZ' },
           { label: 'OEM / OE', value: '70-3001040' },
           { label: 'Материал', value: 'Кованая сталь' },
-          { label: 'Справочная масса', value: '8 кг' },
-          { label: 'Справочная гарантия', value: '6 месяцев' },
+          { label: 'Масса', value: '8 кг' },
+          { label: 'Гарантия', value: '6 месяцев' },
         ],
         applications: [
           'Тракторы MTZ',
@@ -2360,7 +2360,7 @@ export const importedProductContent = {
       },
       ar: {
         title: 'ذراع رفع جرار MTZ 70-3001040',
-        description: 'ذراع رفع من الفولاذ المطروق لآليات ربط جرارات MTZ، برقم OEM ‏70-3001040. يذكر الإعلان المقدم وزن 8 كجم وضماناً لمدة 6 أشهر؛ يرجى تأكيد طراز الجرار وأبعاد التثبيت قبل الطلب.',
+        description: 'ذراع رفع من الفولاذ المطروق لآليات ربط جرارات MTZ، برقم OEM ‏70-3001040. وزن المنتج 8 كجم وضمانه 6 أشهر؛ يرجى تأكيد طراز الجرار وأبعاد التثبيت قبل الطلب.',
         specs: [
           { label: 'النوع', value: 'ذراع رفع للآلات الزراعية' },
           { label: 'التطبيق', value: 'وصلة جرار MTZ' },
@@ -2377,14 +2377,14 @@ export const importedProductContent = {
       },
       es: {
         title: 'Brazo elevador para tractor MTZ 70-3001040',
-        description: 'Brazo elevador de acero forjado para los mecanismos de enganche de tractores MTZ, referencia OEM 70-3001040. El anuncio proporcionado indica un peso de 8 kg y una garantía de 6 meses; confirme el modelo del tractor y las dimensiones de montaje antes de pedir.',
+        description: 'Brazo elevador de acero forjado para los mecanismos de enganche de tractores MTZ, referencia OEM 70-3001040. El producto pesa 8 kg y tiene una garantía de 6 meses; confirme el modelo del tractor y las dimensiones de montaje antes de pedir.',
         specs: [
           { label: 'Tipo', value: 'Brazo elevador de maquinaria agrícola' },
           { label: 'Aplicación', value: 'Enganche de tractor MTZ' },
           { label: 'OEM / OE', value: '70-3001040' },
           { label: 'Material', value: 'Acero forjado' },
-          { label: 'Peso de referencia', value: '8 kg' },
-          { label: 'Garantía de referencia', value: '6 meses' },
+          { label: 'Peso', value: '8 kg' },
+          { label: 'Garantía', value: '6 meses' },
         ],
         applications: [
           'Tractores MTZ',
@@ -2394,14 +2394,14 @@ export const importedProductContent = {
       },
       pt: {
         title: 'Braço de elevação para trator MTZ 70-3001040',
-        description: 'Braço de elevação de aço forjado para os mecanismos de engate de tratores MTZ, referência OEM 70-3001040. O anúncio fornecido indica peso de 8 kg e garantia de 6 meses; confirme o modelo do trator e as dimensões de montagem antes do pedido.',
+        description: 'Braço de elevação de aço forjado para os mecanismos de engate de tratores MTZ, referência OEM 70-3001040. O produto pesa 8 kg e tem garantia de 6 meses; confirme o modelo do trator e as dimensões de montagem antes do pedido.',
         specs: [
           { label: 'Tipo', value: 'Braço de elevação de máquinas agrícolas' },
           { label: 'Aplicação', value: 'Engate de trator MTZ' },
           { label: 'OEM / OE', value: '70-3001040' },
           { label: 'Material', value: 'Aço forjado' },
-          { label: 'Peso de referência', value: '8 kg' },
-          { label: 'Garantia de referência', value: '6 meses' },
+          { label: 'Peso', value: '8 kg' },
+          { label: 'Garantia', value: '6 meses' },
         ],
         applications: [
           'Tratores MTZ',
@@ -2411,14 +2411,14 @@ export const importedProductContent = {
       },
       fr: {
         title: 'Bras de relevage pour tracteur MTZ 70-3001040',
-        description: 'Bras de relevage en acier forgé pour les mécanismes d\'attelage des tracteurs MTZ, référence OEM 70-3001040. L\'annonce fournie indique un poids de 8 kg et une garantie de 6 mois ; confirmez le modèle du tracteur et les dimensions de montage avant commande.',
+        description: 'Bras de relevage en acier forgé pour les mécanismes d\'attelage des tracteurs MTZ, référence OEM 70-3001040. Le produit pèse 8 kg et bénéficie d’une garantie de 6 mois ; confirmez le modèle du tracteur et les dimensions de montage avant commande.',
         specs: [
           { label: 'Type', value: 'Bras de relevage de machine agricole' },
           { label: 'Application', value: 'Attelage de tracteur MTZ' },
           { label: 'OEM / OE', value: '70-3001040' },
           { label: 'Matière', value: 'Acier forgé' },
-          { label: 'Poids indicatif', value: '8 kg' },
-          { label: 'Garantie indicative', value: '6 mois' },
+          { label: 'Poids', value: '8 kg' },
+          { label: 'Garantie', value: '6 mois' },
         ],
         applications: [
           'Tracteurs MTZ',
@@ -2428,14 +2428,14 @@ export const importedProductContent = {
       },
       ja: {
         title: 'MTZトラクター用リフトアーム 70-3001040',
-        description: 'MTZトラクターのリンク機構用鍛造鋼リフトアーム、OEM番号70-3001040。提供資料には重量8 kg、保証6か月と記載されています。注文前にトラクター型式と取付寸法を確認してください。',
+        description: 'MTZトラクターのリンク機構用鍛造鋼リフトアーム、OEM番号70-3001040。重量8 kg、保証6か月です。注文前にトラクター型式と取付寸法を確認してください。',
         specs: [
           { label: 'タイプ', value: '農業機械用リフトアーム' },
           { label: '適用', value: 'MTZトラクターのリンク機構' },
           { label: 'OEM / OE', value: '70-3001040' },
           { label: '材質', value: '鍛造鋼' },
-          { label: '参考重量', value: '8 kg' },
-          { label: '参考保証', value: '6か月' },
+          { label: '重量', value: '8 kg' },
+          { label: '保証', value: '6か月' },
         ],
         applications: [
           'MTZトラクター',
@@ -2445,14 +2445,14 @@ export const importedProductContent = {
       },
       ko: {
         title: 'MTZ 트랙터 리프트 암 70-3001040',
-        description: 'MTZ 트랙터 링크 장치용 단조강 리프트 암이며 OEM 번호는 70-3001040입니다. 제공 자료에는 중량 8 kg과 6개월 보증이 표시되어 있으므로 주문 전 트랙터 모델과 장착 치수를 확인하십시오.',
+        description: 'MTZ 트랙터 링크 장치용 단조강 리프트 암이며 OEM 번호는 70-3001040입니다. 제품 중량은 8 kg이고 보증 기간은 6개월이므로 주문 전 트랙터 모델과 장착 치수를 확인하십시오.',
         specs: [
           { label: '유형', value: '농업 기계 리프트 암' },
           { label: '적용', value: 'MTZ 트랙터 링크 장치' },
           { label: 'OEM / OE', value: '70-3001040' },
           { label: '재질', value: '단조강' },
-          { label: '참고 중량', value: '8 kg' },
-          { label: '참고 보증', value: '6개월' },
+          { label: '중량', value: '8 kg' },
+          { label: '보증', value: '6개월' },
         ],
         applications: [
           'MTZ 트랙터',
@@ -2462,14 +2462,14 @@ export const importedProductContent = {
       },
       de: {
         title: 'Hubarm für MTZ-Traktor 70-3001040',
-        description: 'Geschmiedeter Stahl-Hubarm für die Heckhydraulik von MTZ-Traktoren, OEM-Referenz 70-3001040. Die bereitgestellte Anzeige nennt 8 kg Gewicht und 6 Monate Garantie; Traktormodell und Montageabmessungen vor der Bestellung bestätigen.',
+        description: 'Geschmiedeter Stahl-Hubarm für die Heckhydraulik von MTZ-Traktoren, OEM-Referenz 70-3001040. Das Produkt wiegt 8 kg und hat 6 Monate Garantie; Traktormodell und Montageabmessungen vor der Bestellung bestätigen.',
         specs: [
           { label: 'Typ', value: 'Hubarm für Landmaschinen' },
           { label: 'Anwendung', value: 'MTZ-Traktor-Heckhydraulik' },
           { label: 'OEM / OE', value: '70-3001040' },
           { label: 'Material', value: 'Geschmiedeter Stahl' },
-          { label: 'Referenzgewicht', value: '8 kg' },
-          { label: 'Referenzgarantie', value: '6 Monate' },
+          { label: 'Gewicht', value: '8 kg' },
+          { label: 'Garantie', value: '6 Monate' },
         ],
         applications: [
           'MTZ-Traktoren',
@@ -2479,7 +2479,7 @@ export const importedProductContent = {
       },
       it: {
         title: 'Braccio di sollevamento per trattore MTZ 70-3001040',
-        description: 'Braccio di sollevamento in acciaio forgiato per i collegamenti dei trattori MTZ, riferimento OEM 70-3001040. L\'annuncio fornito indica un peso di 8 kg e una garanzia di 6 mesi; verificare modello del trattore e dimensioni di montaggio prima dell\'ordine.',
+        description: 'Braccio di sollevamento in acciaio forgiato per i collegamenti dei trattori MTZ, riferimento OEM 70-3001040. Il prodotto pesa 8 kg e ha una garanzia di 6 mesi; verificare modello del trattore e dimensioni di montaggio prima dell\'ordine.',
         specs: [
           { label: 'Tipo', value: 'Braccio di sollevamento per macchine agricole' },
           { label: 'Applicazione', value: 'Collegamento del trattore MTZ' },
@@ -2496,14 +2496,14 @@ export const importedProductContent = {
       },
       nl: {
         title: 'Hefarm voor MTZ-tractor 70-3001040',
-        description: 'Gesmede stalen hefarm voor de hefinrichting van MTZ-tractoren, OEM-referentie 70-3001040. De aangeleverde advertentie vermeldt 8 kg en 6 maanden garantie; controleer tractormodel en montageafmetingen vóór bestelling.',
+        description: 'Gesmede stalen hefarm voor de hefinrichting van MTZ-tractoren, OEM-referentie 70-3001040. Het product weegt 8 kg en heeft 6 maanden garantie; controleer tractormodel en montageafmetingen vóór bestelling.',
         specs: [
           { label: 'Type', value: 'Hefarm voor landbouwmachines' },
           { label: 'Toepassing', value: 'Hefinrichting van MTZ-tractor' },
           { label: 'OEM / OE', value: '70-3001040' },
           { label: 'Materiaal', value: 'Gesmeed staal' },
-          { label: 'Referentiegewicht', value: '8 kg' },
-          { label: 'Referentiegarantie', value: '6 maanden' },
+          { label: 'Gewicht', value: '8 kg' },
+          { label: 'Garantie', value: '6 maanden' },
         ],
         applications: [
           'MTZ-tractoren',
@@ -2513,7 +2513,7 @@ export const importedProductContent = {
       },
       tr: {
         title: 'MTZ traktör kaldırma kolu 70-3001040',
-        description: 'MTZ traktör bağlantı mekanizmaları için dövme çelik kaldırma kolu, OEM referansı 70-3001040. Sağlanan ilanda 8 kg ağırlık ve 6 ay garanti belirtilir; siparişten önce traktör modelini ve montaj ölçülerini doğrulayın.',
+        description: 'MTZ traktör bağlantı mekanizmaları için dövme çelik kaldırma kolu, OEM referansı 70-3001040. Ürün 8 kg ağırlığındadır ve 6 ay garantilidir; siparişten önce traktör modelini ve montaj ölçülerini doğrulayın.',
         specs: [
           { label: 'Tip', value: 'Tarım makinesi kaldırma kolu' },
           { label: 'Uygulama', value: 'MTZ traktör bağlantısı' },
@@ -2530,14 +2530,14 @@ export const importedProductContent = {
       },
       pl: {
         title: 'Ramię podnośnika do ciągnika MTZ 70-3001040',
-        description: 'Kute stalowe ramię podnośnika do mechanizmu zawieszenia ciągników MTZ, numer OEM 70-3001040. Dostarczona oferta podaje masę 8 kg i gwarancję 6 miesięcy; przed zamówieniem potwierdź model ciągnika i wymiary montażowe.',
+        description: 'Kute stalowe ramię podnośnika do mechanizmu zawieszenia ciągników MTZ, numer OEM 70-3001040. Produkt waży 8 kg i ma 6 miesięcy gwarancji; przed zamówieniem potwierdź model ciągnika i wymiary montażowe.',
         specs: [
           { label: 'Typ', value: 'Ramię podnośnika maszyny rolniczej' },
           { label: 'Zastosowanie', value: 'Mechanizm zawieszenia ciągnika MTZ' },
           { label: 'OEM / OE', value: '70-3001040' },
           { label: 'Materiał', value: 'Stal kuta' },
-          { label: 'Masa referencyjna', value: '8 kg' },
-          { label: 'Gwarancja referencyjna', value: '6 miesięcy' },
+          { label: 'Masa', value: '8 kg' },
+          { label: 'Gwarancja', value: '6 miesięcy' },
         ],
         applications: [
           'Ciągniki MTZ',
@@ -2547,14 +2547,14 @@ export const importedProductContent = {
       },
       id: {
         title: 'Lengan pengangkat traktor MTZ 70-3001040',
-        description: 'Lengan pengangkat baja tempa untuk mekanisme linkage traktor MTZ, referensi OEM 70-3001040. Penawaran yang diberikan mencantumkan berat 8 kg dan garansi 6 bulan; pastikan model traktor dan dimensi pemasangan sebelum memesan.',
+        description: 'Lengan pengangkat baja tempa untuk mekanisme linkage traktor MTZ, referensi OEM 70-3001040. Produk berbobot 8 kg dan bergaransi 6 bulan; pastikan model traktor dan dimensi pemasangan sebelum memesan.',
         specs: [
           { label: 'Jenis', value: 'Lengan pengangkat mesin pertanian' },
           { label: 'Aplikasi', value: 'Linkage traktor MTZ' },
           { label: 'OEM / OE', value: '70-3001040' },
           { label: 'Material', value: 'Baja tempa' },
-          { label: 'Berat referensi', value: '8 kg' },
-          { label: 'Garansi referensi', value: '6 bulan' },
+          { label: 'Berat', value: '8 kg' },
+          { label: 'Garansi', value: '6 bulan' },
         ],
         applications: [
           'Traktor MTZ',
@@ -2663,16 +2663,15 @@ export const importedProductContent = {
   'new-agricultural-007': {
     en: {
       title: 'MTZ 820 Tractor Left Steering Arm Rod Assembly 72-2308075-01',
-      description: 'Left steering arm rod assembly for MTZ 820 tractor steering and front axle applications. The supplied reference listing identifies the part as a steering knuckle arm replacement with OEM number 72-2308075-01, a reference weight of 50 kg, a 1-year warranty, testing report availability and factory video inspection. Confirm the left-side configuration, mounting holes and dimensions before ordering.',
+      description: 'Left steering arm rod assembly for MTZ 820 tractor steering and front axle applications. Steering knuckle arm replacement with OEM number 72-2308075-01, weight 50 kg and 1-year warranty. Confirm the left-side configuration, mounting holes and dimensions before ordering.',
       specs: [
         { label: 'Type', value: 'Left steering arm rod assembly' },
         { label: 'OEM / OE reference', value: '72-2308075-01' },
         { label: 'Replacement type', value: 'Steering knuckle arm replacement' },
         { label: 'Compatible model', value: 'MTZ 820 tractor' },
         { label: 'Application', value: 'Tractor steering and front axle system' },
-        { label: 'Reference weight', value: '50 kg' },
+        { label: 'Weight', value: '50 kg' },
         { label: 'Warranty', value: '1 year' },
-        { label: 'Testing / inspection', value: 'Testing report and factory video inspection available' },
       ],
       applications: [
         'MTZ 820 tractors',
@@ -2683,16 +2682,15 @@ export const importedProductContent = {
     },
     zh: {
       title: 'MTZ 820拖拉机左转向臂杆总成 72-2308075-01',
-      description: '适用于 MTZ 820 拖拉机转向及前桥系统的左转向臂杆总成，可作为转向节臂替换件。提供的参考资料显示 OEM 号为 72-2308075-01、重量 50 kg、质保 1 年，并可提供机械测试报告和出厂视频验货。下单前请确认左侧配置、安装孔位和关键尺寸。',
+      description: '适用于 MTZ 820 拖拉机转向及前桥系统的左转向臂杆总成，可作为转向节臂替换件。OEM号 72-2308075-01，重量 50 kg，质保 1 年。下单前请确认左侧配置、安装孔位和关键尺寸。',
       specs: [
         { label: '类型', value: '拖拉机左转向臂杆总成' },
         { label: 'OEM / OE参考号', value: '72-2308075-01' },
         { label: '替换类型', value: '转向节臂替换件' },
         { label: '兼容车型', value: 'MTZ 820 拖拉机' },
         { label: '适用', value: '拖拉机转向及前桥系统' },
-        { label: '参考重量', value: '50 kg' },
+        { label: '重量', value: '50 kg' },
         { label: '质保', value: '1 年' },
-        { label: '检测 / 验货', value: '可提供机械测试报告和出厂视频验货' },
       ],
       applications: [
         'MTZ 820 拖拉机',
@@ -2704,14 +2702,13 @@ export const importedProductContent = {
     localized: {
       ru: {
         title: 'Левый рулевой рычаг в сборе для трактора MTZ 820 72-2308075-01',
-        description: 'Левый рулевой рычаг в сборе и замена поворотного рычага для тракторов MTZ 820, справочный номер OEM 72-2308075-01. В предоставленном объявлении указаны масса 50 кг, гарантия 1 год, протокол испытаний и видеопроверка перед отгрузкой; подтвердите совместимость перед заказом.',
+        description: 'Левый рулевой рычаг в сборе и замена поворотного рычага для тракторов MTZ 820, справочный номер OEM 72-2308075-01. Товар весит 50 кг, гарантия составляет 1 год; подтвердите совместимость перед заказом.',
         specs: [
           { label: 'Тип', value: 'Левый рулевой рычаг в сборе' },
           { label: 'OEM / OE', value: '72-2308075-01' },
           { label: 'Применение', value: 'Трактор MTZ 820' },
           { label: 'Масса', value: '50 кг' },
           { label: 'Гарантия', value: '1 год' },
-          { label: 'Проверка', value: 'Протокол испытаний и видеоосмотр доступны' },
         ],
         applications: [
           'Тракторы MTZ 820',
@@ -2721,7 +2718,7 @@ export const importedProductContent = {
       },
       ar: {
         title: 'مجموعة ذراع التوجيه الأيسر لجرار MTZ 820 72-2308075-01',
-        description: 'مجموعة ذراع التوجيه الأيسر وبديل ذراع مفصل التوجيه لجرارات MTZ 820، برقم OEM المرجعي 72-2308075-01. يذكر الإعلان المقدم وزناً قدره 50 كجم وضماناً لمدة سنة وتوفر تقرير اختبار وفحص فيديو للمصنع؛ يرجى تأكيد التوافق قبل الطلب.',
+        description: 'مجموعة ذراع التوجيه الأيسر وبديل ذراع مفصل التوجيه لجرارات MTZ 820، برقم OEM المرجعي 72-2308075-01. وزن المنتج 50 كجم وضمانه سنة واحدة؛ يرجى تأكيد التوافق قبل الطلب.',
         specs: [
           { label: 'النوع', value: 'مجموعة ذراع التوجيه الأيسر' },
           { label: 'OEM / OE', value: '72-2308075-01' },
@@ -2738,14 +2735,13 @@ export const importedProductContent = {
       },
       es: {
         title: 'Conjunto de brazo de dirección izquierdo para tractor MTZ 820 72-2308075-01',
-        description: 'Conjunto de brazo de dirección izquierdo y repuesto del brazo de mangueta para tractores MTZ 820, referencia OEM 72-2308075-01. El anuncio proporcionado indica 50 kg, garantía de 1 año, informe de pruebas e inspección por vídeo de fábrica; confirme la compatibilidad antes de pedir.',
+        description: 'Conjunto de brazo de dirección izquierdo y repuesto del brazo de mangueta para tractores MTZ 820, referencia OEM 72-2308075-01. El producto pesa 50 kg y tiene una garantía de 1 año; confirme la compatibilidad antes de pedir.',
         specs: [
           { label: 'Tipo', value: 'Conjunto de brazo de dirección izquierdo' },
           { label: 'OEM / OE', value: '72-2308075-01' },
           { label: 'Aplicación', value: 'Tractor MTZ 820' },
           { label: 'Peso', value: '50 kg' },
           { label: 'Garantía', value: '1 año' },
-          { label: 'Inspección', value: 'Informe de pruebas e inspección por vídeo disponibles' },
         ],
         applications: [
           'Tractores MTZ 820',
@@ -2755,14 +2751,13 @@ export const importedProductContent = {
       },
       pt: {
         title: 'Conjunto do braço de direção esquerdo para trator MTZ 820 72-2308075-01',
-        description: 'Conjunto do braço de direção esquerdo e substituição do braço da manga de eixo para tratores MTZ 820, referência OEM 72-2308075-01. O anúncio fornecido indica 50 kg, garantia de 1 ano, relatório de testes e inspeção por vídeo na fábrica; confirme a compatibilidade antes do pedido.',
+        description: 'Conjunto do braço de direção esquerdo e substituição do braço da manga de eixo para tratores MTZ 820, referência OEM 72-2308075-01. O produto pesa 50 kg e tem garantia de 1 ano; confirme a compatibilidade antes do pedido.',
         specs: [
           { label: 'Tipo', value: 'Conjunto do braço de direção esquerdo' },
           { label: 'OEM / OE', value: '72-2308075-01' },
           { label: 'Aplicação', value: 'Trator MTZ 820' },
           { label: 'Peso', value: '50 kg' },
           { label: 'Garantia', value: '1 ano' },
-          { label: 'Inspeção', value: 'Relatório de testes e inspeção por vídeo disponíveis' },
         ],
         applications: [
           'Tratores MTZ 820',
@@ -2772,14 +2767,13 @@ export const importedProductContent = {
       },
       fr: {
         title: 'Ensemble de bras de direction gauche pour tracteur MTZ 820 72-2308075-01',
-        description: 'Ensemble de bras de direction gauche et remplacement du bras de fusée pour tracteurs MTZ 820, référence OEM 72-2308075-01. L\'annonce fournie indique 50 kg, une garantie d\'un an, un rapport d\'essai et une inspection vidéo en usine ; confirmez la compatibilité avant commande.',
+        description: 'Ensemble de bras de direction gauche et remplacement du bras de fusée pour tracteurs MTZ 820, référence OEM 72-2308075-01. Le produit pèse 50 kg et bénéficie d\'une garantie d\'un an ; confirmez la compatibilité avant commande.',
         specs: [
           { label: 'Type', value: 'Ensemble de bras de direction gauche' },
           { label: 'OEM / OE', value: '72-2308075-01' },
           { label: 'Application', value: 'Tracteur MTZ 820' },
           { label: 'Poids', value: '50 kg' },
           { label: 'Garantie', value: '1 an' },
-          { label: 'Inspection', value: 'Rapport d\'essai et inspection vidéo disponibles' },
         ],
         applications: [
           'Tracteurs MTZ 820',
@@ -2789,14 +2783,13 @@ export const importedProductContent = {
       },
       ja: {
         title: 'MTZ 820トラクター用左ステアリングアームASSY 72-2308075-01',
-        description: 'MTZ 820トラクター用の左ステアリングアームASSYおよびステアリングナックルアーム交換品、OEM参考番号72-2308075-01。提供資料には重量50 kg、1年保証、試験報告書と工場出荷前ビデオ検査が記載されています。注文前に適合を確認してください。',
+        description: 'MTZ 820トラクター用の左ステアリングアームASSYおよびステアリングナックルアーム交換品、OEM参考番号72-2308075-01。重量50 kg、1年保証です。注文前に適合を確認してください。',
         specs: [
           { label: 'タイプ', value: '左ステアリングアームASSY' },
           { label: 'OEM / OE', value: '72-2308075-01' },
           { label: '適用', value: 'MTZ 820トラクター' },
           { label: '重量', value: '50 kg' },
           { label: '保証', value: '1年' },
-          { label: '検査', value: '試験報告書・工場ビデオ検査対応' },
         ],
         applications: [
           'MTZ 820トラクター',
@@ -2806,14 +2799,13 @@ export const importedProductContent = {
       },
       ko: {
         title: 'MTZ 820 트랙터용 좌측 스티어링 암 로드 어셈블리 72-2308075-01',
-        description: 'MTZ 820 트랙터용 좌측 스티어링 암 로드 어셈블리 및 스티어링 너클 암 교체품이며 OEM 참고 번호는 72-2308075-01입니다. 제공 자료에는 중량 50 kg, 1년 보증, 시험 보고서 및 공장 출하 영상 검사가 표시되어 있으므로 주문 전 호환성을 확인하십시오.',
+        description: 'MTZ 820 트랙터용 좌측 스티어링 암 로드 어셈블리 및 스티어링 너클 암 교체품이며 OEM 참고 번호는 72-2308075-01입니다. 제품 중량은 50 kg이고 보증 기간은 1년이므로 주문 전 호환성을 확인하십시오.',
         specs: [
           { label: '유형', value: '좌측 스티어링 암 로드 어셈블리' },
           { label: 'OEM / OE', value: '72-2308075-01' },
           { label: '적용', value: 'MTZ 820 트랙터' },
           { label: '중량', value: '50 kg' },
           { label: '보증', value: '1년' },
-          { label: '검사', value: '시험 보고서 및 공장 영상 검사 가능' },
         ],
         applications: [
           'MTZ 820 트랙터',
@@ -2823,14 +2815,13 @@ export const importedProductContent = {
       },
       de: {
         title: 'Linke Lenkarm-Baugruppe für MTZ-820-Traktor 72-2308075-01',
-        description: 'Linke Lenkarm-Baugruppe und Ersatz für den Achsschenkelarm von MTZ-820-Traktoren, OEM-Referenz 72-2308075-01. Die bereitgestellte Anzeige nennt 50 kg, ein Jahr Garantie, Prüfbericht und Werksvideoinspektion; Kompatibilität vor der Bestellung bestätigen.',
+        description: 'Linke Lenkarm-Baugruppe und Ersatz für den Achsschenkelarm von MTZ-820-Traktoren, OEM-Referenz 72-2308075-01. Das Produkt wiegt 50 kg und hat ein Jahr Garantie; Kompatibilität vor der Bestellung bestätigen.',
         specs: [
           { label: 'Typ', value: 'Linke Lenkarm-Baugruppe' },
           { label: 'OEM / OE', value: '72-2308075-01' },
           { label: 'Anwendung', value: 'MTZ-820-Traktor' },
           { label: 'Gewicht', value: '50 kg' },
           { label: 'Garantie', value: '1 Jahr' },
-          { label: 'Prüfung', value: 'Prüfbericht und Werksvideoinspektion verfügbar' },
         ],
         applications: [
           'MTZ-820-Traktoren',
@@ -2847,7 +2838,6 @@ export const importedProductContent = {
           { label: 'Applicazione', value: 'Trattore MTZ 820' },
           { label: 'Peso', value: '50 kg' },
           { label: 'Garanzia', value: '1 anno' },
-          { label: 'Ispezione', value: 'Rapporto di prova e ispezione video disponibili' },
         ],
         applications: [
           'Trattori MTZ 820',
@@ -2857,14 +2847,13 @@ export const importedProductContent = {
       },
       nl: {
         title: 'Linker stuurarmassemblage voor MTZ 820-tractor 72-2308075-01',
-        description: 'Linker stuurarmassemblage en vervanging van de fuseearm voor MTZ 820-tractoren, OEM-referentie 72-2308075-01. De aangeleverde advertentie vermeldt 50 kg, 1 jaar garantie, testrapport en video-inspectie in de fabriek; controleer de compatibiliteit vóór bestelling.',
+        description: 'Linker stuurarmassemblage en vervanging van de fuseearm voor MTZ 820-tractoren, OEM-referentie 72-2308075-01. Het product weegt 50 kg en heeft 1 jaar garantie; controleer de compatibiliteit vóór bestelling.',
         specs: [
           { label: 'Type', value: 'Linker stuurarmassemblage' },
           { label: 'OEM / OE', value: '72-2308075-01' },
           { label: 'Toepassing', value: 'MTZ 820-tractor' },
           { label: 'Gewicht', value: '50 kg' },
           { label: 'Garantie', value: '1 jaar' },
-          { label: 'Inspectie', value: 'Testrapport en video-inspectie in de fabriek beschikbaar' },
         ],
         applications: [
           'MTZ 820-tractoren',
@@ -2874,14 +2863,13 @@ export const importedProductContent = {
       },
       tr: {
         title: 'MTZ 820 traktör sol direksiyon kolu çubuk komple 72-2308075-01',
-        description: 'MTZ 820 traktörler için sol direksiyon kolu çubuk komple ve direksiyon mafsalı kolu yedek parçası, OEM referansı 72-2308075-01. Sağlanan ilanda 50 kg, 1 yıl garanti, test raporu ve fabrika video denetimi belirtilir; siparişten önce uyumluluğu doğrulayın.',
+        description: 'MTZ 820 traktörler için sol direksiyon kolu çubuk komple ve direksiyon mafsalı kolu yedek parçası, OEM referansı 72-2308075-01. Ürün 50 kg ağırlığındadır ve 1 yıl garantilidir; siparişten önce uyumluluğu doğrulayın.',
         specs: [
           { label: 'Tip', value: 'Sol direksiyon kolu çubuk komple' },
           { label: 'OEM / OE', value: '72-2308075-01' },
           { label: 'Uygulama', value: 'MTZ 820 traktörü' },
           { label: 'Ağırlık', value: '50 kg' },
           { label: 'Garanti', value: '1 yıl' },
-          { label: 'Denetim', value: 'Test raporu ve fabrika video denetimi mevcut' },
         ],
         applications: [
           'MTZ 820 traktörleri',
@@ -2891,14 +2879,13 @@ export const importedProductContent = {
       },
       pl: {
         title: 'Lewy zespół ramienia kierowniczego do ciągnika MTZ 820 72-2308075-01',
-        description: 'Lewy zespół ramienia kierowniczego i zamiennik ramienia zwrotnicy do ciągników MTZ 820, numer referencyjny OEM 72-2308075-01. Dostarczona oferta podaje masę 50 kg, gwarancję 1 rok, raport z testów i kontrolę wideo w fabryce; przed zamówieniem potwierdź kompatybilność.',
+        description: 'Lewy zespół ramienia kierowniczego i zamiennik ramienia zwrotnicy do ciągników MTZ 820, numer referencyjny OEM 72-2308075-01. Produkt waży 50 kg i ma 1 rok gwarancji; przed zamówieniem potwierdź kompatybilność.',
         specs: [
           { label: 'Typ', value: 'Lewy zespół ramienia kierowniczego' },
           { label: 'OEM / OE', value: '72-2308075-01' },
           { label: 'Zastosowanie', value: 'Ciągnik MTZ 820' },
           { label: 'Masa', value: '50 kg' },
           { label: 'Gwarancja', value: '1 rok' },
-          { label: 'Kontrola', value: 'Raport z testów i kontrola wideo w fabryce dostępne' },
         ],
         applications: [
           'Ciągniki MTZ 820',
@@ -2908,14 +2895,13 @@ export const importedProductContent = {
       },
       id: {
         title: 'Rakitan lengan kemudi kiri traktor MTZ 820 72-2308075-01',
-        description: 'Rakitan lengan kemudi kiri dan pengganti lengan knuckle kemudi untuk traktor MTZ 820, referensi OEM 72-2308075-01. Penawaran yang diberikan mencantumkan berat 50 kg, garansi 1 tahun, laporan pengujian, dan inspeksi video pabrik; pastikan kompatibilitas sebelum memesan.',
+        description: 'Rakitan lengan kemudi kiri dan pengganti lengan knuckle kemudi untuk traktor MTZ 820, referensi OEM 72-2308075-01. Produk berbobot 50 kg dan bergaransi 1 tahun; pastikan kompatibilitas sebelum memesan.',
         specs: [
           { label: 'Jenis', value: 'Rakitan lengan kemudi kiri' },
           { label: 'OEM / OE', value: '72-2308075-01' },
           { label: 'Aplikasi', value: 'Traktor MTZ 820' },
           { label: 'Berat', value: '50 kg' },
           { label: 'Garansi', value: '1 tahun' },
-          { label: 'Pemeriksaan', value: 'Laporan pengujian dan inspeksi video pabrik tersedia' },
         ],
         applications: [
           'Traktor MTZ 820',
@@ -2928,7 +2914,7 @@ export const importedProductContent = {
   'new-agricultural-008': {
     en: {
       title: 'T-40 Tractor Steering Knuckle Shaft T50-3001184',
-      description: 'Steering knuckle shaft replacement for T-40 tractor front axle and steering applications. Product code 4778 and OEM reference T50-3001184 are supplied for identification; confirm the mounting interface and dimensions before ordering.',
+      description: 'Steering knuckle shaft replacement for T-40 tractor front axle and steering applications. Product code 4778 and OEM reference T50-3001184 identify the part; confirm the mounting interface and dimensions before ordering.',
       specs: [
         { label: 'Type', value: 'Tractor steering knuckle shaft' },
         { label: 'OEM / OE reference', value: 'T50-3001184' },
@@ -2946,7 +2932,7 @@ export const importedProductContent = {
     },
     zh: {
       title: 'T-40拖拉机转向节轴 T50-3001184',
-      description: '适用于 T-40 拖拉机前桥及转向系统的转向节轴替换件。产品编号 4778、OEM参考号 T50-3001184 可用于识别产品；下单前请确认安装接口和关键尺寸。',
+      description: '适用于 T-40 拖拉机前桥及转向系统的转向节轴替换件。产品编号 4778、OEM参考号 T50-3001184；下单前请确认安装接口和关键尺寸。',
       specs: [
         { label: '类型', value: '拖拉机转向节轴' },
         { label: 'OEM / OE参考号', value: 'T50-3001184' },
@@ -3176,14 +3162,14 @@ export const importedProductContent = {
   'new-agricultural-009': {
     en: {
       title: 'MTZ Tractor Linkage Rod Set 80-4605040-01 80-4605040 70-4605050 70-4605055',
-      description: 'MTZ / Belarus tractor linkage rod replacement set combining the left and right rod references shown in the supplied listings. One listing identifies 80-4605040-01 plus 80-4605040 for left and right rods; the other identifies 70-4605050 and left extension rod 70-4605055. Confirm the exact side, tractor model and mounting dimensions before ordering.',
+      description: 'MTZ / Belarus tractor linkage rod replacement set including left and right rods 80-4605040-01 and 80-4605040, plus MTZ linkage reference 70-4605050 and left extension rod 70-4605055. Confirm the exact side, tractor model and mounting dimensions before ordering.',
       specs: [
         { label: 'Type', value: 'MTZ tractor linkage and extension rod set' },
         { label: 'OEM / OE references', value: '80-4605040-01; 80-4605040; 70-4605050; 70-4605055' },
         { label: 'Side / configuration', value: 'Left and right rods; left extension rod reference included' },
         { label: 'Compatible application', value: 'MTZ / Belarus tractors' },
         { label: 'Use', value: 'Tractor linkage and steering connection' },
-        { label: 'Reference warranty', value: '3 months' },
+        { label: 'Warranty', value: '3 months' },
       ],
       applications: [
         'MTZ tractors',
@@ -3194,14 +3180,14 @@ export const importedProductContent = {
     },
     zh: {
       title: 'MTZ拖拉机左右连杆总成 80-4605040-01 80-4605040 70-4605050 70-4605055',
-      description: '适用于 MTZ / 白俄罗斯拖拉机的连杆替换总成，整合两份资料中的左右杆和延伸件信息：一份资料显示左、右杆 80-4605040-01 与 80-4605040，另一份资料显示 MTZ 连杆 OEM 70-4605050 及左连杆延伸件 70-4605055。下单前请确认左右方向、拖拉机型号和安装尺寸。',
+      description: '适用于 MTZ / 白俄罗斯拖拉机的连杆替换总成，包含左右杆 80-4605040-01 与 80-4605040，以及 MTZ 连杆 OEM 70-4605050 和左连杆延伸件 70-4605055。下单前请确认左右方向、拖拉机型号和安装尺寸。',
       specs: [
         { label: '类型', value: 'MTZ 拖拉机连杆及延伸杆总成' },
         { label: 'OEM / OE参考号', value: '80-4605040-01；80-4605040；70-4605050；70-4605055' },
         { label: '左右配置', value: '左右连杆，包含左连杆延伸件参考号' },
         { label: '兼容适用', value: 'MTZ / 白俄罗斯拖拉机' },
         { label: '用途', value: '拖拉机连接机构及转向连接' },
-        { label: '参考质保', value: '3 个月' },
+        { label: '质保', value: '3 个月' },
       ],
       applications: [
         'MTZ 拖拉机',
@@ -3213,7 +3199,7 @@ export const importedProductContent = {
     localized: {
       ru: {
         title: 'Комплект тяг для трактора MTZ 80-4605040-01 80-4605040 70-4605050 70-4605055',
-        description: 'Комплект тяг и удлинителей для тракторов MTZ / Беларусь. В предоставленных объявлениях указаны левая и правая тяги 80-4605040-01 и 80-4605040, а также тяги MTZ 70-4605050 и левая тяга 70-4605055; перед заказом подтвердите модель трактора и сторону.',
+        description: 'Комплект тяг и удлинителей для тракторов MTZ / Беларусь. Комплект включает левую и правую тяги 80-4605040-01 и 80-4605040, а также тяги MTZ 70-4605050 и левую тягу 70-4605055; перед заказом подтвердите модель трактора и сторону.',
         specs: [
           { label: 'Тип', value: 'Комплект тяг и удлинителей трактора MTZ' },
           { label: 'OEM / OE', value: '80-4605040-01; 80-4605040; 70-4605050; 70-4605055' },
@@ -3229,7 +3215,7 @@ export const importedProductContent = {
       },
       ar: {
         title: 'طقم أذرع وصل لجرار MTZ 80-4605040-01 80-4605040 70-4605050 70-4605055',
-        description: 'طقم أذرع وصل وتمديد لجرارات MTZ / بيلاروس. تعرض المراجع المقدمة الذراعين الأيسر والأيمن 80-4605040-01 و80-4605040، إضافة إلى ذراع MTZ 70-4605050 والذراع الأيسر 70-4605055؛ يرجى تأكيد طراز الجرار والجهة قبل الطلب.',
+        description: 'طقم أذرع وصل وتمديد لجرارات MTZ / بيلاروس. تتضمن المجموعة الذراعين الأيسر والأيمن 80-4605040-01 و80-4605040، إضافة إلى ذراع MTZ 70-4605050 والذراع الأيسر 70-4605055؛ يرجى تأكيد طراز الجرار والجهة قبل الطلب.',
         specs: [
           { label: 'النوع', value: 'طقم أذرع وصل وتمديد لجرار MTZ' },
           { label: 'OEM / OE', value: '80-4605040-01؛ 80-4605040؛ 70-4605050؛ 70-4605055' },
@@ -3245,7 +3231,7 @@ export const importedProductContent = {
       },
       es: {
         title: 'Juego de barras de enlace para tractor MTZ 80-4605040-01 80-4605040 70-4605050 70-4605055',
-        description: 'Juego de barras de enlace y extensiones para tractores MTZ / Belarus. Los anuncios proporcionados indican las barras izquierda y derecha 80-4605040-01 y 80-4605040, además de 70-4605050 y la barra izquierda 70-4605055; confirme el modelo y el lado antes de pedir.',
+        description: 'Juego de barras de enlace y extensiones para tractores MTZ / Belarus. El conjunto incluye las barras izquierda y derecha 80-4605040-01 y 80-4605040, además de 70-4605050 y la barra izquierda 70-4605055; confirme el modelo y el lado antes de pedir.',
         specs: [
           { label: 'Tipo', value: 'Juego de barras de enlace y extensión MTZ' },
           { label: 'OEM / OE', value: '80-4605040-01; 80-4605040; 70-4605050; 70-4605055' },
@@ -3261,7 +3247,7 @@ export const importedProductContent = {
       },
       pt: {
         title: 'Conjunto de barras de ligação para trator MTZ 80-4605040-01 80-4605040 70-4605050 70-4605055',
-        description: 'Conjunto de barras de ligação e extensões para tratores MTZ / Belarus. Os anúncios fornecidos indicam as barras esquerda e direita 80-4605040-01 e 80-4605040, além de 70-4605050 e da barra esquerda 70-4605055; confirme o modelo e o lado antes do pedido.',
+        description: 'Conjunto de barras de ligação e extensões para tratores MTZ / Belarus. O conjunto inclui as barras esquerda e direita 80-4605040-01 e 80-4605040, além de 70-4605050 e da barra esquerda 70-4605055; confirme o modelo e o lado antes do pedido.',
         specs: [
           { label: 'Tipo', value: 'Conjunto de barras de ligação e extensão MTZ' },
           { label: 'OEM / OE', value: '80-4605040-01; 80-4605040; 70-4605050; 70-4605055' },
@@ -3277,7 +3263,7 @@ export const importedProductContent = {
       },
       fr: {
         title: 'Jeu de bielles de liaison pour tracteur MTZ 80-4605040-01 80-4605040 70-4605050 70-4605055',
-        description: 'Jeu de bielles de liaison et de rallonges pour tracteurs MTZ / Belarus. Les annonces fournies indiquent les bielles gauche et droite 80-4605040-01 et 80-4605040, ainsi que 70-4605050 et la bielle gauche 70-4605055 ; confirmez le modèle et le côté avant commande.',
+        description: 'Jeu de bielles de liaison et de rallonges pour tracteurs MTZ / Belarus. Le jeu comprend les bielles gauche et droite 80-4605040-01 et 80-4605040, ainsi que 70-4605050 et la bielle gauche 70-4605055 ; confirmez le modèle et le côté avant commande.',
         specs: [
           { label: 'Type', value: 'Jeu de bielles et rallonges MTZ' },
           { label: 'OEM / OE', value: '80-4605040-01; 80-4605040; 70-4605050; 70-4605055' },
@@ -3293,7 +3279,7 @@ export const importedProductContent = {
       },
       ja: {
         title: 'MTZトラクター用リンクロッドセット 80-4605040-01 80-4605040 70-4605050 70-4605055',
-        description: 'MTZ／ベラルーシトラクター用のリンクロッドおよび延長ロッド交換セット。提供資料には左右ロッド80-4605040-01、80-4605040、MTZリンク品番70-4605050、左ロッド70-4605055が記載されています。注文前に型式と左右を確認してください。',
+        description: 'MTZ／ベラルーシトラクター用のリンクロッドおよび延長ロッド交換セット。左右ロッド80-4605040-01、80-4605040、MTZリンク品番70-4605050、左ロッド70-4605055を含みます。注文前に型式と左右を確認してください。',
         specs: [
           { label: 'タイプ', value: 'MTZトラクター用リンク・延長ロッドセット' },
           { label: 'OEM / OE', value: '80-4605040-01; 80-4605040; 70-4605050; 70-4605055' },
@@ -3309,7 +3295,7 @@ export const importedProductContent = {
       },
       ko: {
         title: 'MTZ 트랙터 링크 로드 세트 80-4605040-01 80-4605040 70-4605050 70-4605055',
-        description: 'MTZ／벨라루스 트랙터용 링크 로드 및 연장 로드 교체 세트입니다. 제공 자료에는 좌우 로드 80-4605040-01, 80-4605040, MTZ 링크 번호 70-4605050, 좌측 로드 70-4605055가 표시되어 있으므로 주문 전 모델과 방향을 확인하십시오.',
+        description: 'MTZ／벨라루스 트랙터용 링크 로드 및 연장 로드 교체 세트입니다. 좌우 로드 80-4605040-01, 80-4605040, MTZ 링크 번호 70-4605050, 좌측 로드 70-4605055를 포함하므로 주문 전 모델과 방향을 확인하십시오.',
         specs: [
           { label: '유형', value: 'MTZ 트랙터 링크 및 연장 로드 세트' },
           { label: 'OEM / OE', value: '80-4605040-01; 80-4605040; 70-4605050; 70-4605055' },
@@ -3325,7 +3311,7 @@ export const importedProductContent = {
       },
       de: {
         title: 'Lenkstangensatz für MTZ-Traktor 80-4605040-01 80-4605040 70-4605050 70-4605055',
-        description: 'Satz aus Verbindungs- und Verlängerungsstangen für MTZ-/Belarus-Traktoren. Die bereitgestellten Anzeigen nennen linke und rechte Stangen 80-4605040-01 und 80-4605040 sowie 70-4605050 und die linke Stange 70-4605055; Modell und Seite vor der Bestellung bestätigen.',
+        description: 'Satz aus Verbindungs- und Verlängerungsstangen für MTZ-/Belarus-Traktoren. Der Satz umfasst linke und rechte Stangen 80-4605040-01 und 80-4605040 sowie 70-4605050 und die linke Stange 70-4605055; Modell und Seite vor der Bestellung bestätigen.',
         specs: [
           { label: 'Typ', value: 'MTZ-Satz aus Verbindungs- und Verlängerungsstangen' },
           { label: 'OEM / OE', value: '80-4605040-01; 80-4605040; 70-4605050; 70-4605055' },
@@ -3357,7 +3343,7 @@ export const importedProductContent = {
       },
       nl: {
         title: 'Verbindingsstangenset voor MTZ-tractor 80-4605040-01 80-4605040 70-4605050 70-4605055',
-        description: 'Set vervangende verbindings- en verlengstangen voor MTZ-/Belarus-tractoren. De aangeleverde advertenties vermelden de linker- en rechterstangen 80-4605040-01 en 80-4605040, plus 70-4605050 en de linker stang 70-4605055; controleer model en zijde vóór bestelling.',
+        description: 'Set vervangende verbindings- en verlengstangen voor MTZ-/Belarus-tractoren. De set bevat de linker- en rechterstangen 80-4605040-01 en 80-4605040, plus 70-4605050 en de linker stang 70-4605055; controleer model en zijde vóór bestelling.',
         specs: [
           { label: 'Type', value: 'MTZ-set verbindings- en verlengstangen' },
           { label: 'OEM / OE', value: '80-4605040-01; 80-4605040; 70-4605050; 70-4605055' },
@@ -3373,7 +3359,7 @@ export const importedProductContent = {
       },
       tr: {
         title: 'MTZ traktör bağlantı kolu seti 80-4605040-01 80-4605040 70-4605050 70-4605055',
-        description: 'MTZ／Belarus traktörleri için bağlantı kolu ve uzatma kolu yedek seti. Sağlanan ilanlarda sol ve sağ kollar 80-4605040-01, 80-4605040 ile MTZ bağlantı referansları 70-4605050 ve sol kol 70-4605055 belirtilir; siparişten önce model ve tarafı doğrulayın.',
+        description: 'MTZ／Belarus traktörleri için bağlantı kolu ve uzatma kolu yedek seti. Set, sol ve sağ kollar 80-4605040-01 ve 80-4605040 ile MTZ bağlantı referansı 70-4605050 ve sol kol 70-4605055 içerir; siparişten önce model ve tarafı doğrulayın.',
         specs: [
           { label: 'Tip', value: 'MTZ traktör bağlantı ve uzatma kolu seti' },
           { label: 'OEM / OE', value: '80-4605040-01; 80-4605040; 70-4605050; 70-4605055' },
@@ -3389,7 +3375,7 @@ export const importedProductContent = {
       },
       pl: {
         title: 'Zestaw drążków ciągnika MTZ 80-4605040-01 80-4605040 70-4605050 70-4605055',
-        description: 'Zestaw wymiennych drążków łączących i przedłużających do ciągników MTZ / Belarus. Dostarczone oferty wskazują drążki lewy i prawy 80-4605040-01 i 80-4605040, a także 70-4605050 oraz lewy drążek 70-4605055; przed zamówieniem potwierdź model i stronę.',
+        description: 'Zestaw wymiennych drążków łączących i przedłużających do ciągników MTZ / Belarus. Zestaw obejmuje drążki lewy i prawy 80-4605040-01 i 80-4605040, a także 70-4605050 oraz lewy drążek 70-4605055; przed zamówieniem potwierdź model i stronę.',
         specs: [
           { label: 'Typ', value: 'Zestaw drążków łączących i przedłużających MTZ' },
           { label: 'OEM / OE', value: '80-4605040-01; 80-4605040; 70-4605050; 70-4605055' },
@@ -3405,7 +3391,7 @@ export const importedProductContent = {
       },
       id: {
         title: 'Set batang linkage traktor MTZ 80-4605040-01 80-4605040 70-4605050 70-4605055',
-        description: 'Set pengganti batang linkage dan batang ekstensi untuk traktor MTZ / Belarus. Penawaran yang diberikan mencantumkan batang kiri dan kanan 80-4605040-01 dan 80-4605040, serta referensi linkage MTZ 70-4605050 dan batang kiri 70-4605055; pastikan model dan sisi sebelum memesan.',
+        description: 'Set pengganti batang linkage dan batang ekstensi untuk traktor MTZ / Belarus. Set mencakup batang kiri dan kanan 80-4605040-01 dan 80-4605040, serta referensi linkage MTZ 70-4605050 dan batang kiri 70-4605055; pastikan model dan sisi sebelum memesan.',
         specs: [
           { label: 'Jenis', value: 'Set batang linkage dan ekstensi MTZ' },
           { label: 'OEM / OE', value: '80-4605040-01; 80-4605040; 70-4605050; 70-4605055' },
@@ -3424,14 +3410,13 @@ export const importedProductContent = {
   'new-agricultural-010': {
     en: {
       title: 'T25 T40 Tractor Fork Head 25.31.133',
-      description: 'Tractor fork head replacement for T25 and T40 agricultural machinery. The part reference is 25.31.133, with a reference weight of 3.66 kg and a 1-year warranty. Confirm the fork orientation, mounting interface and dimensions before ordering.',
+      description: 'Tractor fork head replacement for T25 and T40 agricultural machinery. The part reference is 25.31.133, with a weight of 3.66 kg and a 1-year warranty. Confirm the fork orientation, mounting interface and dimensions before ordering.',
       specs: [
         { label: 'Type', value: 'Tractor fork head replacement' },
         { label: 'OEM / OE reference', value: '25.31.133' },
         { label: 'Compatible models', value: 'T25 / T40 tractors' },
         { label: 'Application', value: 'Tractor steering and linkage system' },
-        { label: 'Reference weight', value: '3.66 kg' },
-        { label: 'Origin', value: 'Hebei, China' },
+        { label: 'Weight', value: '3.66 kg' },
         { label: 'Warranty', value: '1 year' },
       ],
       applications: [
@@ -3443,14 +3428,13 @@ export const importedProductContent = {
     },
     zh: {
       title: 'T25 T40拖拉机叉头 25.31.133',
-      description: '适用于 T25、T40 拖拉机及农机设备的叉头替换件。产品型号为 25.31.133，参考重量 3.66 kg、质保 1 年。下单前请确认左右方向、安装接口和关键尺寸。',
+      description: '适用于 T25、T40 拖拉机及农机设备的叉头替换件。产品型号为 25.31.133，重量 3.66 kg、质保 1 年。下单前请确认左右方向、安装接口和关键尺寸。',
       specs: [
         { label: '类型', value: '拖拉机叉头替换件' },
         { label: 'OEM / OE参考号', value: '25.31.133' },
         { label: '兼容车型', value: 'T25 / T40 拖拉机' },
         { label: '适用', value: '拖拉机转向及连接机构' },
-        { label: '参考重量', value: '3.66 kg' },
-        { label: '产地', value: '中国河北' },
+        { label: '重量', value: '3.66 kg' },
         { label: '质保', value: '1 年' },
       ],
       applications: [
@@ -3503,7 +3487,6 @@ export const importedProductContent = {
           { label: 'OEM / OE', value: '25.31.133' },
           { label: 'Modelos', value: 'Tractores T25 / T40' },
           { label: 'Peso', value: '3,66 kg' },
-          { label: 'Origen', value: 'Hebei, China' },
           { label: 'Garantía', value: '1 año' },
         ],
         applications: [
@@ -3520,7 +3503,6 @@ export const importedProductContent = {
           { label: 'OEM / OE', value: '25.31.133' },
           { label: 'Modelos', value: 'Tratores T25 / T40' },
           { label: 'Peso', value: '3,66 kg' },
-          { label: 'Origem', value: 'Hebei, China' },
           { label: 'Garantia', value: '1 ano' },
         ],
         applications: [
@@ -3537,7 +3519,6 @@ export const importedProductContent = {
           { label: 'OEM / OE', value: '25.31.133' },
           { label: 'Modèles', value: 'Tracteurs T25 / T40' },
           { label: 'Poids', value: '3,66 kg' },
-          { label: 'Origine', value: 'Hebei, Chine' },
           { label: 'Garantie', value: '1 an' },
         ],
         applications: [
@@ -3554,7 +3535,6 @@ export const importedProductContent = {
           { label: 'OEM / OE', value: '25.31.133' },
           { label: '適用型式', value: 'T25 / T40トラクター' },
           { label: '重量', value: '3.66 kg' },
-          { label: '原産地', value: '中国・河北省' },
           { label: '保証', value: '1年' },
         ],
         applications: [
@@ -3588,7 +3568,6 @@ export const importedProductContent = {
           { label: 'OEM / OE', value: '25.31.133' },
           { label: 'Modelle', value: 'T25 / T40-Traktoren' },
           { label: 'Gewicht', value: '3,66 kg' },
-          { label: 'Herkunft', value: 'Hebei, China' },
           { label: 'Garantie', value: '1 Jahr' },
         ],
         applications: [
@@ -3605,7 +3584,6 @@ export const importedProductContent = {
           { label: 'OEM / OE', value: '25.31.133' },
           { label: 'Modelli', value: 'Trattori T25 / T40' },
           { label: 'Peso', value: '3,66 kg' },
-          { label: 'Origine', value: 'Hebei, Cina' },
           { label: 'Garanzia', value: '1 anno' },
         ],
         applications: [
@@ -3622,7 +3600,6 @@ export const importedProductContent = {
           { label: 'OEM / OE', value: '25.31.133' },
           { label: 'Modellen', value: 'T25 / T40-tractoren' },
           { label: 'Gewicht', value: '3,66 kg' },
-          { label: 'Herkomst', value: 'Hebei, China' },
           { label: 'Garantie', value: '1 jaar' },
         ],
         applications: [
@@ -3639,7 +3616,6 @@ export const importedProductContent = {
           { label: 'OEM / OE', value: '25.31.133' },
           { label: 'Modeller', value: 'T25 / T40 traktörleri' },
           { label: 'Ağırlık', value: '3,66 kg' },
-          { label: 'Menşei', value: 'Hebei, Çin' },
           { label: 'Garanti', value: '1 yıl' },
         ],
         applications: [
@@ -3656,7 +3632,6 @@ export const importedProductContent = {
           { label: 'OEM / OE', value: '25.31.133' },
           { label: 'Modele', value: 'Ciągniki T25 / T40' },
           { label: 'Masa', value: '3,66 kg' },
-          { label: 'Pochodzenie', value: 'Hebei, Chiny' },
           { label: 'Gwarancja', value: '1 rok' },
         ],
         applications: [
@@ -3673,7 +3648,6 @@ export const importedProductContent = {
           { label: 'OEM / OE', value: '25.31.133' },
           { label: 'Model', value: 'Traktor T25 / T40' },
           { label: 'Berat', value: '3,66 kg' },
-          { label: 'Asal', value: 'Hebei, Tiongkok' },
           { label: 'Garansi', value: '1 tahun' },
         ],
         applications: [
@@ -5393,7 +5367,7 @@ export const importedProductContent = {
   'new-tie-rod-018': {
     en: {
       title: 'Dongfeng EQ153 Tie Rod End / Drag Link End 3303N-059 / 3303N-060',
-      description: 'Pair of tie rod ends / drag link ends for Dongfeng EQ153 steering linkage, with OE references 3303N-059 and 3303N-060. The supplied product marking shows EQ-153 R and M44×27 mm. Confirm the vehicle model, left/right position, thread and mounting dimensions before ordering.',
+      description: 'Pair of tie rod ends / drag link ends for Dongfeng EQ153 steering linkage, with OE references 3303N-059 and 3303N-060. The product marking shows EQ-153 R and M44×27 mm. Confirm the vehicle model, left/right position, thread and mounting dimensions before ordering.',
       specs: [
         { label: 'Type', value: 'Tie rod end / drag link end set' },
         { label: 'Application', value: 'Dongfeng EQ153 truck steering linkage' },
@@ -5910,7 +5884,7 @@ export const importedProductContent = {
     localized: {
       ru: {
         title: 'Диск сцепления SHACMAN DZ93189160307 F2000 F3000 X3000',
-        description: 'Диск сцепления / крышка сцепления для грузовиков SHACMAN F2000, F3000 и X3000, номер OEM DZ93189160307. На предоставленном скриншоте указана спецификация 32 × 25 × 32; перед заказом проверьте шлицы и размеры сцепления.',
+        description: 'Диск сцепления / крышка сцепления для грузовиков SHACMAN F2000, F3000 и X3000, номер OEM DZ93189160307. Спецификация изделия — 32 × 25 × 32; перед заказом проверьте шлицы и размеры сцепления.',
         specs: [
           { label: 'Тип', value: 'Диск / крышка сцепления в сборе' },
           { label: 'Применение', value: 'Сцепление грузовиков SHACMAN F2000 / F3000 / X3000' },
@@ -5926,7 +5900,7 @@ export const importedProductContent = {
       },
       ar: {
         title: 'قرص / مجموعة غطاء القابض SHACMAN DZ93189160307 F2000 F3000 X3000',
-        description: 'قرص / مجموعة غطاء قابض لشاحنات SHACMAN F2000 وF3000 وX3000، برقم OEM ‏DZ93189160307. يوضح مستند المنتج المقدم المواصفة 32 × 25 × 32؛ يرجى تأكيد التخديد وأبعاد القابض قبل الطلب.',
+        description: 'قرص / مجموعة غطاء قابض لشاحنات SHACMAN F2000 وF3000 وX3000، برقم OEM ‏DZ93189160307. مواصفة المنتج هي 32 × 25 × 32؛ يرجى تأكيد التخديد وأبعاد القابض قبل الطلب.',
         specs: [
           { label: 'النوع', value: 'مجموعة قرص / غطاء القابض' },
           { label: 'التطبيق', value: 'قابض شاحنات SHACMAN F2000 / F3000 / X3000' },
@@ -5942,12 +5916,12 @@ export const importedProductContent = {
       },
       es: {
         title: 'Disco / conjunto de tapa de embrague SHACMAN DZ93189160307 F2000 F3000 X3000',
-        description: 'Disco / conjunto de tapa de embrague para camiones SHACMAN F2000, F3000 y X3000, referencia OEM DZ93189160307. La ficha suministrada muestra la especificación 32 × 25 × 32; confirme estriado y dimensiones del embrague antes de pedir.',
+        description: 'Disco / conjunto de tapa de embrague para camiones SHACMAN F2000, F3000 y X3000, referencia OEM DZ93189160307. La especificación del producto es 32 × 25 × 32; confirme estriado y dimensiones del embrague antes de pedir.',
         specs: [
           { label: 'Tipo', value: 'Conjunto de disco / tapa de embrague' },
           { label: 'Aplicación', value: 'Embrague de camiones SHACMAN F2000 / F3000 / X3000' },
           { label: 'OEM / OE', value: 'DZ93189160307' },
-          { label: 'Medida indicada', value: '32 × 25 × 32' },
+          { label: 'Medida', value: '32 × 25 × 32' },
           { label: 'Suministro', value: 'OEM / posventa' },
         ],
         applications: [
@@ -5958,12 +5932,12 @@ export const importedProductContent = {
       },
       pt: {
         title: 'Disco / conjunto de tampa de embreagem SHACMAN DZ93189160307 F2000 F3000 X3000',
-        description: 'Disco / conjunto de tampa de embreagem para caminhões SHACMAN F2000, F3000 e X3000, referência OEM DZ93189160307. A ficha fornecida mostra a especificação 32 × 25 × 32; confirme estrias e dimensões da embreagem antes do pedido.',
+        description: 'Disco / conjunto de tampa de embreagem para caminhões SHACMAN F2000, F3000 e X3000, referência OEM DZ93189160307. A especificação do produto é 32 × 25 × 32; confirme estrias e dimensões da embreagem antes do pedido.',
         specs: [
           { label: 'Tipo', value: 'Conjunto do disco / tampa da embreagem' },
           { label: 'Aplicação', value: 'Embreagem de caminhões SHACMAN F2000 / F3000 / X3000' },
           { label: 'OEM / OE', value: 'DZ93189160307' },
-          { label: 'Medida indicada', value: '32 × 25 × 32' },
+          { label: 'Medida', value: '32 × 25 × 32' },
           { label: 'Fornecimento', value: 'OEM / reposição' },
         ],
         applications: [
@@ -5974,7 +5948,7 @@ export const importedProductContent = {
       },
       fr: {
         title: 'Disque / couvercle d\'embrayage SHACMAN DZ93189160307 F2000 F3000 X3000',
-        description: 'Disque / ensemble de couvercle d\'embrayage pour les camions SHACMAN F2000, F3000 et X3000, référence OEM DZ93189160307. La fiche fournie indique 32 × 25 × 32 ; vérifiez les cannelures et les dimensions de l\'embrayage avant commande.',
+        description: 'Disque / ensemble de couvercle d\'embrayage pour les camions SHACMAN F2000, F3000 et X3000, référence OEM DZ93189160307. La spécification du produit est 32 × 25 × 32 ; vérifiez les cannelures et les dimensions de l\'embrayage avant commande.',
         specs: [
           { label: 'Type', value: 'Ensemble disque / couvercle d\'embrayage' },
           { label: 'Application', value: 'Embrayage de camions SHACMAN F2000 / F3000 / X3000' },
@@ -5990,7 +5964,7 @@ export const importedProductContent = {
       },
       ja: {
         title: 'SHACMAN DZ93189160307 クラッチディスク / カバーASSY F2000 F3000 X3000',
-        description: 'SHACMAN F2000、F3000、X3000トラック用のクラッチディスク / カバーASSY。OEM番号はDZ93189160307です。提供資料の仕様は32 × 25 × 32です。注文前にスプラインとクラッチ寸法を確認してください。',
+        description: 'SHACMAN F2000、F3000、X3000トラック用のクラッチディスク / カバーASSY。OEM番号はDZ93189160307です。仕様は32 × 25 × 32です。注文前にスプラインとクラッチ寸法を確認してください。',
         specs: [
           { label: 'タイプ', value: 'クラッチディスク / カバーASSY' },
           { label: '用途', value: 'SHACMAN F2000 / F3000 / X3000トラックのクラッチ' },
@@ -6006,7 +5980,7 @@ export const importedProductContent = {
       },
       ko: {
         title: 'SHACMAN DZ93189160307 클러치 디스크 / 커버 어셈블리 F2000 F3000 X3000',
-        description: 'SHACMAN F2000, F3000, X3000 트럭용 클러치 디스크 / 커버 어셈블리입니다. OEM 번호는 DZ93189160307입니다. 제공된 자료의 규격은 32 × 25 × 32이며 주문 전 스플라인과 클러치 치수를 확인하십시오.',
+        description: 'SHACMAN F2000, F3000, X3000 트럭용 클러치 디스크 / 커버 어셈블리입니다. OEM 번호는 DZ93189160307입니다. 제품 규격은 32 × 25 × 32이며 주문 전 스플라인과 클러치 치수를 확인하십시오.',
         specs: [
           { label: '유형', value: '클러치 디스크 / 커버 어셈블리' },
           { label: '적용', value: 'SHACMAN F2000 / F3000 / X3000 트럭 클러치' },
@@ -6022,7 +5996,7 @@ export const importedProductContent = {
       },
       de: {
         title: 'Kupplungsscheibe / Kupplungsdeckel SHACMAN DZ93189160307 F2000 F3000 X3000',
-        description: 'Kupplungsscheibe / Kupplungsdeckel-Baugruppe für SHACMAN F2000, F3000 und X3000 Lkw, OEM-Referenz DZ93189160307. Die bereitgestellte Produktangabe nennt 32 × 25 × 32; bitte Verzahnung und Kupplungsmaße vor der Bestellung prüfen.',
+        description: 'Kupplungsscheibe / Kupplungsdeckel-Baugruppe für SHACMAN F2000, F3000 und X3000 Lkw, OEM-Referenz DZ93189160307. Das Produkt hat die Spezifikation 32 × 25 × 32; bitte Verzahnung und Kupplungsmaße vor der Bestellung prüfen.',
         specs: [
           { label: 'Typ', value: 'Kupplungsscheibe / Kupplungsdeckel-Baugruppe' },
           { label: 'Anwendung', value: 'Kupplung von SHACMAN F2000 / F3000 / X3000 Lkw' },
@@ -6054,7 +6028,7 @@ export const importedProductContent = {
       },
       nl: {
         title: 'Koppelingsplaat / koppelingsdeksel SHACMAN DZ93189160307 F2000 F3000 X3000',
-        description: 'Koppelingsplaat / koppelingsdeksel voor SHACMAN F2000-, F3000- en X3000-vrachtwagens, OEM-referentie DZ93189160307. De verstrekte productinformatie vermeldt 32 × 25 × 32; controleer vertanding en koppelingsmaten vóór bestelling.',
+        description: 'Koppelingsplaat / koppelingsdeksel voor SHACMAN F2000-, F3000- en X3000-vrachtwagens, OEM-referentie DZ93189160307. De productspecificatie is 32 × 25 × 32; controleer vertanding en koppelingsmaten vóór bestelling.',
         specs: [
           { label: 'Type', value: 'Koppelingsplaat / koppelingsdeksel' },
           { label: 'Toepassing', value: 'Koppeling van SHACMAN F2000 / F3000 / X3000-vrachtwagens' },
@@ -6070,7 +6044,7 @@ export const importedProductContent = {
       },
       tr: {
         title: 'SHACMAN DZ93189160307 debriyaj diski / kapak grubu F2000 F3000 X3000',
-        description: 'SHACMAN F2000, F3000 ve X3000 kamyonları için debriyaj diski / kapak grubu, OEM referansı DZ93189160307. Sağlanan ürün bilgisinde 32 × 25 × 32 ölçüsü yer alır; siparişten önce kanallı mil ve debriyaj ölçülerini doğrulayın.',
+        description: 'SHACMAN F2000, F3000 ve X3000 kamyonları için debriyaj diski / kapak grubu, OEM referansı DZ93189160307. Ürün ölçüsü 32 × 25 × 32\'dir; siparişten önce kanallı mil ve debriyaj ölçülerini doğrulayın.',
         specs: [
           { label: 'Tip', value: 'Debriyaj diski / kapak grubu' },
           { label: 'Uygulama', value: 'SHACMAN F2000 / F3000 / X3000 kamyon debriyajı' },
@@ -6086,12 +6060,12 @@ export const importedProductContent = {
       },
       pl: {
         title: 'Tarcza / pokrywa sprzęgła SHACMAN DZ93189160307 F2000 F3000 X3000',
-        description: 'Tarcza / zespół pokrywy sprzęgła do ciężarówek SHACMAN F2000, F3000 i X3000, numer OEM DZ93189160307. Dostarczona karta podaje wymiar 32 × 25 × 32; przed zamówieniem potwierdź wielowypust i wymiary sprzęgła.',
+        description: 'Tarcza / zespół pokrywy sprzęgła do ciężarówek SHACMAN F2000, F3000 i X3000, numer OEM DZ93189160307. Wymiar produktu to 32 × 25 × 32; przed zamówieniem potwierdź wielowypust i wymiary sprzęgła.',
         specs: [
           { label: 'Typ', value: 'Tarcza / zespół pokrywy sprzęgła' },
           { label: 'Zastosowanie', value: 'Sprzęgło ciężarówki SHACMAN F2000 / F3000 / X3000' },
           { label: 'OEM / OE', value: 'DZ93189160307' },
-          { label: 'Podany wymiar', value: '32 × 25 × 32' },
+          { label: 'Wymiar', value: '32 × 25 × 32' },
           { label: 'Dostawa', value: 'OEM / zamiennik aftermarket' },
         ],
         applications: [
@@ -6102,7 +6076,7 @@ export const importedProductContent = {
       },
       id: {
         title: 'Cakram / rakitan penutup kopling SHACMAN DZ93189160307 F2000 F3000 X3000',
-        description: 'Cakram / rakitan penutup kopling untuk truk SHACMAN F2000, F3000, dan X3000, referensi OEM DZ93189160307. Informasi produk yang diberikan mencantumkan ukuran 32 × 25 × 32; pastikan spline dan ukuran kopling sebelum memesan.',
+        description: 'Cakram / rakitan penutup kopling untuk truk SHACMAN F2000, F3000, dan X3000, referensi OEM DZ93189160307. Ukuran produk adalah 32 × 25 × 32; pastikan spline dan ukuran kopling sebelum memesan.',
         specs: [
           { label: 'Jenis', value: 'Cakram / rakitan penutup kopling' },
           { label: 'Aplikasi', value: 'Kopling truk SHACMAN F2000 / F3000 / X3000' },
@@ -6152,7 +6126,7 @@ export const importedProductContent = {
     localized: {
       ru: {
         title: 'Гидроусилитель руля BOSHI 1425334033002 8098 HOWO',
-        description: 'Гидроусилитель руля для тяжелых грузовиков HOWO, OEM 1425334033002, модель 8098. В предоставленной карточке указаны бренд ZHONGLE и размер 110 × 150 × 90; перед заказом проверьте крепления и размеры вала.',
+        description: 'Гидроусилитель руля для тяжелых грузовиков HOWO, OEM 1425334033002, модель 8098. Марка изделия ZHONGLE, размер 110 × 150 × 90; перед заказом проверьте крепления и размеры вала.',
         specs: [
           { label: 'Тип', value: 'Гидроусилитель рулевого управления' },
           { label: 'OEM / OE', value: '1425334033002' },
@@ -6168,7 +6142,7 @@ export const importedProductContent = {
       },
       ar: {
         title: 'علبة توجيه هيدروليكية BOSHI 1425334033002 8098 HOWO',
-        description: 'علبة توجيه هيدروليكية لشاحنات HOWO الثقيلة، رقم OEM هو 1425334033002 والطراز 8098. يوضح العرض المقدم العلامة ZHONGLE والمقاس 110 × 150 × 90؛ يرجى تأكيد نقاط التثبيت وأبعاد العمود قبل الطلب.',
+        description: 'علبة توجيه هيدروليكية لشاحنات HOWO الثقيلة، رقم OEM هو 1425334033002 والطراز 8098. علامة المنتج ZHONGLE ومقاسه 110 × 150 × 90؛ يرجى تأكيد نقاط التثبيت وأبعاد العمود قبل الطلب.',
         specs: [
           { label: 'النوع', value: 'علبة توجيه هيدروليكية' },
           { label: 'OEM / OE', value: '1425334033002' },
@@ -6184,7 +6158,7 @@ export const importedProductContent = {
       },
       es: {
         title: 'Caja de dirección asistida BOSHI 1425334033002 8098 HOWO',
-        description: 'Caja de dirección asistida para camiones HOWO pesados, referencia OEM 1425334033002 y modelo 8098. La ficha suministrada indica la marca ZHONGLE y el tamaño 110 × 150 × 90; confirme fijaciones y dimensiones del eje antes de pedir.',
+        description: 'Caja de dirección asistida para camiones HOWO pesados, referencia OEM 1425334033002 y modelo 8098. La marca del producto es ZHONGLE y el tamaño es 110 × 150 × 90; confirme fijaciones y dimensiones del eje antes de pedir.',
         specs: [
           { label: 'Tipo', value: 'Caja de dirección asistida' },
           { label: 'OEM / OE', value: '1425334033002' },
@@ -6200,7 +6174,7 @@ export const importedProductContent = {
       },
       pt: {
         title: 'Caixa de direção hidráulica BOSHI 1425334033002 8098 HOWO',
-        description: 'Caixa de direção hidráulica para caminhões pesados HOWO, referência OEM 1425334033002 e modelo 8098. A ficha fornecida indica a marca ZHONGLE e o tamanho 110 × 150 × 90; confirme fixações e dimensões do eixo antes do pedido.',
+        description: 'Caixa de direção hidráulica para caminhões pesados HOWO, referência OEM 1425334033002 e modelo 8098. A marca do produto é ZHONGLE e o tamanho é 110 × 150 × 90; confirme fixações e dimensões do eixo antes do pedido.',
         specs: [
           { label: 'Tipo', value: 'Caixa de direção hidráulica' },
           { label: 'OEM / OE', value: '1425334033002' },
@@ -6216,7 +6190,7 @@ export const importedProductContent = {
       },
       fr: {
         title: 'Boîtier de direction assistée BOSHI 1425334033002 8098 HOWO',
-        description: 'Boîtier de direction assistée pour poids lourds HOWO, référence OEM 1425334033002 et modèle 8098. La fiche fournie indique la marque ZHONGLE et la dimension 110 × 150 × 90 ; vérifiez les fixations et les dimensions de l\'arbre avant commande.',
+        description: 'Boîtier de direction assistée pour poids lourds HOWO, référence OEM 1425334033002 et modèle 8098. La marque du produit est ZHONGLE et la dimension est 110 × 150 × 90 ; vérifiez les fixations et les dimensions de l\'arbre avant commande.',
         specs: [
           { label: 'Type', value: 'Boîtier de direction assistée' },
           { label: 'OEM / OE', value: '1425334033002' },
@@ -6232,7 +6206,7 @@ export const importedProductContent = {
       },
       ja: {
         title: 'BOSHI 1425334033002 8098 HOWO パワーステアリングギア',
-        description: 'HOWO大型トラックのステアリングシステム用パワーステアリングギア。OEM番号は1425334033002、モデルは8098です。提供資料ではブランドZHONGLE、サイズ110 × 150 × 90と示されています。注文前に取付部とシャフト寸法を確認してください。',
+        description: 'HOWO大型トラックのステアリングシステム用パワーステアリングギア。OEM番号は1425334033002、モデルは8098です。ブランドはZHONGLE、サイズは110 × 150 × 90です。注文前に取付部とシャフト寸法を確認してください。',
         specs: [
           { label: 'タイプ', value: 'パワーステアリングギア' },
           { label: 'OEM / OE', value: '1425334033002' },
@@ -6248,7 +6222,7 @@ export const importedProductContent = {
       },
       ko: {
         title: 'BOSHI 1425334033002 8098 HOWO 파워 스티어링 기어',
-        description: 'HOWO 대형 트럭 조향 시스템용 파워 스티어링 기어입니다. OEM 번호는 1425334033002, 모델은 8098입니다. 제공된 자료에는 브랜드 ZHONGLE, 크기 110 × 150 × 90으로 표시되어 있으므로 주문 전 장착부와 샤프트 치수를 확인하십시오.',
+        description: 'HOWO 대형 트럭 조향 시스템용 파워 스티어링 기어입니다. OEM 번호는 1425334033002, 모델은 8098입니다. 제품 브랜드는 ZHONGLE이고 크기는 110 × 150 × 90이므로 주문 전 장착부와 샤프트 치수를 확인하십시오.',
         specs: [
           { label: '유형', value: '파워 스티어링 기어' },
           { label: 'OEM / OE', value: '1425334033002' },
@@ -6264,7 +6238,7 @@ export const importedProductContent = {
       },
       de: {
         title: 'Servolenkgetriebe BOSHI 1425334033002 8098 HOWO',
-        description: 'Servolenkgetriebe für schwere HOWO-Lkw, OEM-Referenz 1425334033002, Modell 8098. Die bereitgestellte Produktangabe nennt die Marke ZHONGLE und die Größe 110 × 150 × 90; bitte Befestigungen und Wellenmaße vor der Bestellung prüfen.',
+        description: 'Servolenkgetriebe für schwere HOWO-Lkw, OEM-Referenz 1425334033002, Modell 8098. Die Produktmarke ist ZHONGLE und die Größe ist 110 × 150 × 90; bitte Befestigungen und Wellenmaße vor der Bestellung prüfen.',
         specs: [
           { label: 'Typ', value: 'Servolenkgetriebe' },
           { label: 'OEM / OE', value: '1425334033002' },
@@ -6296,7 +6270,7 @@ export const importedProductContent = {
       },
       nl: {
         title: 'Hydraulisch stuurhuis BOSHI 1425334033002 8098 HOWO',
-        description: 'Hydraulisch stuurhuis voor zware HOWO-vrachtwagens, OEM-referentie 1425334033002, model 8098. De verstrekte productinformatie vermeldt merk ZHONGLE en maat 110 × 150 × 90; controleer bevestiging en asafmetingen vóór bestelling.',
+        description: 'Hydraulisch stuurhuis voor zware HOWO-vrachtwagens, OEM-referentie 1425334033002, model 8098. Het productmerk is ZHONGLE en de maat is 110 × 150 × 90; controleer bevestiging en asafmetingen vóór bestelling.',
         specs: [
           { label: 'Type', value: 'Hydraulisch stuurhuis' },
           { label: 'OEM / OE', value: '1425334033002' },
@@ -6312,7 +6286,7 @@ export const importedProductContent = {
       },
       tr: {
         title: 'BOSHI 1425334033002 8098 HOWO hidrolik direksiyon kutusu',
-        description: 'Ağır hizmet HOWO kamyonlarının direksiyon sistemleri için hidrolik direksiyon kutusu; OEM referansı 1425334033002, model 8098. Sağlanan bilgilerde marka ZHONGLE ve ölçü 110 × 150 × 90 belirtilmiştir; siparişten önce bağlantıları ve mil ölçülerini doğrulayın.',
+        description: 'Ağır hizmet HOWO kamyonlarının direksiyon sistemleri için hidrolik direksiyon kutusu; OEM referansı 1425334033002, model 8098. Ürün markası ZHONGLE ve ölçüsü 110 × 150 × 90\'dir; siparişten önce bağlantıları ve mil ölçülerini doğrulayın.',
         specs: [
           { label: 'Tip', value: 'Hidrolik direksiyon kutusu' },
           { label: 'OEM / OE', value: '1425334033002' },
@@ -6328,7 +6302,7 @@ export const importedProductContent = {
       },
       pl: {
         title: 'Przekładnia kierownicza ze wspomaganiem BOSHI 1425334033002 8098 HOWO',
-        description: 'Przekładnia kierownicza ze wspomaganiem do ciężkich ciężarówek HOWO, numer OEM 1425334033002, model 8098. Dostarczona karta podaje markę ZHONGLE i wymiar 110 × 150 × 90; przed zamówieniem potwierdź mocowania i wymiary wału.',
+        description: 'Przekładnia kierownicza ze wspomaganiem do ciężkich ciężarówek HOWO, numer OEM 1425334033002, model 8098. Marka produktu to ZHONGLE, a wymiar to 110 × 150 × 90; przed zamówieniem potwierdź mocowania i wymiary wału.',
         specs: [
           { label: 'Typ', value: 'Przekładnia kierownicza ze wspomaganiem' },
           { label: 'OEM / OE', value: '1425334033002' },
@@ -6394,7 +6368,7 @@ export const importedProductContent = {
     localized: {
       ru: {
         title: 'Комплект шкворня и втулок HOWO WG4095415002 / WG4071415005 для 371',
-        description: 'Ремонтный комплект шкворня и втулок поворотного кулака для грузовиков SINOTRUK HOWO 371. В материалах указаны два номера OEM: WG4095415002 и WG4071415005; перед заказом подтвердите правильный номер и состав комплекта.',
+        description: 'Ремонтный комплект шкворня и втулок поворотного кулака для грузовиков SINOTRUK HOWO 371. Комплект использует два номера OEM: WG4095415002 и WG4071415005; перед заказом подтвердите правильный номер и состав комплекта.',
         specs: [
           { label: 'Тип', value: 'Комплект шкворня и втулок' },
           { label: 'OEM / OE', value: 'WG4095415002 / WG4071415005' },
@@ -6409,7 +6383,7 @@ export const importedProductContent = {
       },
       ar: {
         title: 'طقم مسمار مفصل التوجيه والجلب HOWO WG4095415002 / WG4071415005 للطراز 371',
-        description: 'طقم إصلاح لمسمار مفصل التوجيه والجلب لشاحنات SINOTRUK HOWO 371. تعرض المواد رقمي OEM مختلفين WG4095415002 وWG4071415005؛ يرجى تأكيد الرقم الصحيح ومحتويات الطقم قبل الطلب.',
+        description: 'طقم إصلاح لمسمار مفصل التوجيه والجلب لشاحنات SINOTRUK HOWO 371. يستخدم المنتج رقمي OEM ‏WG4095415002 وWG4071415005؛ يرجى تأكيد الرقم الصحيح ومحتويات الطقم قبل الطلب.',
         specs: [
           { label: 'النوع', value: 'طقم مسمار وجلب مفصل التوجيه' },
           { label: 'OEM / OE', value: 'WG4095415002 / WG4071415005' },
@@ -6424,7 +6398,7 @@ export const importedProductContent = {
       },
       es: {
         title: 'Kit de pasador y casquillos de mangueta HOWO WG4095415002 / WG4071415005 para 371',
-        description: 'Kit de reparación del pasador y casquillos de la mangueta para camiones SINOTRUK HOWO 371. Los materiales muestran dos referencias OEM, WG4095415002 y WG4071415005; confirme el número y el contenido antes de pedir.',
+        description: 'Kit de reparación del pasador y casquillos de la mangueta para camiones SINOTRUK HOWO 371. El producto tiene dos referencias OEM: WG4095415002 y WG4071415005; confirme el número y el contenido antes de pedir.',
         specs: [
           { label: 'Tipo', value: 'Kit de pasador y casquillos de mangueta' },
           { label: 'OEM / OE', value: 'WG4095415002 / WG4071415005' },
@@ -6439,7 +6413,7 @@ export const importedProductContent = {
       },
       pt: {
         title: 'Kit de pino mestre e buchas da manga HOWO WG4095415002 / WG4071415005 para 371',
-        description: 'Kit de reparo do pino mestre e buchas da manga de eixo para caminhões SINOTRUK HOWO 371. Os materiais indicam duas referências OEM, WG4095415002 e WG4071415005; confirme o número e o conteúdo antes do pedido.',
+        description: 'Kit de reparo do pino mestre e buchas da manga de eixo para caminhões SINOTRUK HOWO 371. O produto utiliza duas referências OEM: WG4095415002 e WG4071415005; confirme o número e o conteúdo antes do pedido.',
         specs: [
           { label: 'Tipo', value: 'Kit de pino mestre e buchas' },
           { label: 'OEM / OE', value: 'WG4095415002 / WG4071415005' },
@@ -6454,7 +6428,7 @@ export const importedProductContent = {
       },
       fr: {
         title: 'Kit de pivot et bagues de fusée HOWO WG4095415002 / WG4071415005 pour 371',
-        description: 'Kit de réparation du pivot et des bagues de fusée pour camions SINOTRUK HOWO 371. Les éléments fournis indiquent deux références OEM, WG4095415002 et WG4071415005 ; confirmez le numéro et le contenu avant commande.',
+        description: 'Kit de réparation du pivot et des bagues de fusée pour camions SINOTRUK HOWO 371. Le kit utilise deux références OEM, WG4095415002 et WG4071415005 ; confirmez le numéro et le contenu avant commande.',
         specs: [
           { label: 'Type', value: 'Kit de pivot et bagues de fusée' },
           { label: 'OEM / OE', value: 'WG4095415002 / WG4071415005' },
@@ -6469,7 +6443,7 @@ export const importedProductContent = {
       },
       ja: {
         title: 'HOWO WG4095415002 / WG4071415005 371用ステアリングナックルキングピンブッシュキット',
-        description: 'SINOTRUK HOWO 371トラック用のステアリングナックルキングピン・ブッシュ修理キット。提供資料にはWG4095415002とWG4071415005の2つのOEM番号があるため、注文前に正しい番号とキット内容を確認してください。',
+        description: 'SINOTRUK HOWO 371トラック用のステアリングナックルキングピン・ブッシュ修理キット。OEM番号はWG4095415002とWG4071415005の2つであるため、注文前に正しい番号とキット内容を確認してください。',
         specs: [
           { label: 'タイプ', value: 'キングピン・ブッシュキット' },
           { label: 'OEM / OE', value: 'WG4095415002 / WG4071415005' },
@@ -6484,7 +6458,7 @@ export const importedProductContent = {
       },
       ko: {
         title: 'HOWO WG4095415002 / WG4071415005 371용 스티어링 너클 킹핀 부싱 키트',
-        description: 'SINOTRUK HOWO 371 트럭용 스티어링 너클 킹핀 및 부싱 수리 키트입니다. 제공 자료에 WG4095415002와 WG4071415005 두 OEM 번호가 표시되어 있으므로 주문 전 정확한 번호와 구성품을 확인하십시오.',
+        description: 'SINOTRUK HOWO 371 트럭용 스티어링 너클 킹핀 및 부싱 수리 키트입니다. OEM 번호는 WG4095415002와 WG4071415005 두 가지이므로 주문 전 정확한 번호와 구성품을 확인하십시오.',
         specs: [
           { label: '유형', value: '킹핀 및 부싱 키트' },
           { label: 'OEM / OE', value: 'WG4095415002 / WG4071415005' },
@@ -6499,7 +6473,7 @@ export const importedProductContent = {
       },
       de: {
         title: 'Achsschenkel-Kingpin-Buchsenkit HOWO WG4095415002 / WG4071415005 für 371',
-        description: 'Reparatursatz für Achsschenkelbolzen und Buchsen an SINOTRUK HOWO 371-Lkw. Die bereitgestellten Angaben nennen zwei OEM-Referenzen, WG4095415002 und WG4071415005; bitte Nummer und Satzinhalt vor der Bestellung bestätigen.',
+        description: 'Reparatursatz für Achsschenkelbolzen und Buchsen an SINOTRUK HOWO 371-Lkw. Der Satz verwendet zwei OEM-Referenzen, WG4095415002 und WG4071415005; bitte Nummer und Satzinhalt vor der Bestellung bestätigen.',
         specs: [
           { label: 'Typ', value: 'Kingpin- und Buchsenkit' },
           { label: 'OEM / OE', value: 'WG4095415002 / WG4071415005' },
@@ -6529,7 +6503,7 @@ export const importedProductContent = {
       },
       nl: {
         title: 'Stuurknokkel-kingpin-bussenkit HOWO WG4095415002 / WG4071415005 voor 371',
-        description: 'Reparatieset voor kingpin en bussen van de stuurknokkel voor SINOTRUK HOWO 371-vrachtwagens. De aangeleverde gegevens noemen twee OEM-referenties, WG4095415002 en WG4071415005; bevestig nummer en inhoud vóór bestelling.',
+        description: 'Reparatieset voor kingpin en bussen van de stuurknokkel voor SINOTRUK HOWO 371-vrachtwagens. Het product gebruikt twee OEM-referenties: WG4095415002 en WG4071415005; bevestig nummer en inhoud vóór bestelling.',
         specs: [
           { label: 'Type', value: 'Kingpin- en bussenkit' },
           { label: 'OEM / OE', value: 'WG4095415002 / WG4071415005' },
@@ -6544,7 +6518,7 @@ export const importedProductContent = {
       },
       tr: {
         title: 'HOWO WG4095415002 / WG4071415005 371 direksiyon mafsalı king pin burç kiti',
-        description: 'SINOTRUK HOWO 371 kamyonları için direksiyon mafsalı king pin ve burç onarım kiti. Sağlanan bilgilerde WG4095415002 ve WG4071415005 olmak üzere iki OEM referansı bulunur; siparişten önce numarayı ve kit içeriğini doğrulayın.',
+        description: 'SINOTRUK HOWO 371 kamyonları için direksiyon mafsalı king pin ve burç onarım kiti. Ürün WG4095415002 ve WG4071415005 olmak üzere iki OEM referansı içerir; siparişten önce numarayı ve kit içeriğini doğrulayın.',
         specs: [
           { label: 'Tip', value: 'King pin ve burç kiti' },
           { label: 'OEM / OE', value: 'WG4095415002 / WG4071415005' },
@@ -6559,7 +6533,7 @@ export const importedProductContent = {
       },
       pl: {
         title: 'Zestaw sworznia i tulei zwrotnicy HOWO WG4095415002 / WG4071415005 do 371',
-        description: 'Zestaw naprawczy sworznia i tulei zwrotnicy do ciężarówek SINOTRUK HOWO 371. Dostarczone materiały podają dwa numery OEM, WG4095415002 i WG4071415005; przed zamówieniem potwierdź numer i zawartość zestawu.',
+        description: 'Zestaw naprawczy sworznia i tulei zwrotnicy do ciężarówek SINOTRUK HOWO 371. Produkt wykorzystuje dwa numery OEM: WG4095415002 i WG4071415005; przed zamówieniem potwierdź numer i zawartość zestawu.',
         specs: [
           { label: 'Typ', value: 'Zestaw sworznia i tulei' },
           { label: 'OEM / OE', value: 'WG4095415002 / WG4071415005' },
@@ -6574,7 +6548,7 @@ export const importedProductContent = {
       },
       id: {
         title: 'Kit king pin dan bushing steering knuckle HOWO WG4095415002 / WG4071415005 untuk 371',
-        description: 'Kit perbaikan king pin dan bushing steering knuckle untuk truk SINOTRUK HOWO 371. Informasi yang diberikan mencantumkan dua referensi OEM, WG4095415002 dan WG4071415005; pastikan nomor dan isi kit sebelum memesan.',
+        description: 'Kit perbaikan king pin dan bushing steering knuckle untuk truk SINOTRUK HOWO 371. Produk menggunakan dua referensi OEM, WG4095415002 dan WG4071415005; pastikan nomor dan isi kit sebelum memesan.',
         specs: [
           { label: 'Jenis', value: 'Kit king pin dan bushing' },
           { label: 'OEM / OE', value: 'WG4095415002 / WG4071415005' },
@@ -6623,7 +6597,7 @@ export const importedProductContent = {
     localized: {
       ru: {
         title: 'Топливный / масляный фильтр WEICHAI 1000424916A 1000442956A 1000424655A',
-        description: 'Топливный и масляный фильтр WEICHAI для обслуживания двигателей тяжёлых грузовиков и OEM-замены. В материалах указаны номера 1000424916A, 1000442956A и 1000424655A; перед заказом подтвердите тип фильтра и двигатель.',
+        description: 'Топливный и масляный фильтр WEICHAI для обслуживания двигателей тяжёлых грузовиков и OEM-замены. Изделие соответствует номерам 1000424916A, 1000442956A и 1000424655A; перед заказом подтвердите тип фильтра и двигатель.',
         specs: [
           { label: 'Тип', value: 'Топливный / масляный фильтр' },
           { label: 'OEM / OE', value: '1000424916A / 1000442956A / 1000424655A' },
@@ -6639,7 +6613,7 @@ export const importedProductContent = {
       },
       ar: {
         title: 'فلتر وقود / زيت WEICHAI 1000424916A 1000442956A 1000424655A',
-        description: 'عناصر فلتر الوقود والزيت من WEICHAI لصيانة محركات الشاحنات الثقيلة والاستبدال وفق OEM. تشير البيانات المقدمة إلى 1000424916A و1000442956A و1000424655A؛ يرجى تأكيد نوع الفلتر والمحرك قبل الطلب.',
+        description: 'عناصر فلتر الوقود والزيت من WEICHAI لصيانة محركات الشاحنات الثقيلة والاستبدال وفق OEM. يتوافق المنتج مع 1000424916A و1000442956A و1000424655A؛ يرجى تأكيد نوع الفلتر والمحرك قبل الطلب.',
         specs: [
           { label: 'النوع', value: 'فلتر وقود / زيت' },
           { label: 'OEM / OE', value: '1000424916A / 1000442956A / 1000424655A' },
@@ -6655,7 +6629,7 @@ export const importedProductContent = {
       },
       es: {
         title: 'Filtro de combustible / aceite WEICHAI 1000424916A 1000442956A 1000424655A',
-        description: 'Elementos de filtro de combustible y aceite WEICHAI para mantenimiento de motores de camiones pesados y sustitución OEM. La información proporcionada incluye 1000424916A, 1000442956A y 1000424655A; confirme el tipo de filtro y el motor antes de pedir.',
+        description: 'Elementos de filtro de combustible y aceite WEICHAI para mantenimiento de motores de camiones pesados y sustitución OEM. El producto incluye 1000424916A, 1000442956A y 1000424655A; confirme el tipo de filtro y el motor antes de pedir.',
         specs: [
           { label: 'Tipo', value: 'Filtro de combustible / aceite' },
           { label: 'OEM / OE', value: '1000424916A / 1000442956A / 1000424655A' },
@@ -6671,7 +6645,7 @@ export const importedProductContent = {
       },
       pt: {
         title: 'Filtro de combustível / óleo WEICHAI 1000424916A 1000442956A 1000424655A',
-        description: 'Elementos de filtro de combustível e óleo WEICHAI para manutenção de motores de caminhões pesados e reposição OEM. Os dados fornecidos incluem 1000424916A, 1000442956A e 1000424655A; confirme o tipo de filtro e o motor antes do pedido.',
+        description: 'Elementos de filtro de combustível e óleo WEICHAI para manutenção de motores de caminhões pesados e reposição OEM. O produto inclui 1000424916A, 1000442956A e 1000424655A; confirme o tipo de filtro e o motor antes do pedido.',
         specs: [
           { label: 'Tipo', value: 'Filtro de combustível / óleo' },
           { label: 'OEM / OE', value: '1000424916A / 1000442956A / 1000424655A' },
@@ -6687,7 +6661,7 @@ export const importedProductContent = {
       },
       fr: {
         title: 'Filtre à carburant / huile WEICHAI 1000424916A 1000442956A 1000424655A',
-        description: 'Éléments de filtre à carburant et à huile WEICHAI pour l\'entretien des moteurs de poids lourds et le remplacement OEM. Les informations fournies indiquent 1000424916A, 1000442956A et 1000424655A ; confirmez le type de filtre et le moteur avant commande.',
+        description: 'Éléments de filtre à carburant et à huile WEICHAI pour l\'entretien des moteurs de poids lourds et le remplacement OEM. Le produit comprend 1000424916A, 1000442956A et 1000424655A ; confirmez le type de filtre et le moteur avant commande.',
         specs: [
           { label: 'Type', value: 'Filtre à carburant / huile' },
           { label: 'OEM / OE', value: '1000424916A / 1000442956A / 1000424655A' },
@@ -6703,7 +6677,7 @@ export const importedProductContent = {
       },
       ja: {
         title: 'WEICHAI 1000424916A 1000442956A 1000424655A 燃料 / オイルフィルター',
-        description: '大型トラックのエンジン整備およびOEM交換に対応するWEICHAI燃料・オイルフィルター。提供資料には1000424916A、1000442956A、1000424655Aが記載されています。注文前にフィルター種類とエンジンプラットフォームを確認してください。',
+        description: '大型トラックのエンジン整備およびOEM交換に対応するWEICHAI燃料・オイルフィルター。1000424916A、1000442956A、1000424655Aに対応します。注文前にフィルター種類とエンジンプラットフォームを確認してください。',
         specs: [
           { label: 'タイプ', value: '燃料 / オイルフィルター' },
           { label: 'OEM / OE', value: '1000424916A / 1000442956A / 1000424655A' },
@@ -6719,7 +6693,7 @@ export const importedProductContent = {
       },
       ko: {
         title: 'WEICHAI 1000424916A 1000442956A 1000424655A 연료 / 오일 필터',
-        description: '대형 트럭 엔진 정비 및 OEM 교체용 WEICHAI 연료·오일 필터입니다. 제공 자료에는 1000424916A, 1000442956A, 1000424655A가 표시되어 있으므로 주문 전 필터 종류와 엔진 플랫폼을 확인하십시오.',
+        description: '대형 트럭 엔진 정비 및 OEM 교체용 WEICHAI 연료·오일 필터입니다. 1000424916A, 1000442956A, 1000424655A에 대응하므로 주문 전 필터 종류와 엔진 플랫폼을 확인하십시오.',
         specs: [
           { label: '유형', value: '연료 / 오일 필터' },
           { label: 'OEM / OE', value: '1000424916A / 1000442956A / 1000424655A' },
@@ -6735,7 +6709,7 @@ export const importedProductContent = {
       },
       de: {
         title: 'WEICHAI Kraftstoff- / Ölfilter 1000424916A 1000442956A 1000424655A',
-        description: 'WEICHAI Kraftstoff- und Ölfilterelemente für die Wartung von Motoren schwerer Lkw und den OEM-Ersatz. Die bereitgestellten Angaben nennen 1000424916A, 1000442956A und 1000424655A; Filtertyp und Motorplattform vor der Bestellung bestätigen.',
+        description: 'WEICHAI Kraftstoff- und Ölfilterelemente für die Wartung von Motoren schwerer Lkw und den OEM-Ersatz. Das Produkt verwendet 1000424916A, 1000442956A und 1000424655A; Filtertyp und Motorplattform vor der Bestellung bestätigen.',
         specs: [
           { label: 'Typ', value: 'Kraftstoff- / Ölfilter' },
           { label: 'OEM / OE', value: '1000424916A / 1000442956A / 1000424655A' },
@@ -6751,7 +6725,7 @@ export const importedProductContent = {
       },
       it: {
         title: 'Filtro carburante / olio WEICHAI 1000424916A 1000442956A 1000424655A',
-        description: 'Elementi filtranti carburante e olio WEICHAI per la manutenzione dei motori di autocarri pesanti e la sostituzione OEM. I dati forniti indicano 1000424916A, 1000442956A e 1000424655A; verificare tipo di filtro e motore prima dell\'ordine.',
+        description: 'Elementi filtranti carburante e olio WEICHAI per la manutenzione dei motori di autocarri pesanti e la sostituzione OEM. Il prodotto utilizza 1000424916A, 1000442956A e 1000424655A; verificare tipo di filtro e motore prima dell\'ordine.',
         specs: [
           { label: 'Tipo', value: 'Filtro carburante / olio' },
           { label: 'OEM / OE', value: '1000424916A / 1000442956A / 1000424655A' },
@@ -6767,7 +6741,7 @@ export const importedProductContent = {
       },
       nl: {
         title: 'WEICHAI brandstof- / oliefilter 1000424916A 1000442956A 1000424655A',
-        description: 'WEICHAI-brandstof- en oliefilterelementen voor onderhoud van motoren van zware vrachtwagens en OEM-vervanging. De aangeleverde gegevens noemen 1000424916A, 1000442956A en 1000424655A; bevestig filtertype en motorplatform vóór bestelling.',
+        description: 'WEICHAI-brandstof- en oliefilterelementen voor onderhoud van motoren van zware vrachtwagens en OEM-vervanging. Het product gebruikt 1000424916A, 1000442956A en 1000424655A; bevestig filtertype en motorplatform vóór bestelling.',
         specs: [
           { label: 'Type', value: 'Brandstof- / oliefilter' },
           { label: 'OEM / OE', value: '1000424916A / 1000442956A / 1000424655A' },
@@ -6783,7 +6757,7 @@ export const importedProductContent = {
       },
       tr: {
         title: 'WEICHAI 1000424916A 1000442956A 1000424655A yakıt / yağ filtresi',
-        description: 'Ağır hizmet kamyonu motor bakımı ve OEM değişimi için WEICHAI yakıt ve yağ filtre elemanları. Sağlanan listede 1000424916A, 1000442956A ve 1000424655A yer alır; siparişten önce filtre tipini ve motor platformunu doğrulayın.',
+        description: 'Ağır hizmet kamyonu motor bakımı ve OEM değişimi için WEICHAI yakıt ve yağ filtre elemanları. Ürün 1000424916A, 1000442956A ve 1000424655A kullanır; siparişten önce filtre tipini ve motor platformunu doğrulayın.',
         specs: [
           { label: 'Tip', value: 'Yakıt / yağ filtresi' },
           { label: 'OEM / OE', value: '1000424916A / 1000442956A / 1000424655A' },
@@ -6799,7 +6773,7 @@ export const importedProductContent = {
       },
       pl: {
         title: 'Filtr paliwa / oleju WEICHAI 1000424916A 1000442956A 1000424655A',
-        description: 'Filtry paliwa i oleju WEICHAI do serwisowania silników ciężkich ciężarówek i zamienników OEM. Dostarczone dane zawierają numery 1000424916A, 1000442956A i 1000424655A; przed zamówieniem potwierdź typ filtra i platformę silnika.',
+        description: 'Filtry paliwa i oleju WEICHAI do serwisowania silników ciężkich ciężarówek i zamienników OEM. Produkt wykorzystuje numery 1000424916A, 1000442956A i 1000424655A; przed zamówieniem potwierdź typ filtra i platformę silnika.',
         specs: [
           { label: 'Typ', value: 'Filtr paliwa / oleju' },
           { label: 'OEM / OE', value: '1000424916A / 1000442956A / 1000424655A' },
@@ -6815,7 +6789,7 @@ export const importedProductContent = {
       },
       id: {
         title: 'Filter bahan bakar / oli WEICHAI 1000424916A 1000442956A 1000424655A',
-        description: 'Elemen filter bahan bakar dan oli WEICHAI untuk perawatan mesin truk berat dan penggantian OEM. Data yang diberikan mencantumkan 1000424916A, 1000442956A, dan 1000424655A; pastikan jenis filter dan platform mesin sebelum memesan.',
+        description: 'Elemen filter bahan bakar dan oli WEICHAI untuk perawatan mesin truk berat dan penggantian OEM. Produk menggunakan 1000424916A, 1000442956A dan 1000424655A; pastikan jenis filter dan platform mesin sebelum memesan.',
         specs: [
           { label: 'Jenis', value: 'Filter bahan bakar / oli' },
           { label: 'OEM / OE', value: '1000424916A / 1000442956A / 1000424655A' },
@@ -6865,7 +6839,7 @@ export const importedProductContent = {
     localized: {
       ru: {
         title: 'Пневмобаллон H2B9-251P02 FD200-25-426 W01-358-6943 20F-22B9-250 W013586943',
-        description: 'Пневмобаллон из резины для подвески прицепов и грузовиков. В предоставленном объявлении указаны H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250 и W013586943; перед заказом подтвердите размеры крепления и применение.',
+        description: 'Пневмобаллон из резины для подвески прицепов и грузовиков. Изделие соответствует H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250 и W013586943; перед заказом подтвердите размеры крепления и применение.',
         specs: [
           { label: 'Тип', value: 'Резиновый пневмобаллон' },
           { label: 'OEM / OE', value: 'H2B9-251P02 / FD200-25-426 / W01-358-6943 / 20F-22B9-250 / W013586943' },
@@ -6881,7 +6855,7 @@ export const importedProductContent = {
       },
       ar: {
         title: 'نابض هوائي H2B9-251P02 FD200-25-426 W01-358-6943 20F-22B9-250 W013586943',
-        description: 'نابض هوائي مطاطي للخدمة الشاقة لأنظمة تعليق المقطورات والشاحنات. تذكر القائمة المقدمة H2B9-251P02 وFD200-25-426 وW01-358-6943 و20F-22B9-250 وW013586943؛ يرجى تأكيد أبعاد التثبيت والتطبيق قبل الطلب.',
+        description: 'نابض هوائي مطاطي للخدمة الشاقة لأنظمة تعليق المقطورات والشاحنات. المنتج متوافق مع H2B9-251P02 وFD200-25-426 وW01-358-6943 و20F-22B9-250 وW013586943؛ يرجى تأكيد أبعاد التثبيت والتطبيق قبل الطلب.',
         specs: [
           { label: 'النوع', value: 'نابض هوائي مطاطي' },
           { label: 'OEM / OE', value: 'H2B9-251P02 / FD200-25-426 / W01-358-6943 / 20F-22B9-250 / W013586943' },
@@ -6897,7 +6871,7 @@ export const importedProductContent = {
       },
       es: {
         title: 'Muelle neumático H2B9-251P02 FD200-25-426 W01-358-6943 20F-22B9-250 W013586943',
-        description: 'Muelle neumático de caucho para sistemas de suspensión de remolques y camiones. El anuncio proporcionado incluye H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250 y W013586943; confirme las dimensiones de montaje y la aplicación antes de pedir.',
+        description: 'Muelle neumático de caucho para sistemas de suspensión de remolques y camiones. El producto incluye H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250 y W013586943; confirme las dimensiones de montaje y la aplicación antes de pedir.',
         specs: [
           { label: 'Tipo', value: 'Muelle neumático de caucho' },
           { label: 'OEM / OE', value: 'H2B9-251P02 / FD200-25-426 / W01-358-6943 / 20F-22B9-250 / W013586943' },
@@ -6913,7 +6887,7 @@ export const importedProductContent = {
       },
       pt: {
         title: 'Mola pneumática H2B9-251P02 FD200-25-426 W01-358-6943 20F-22B9-250 W013586943',
-        description: 'Mola pneumática de borracha para sistemas de suspensão de reboques e caminhões. O anúncio fornecido indica H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250 e W013586943; confirme as dimensões de montagem e a aplicação antes do pedido.',
+        description: 'Mola pneumática de borracha para sistemas de suspensão de reboques e caminhões. O produto inclui H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250 e W013586943; confirme as dimensões de montagem e a aplicação antes do pedido.',
         specs: [
           { label: 'Tipo', value: 'Mola pneumática de borracha' },
           { label: 'OEM / OE', value: 'H2B9-251P02 / FD200-25-426 / W01-358-6943 / 20F-22B9-250 / W013586943' },
@@ -6929,7 +6903,7 @@ export const importedProductContent = {
       },
       fr: {
         title: 'Ressort pneumatique H2B9-251P02 FD200-25-426 W01-358-6943 20F-22B9-250 W013586943',
-        description: 'Ressort pneumatique en caoutchouc pour systèmes de suspension de remorques et de camions. L\'annonce fournie indique H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250 et W013586943 ; confirmez les dimensions de montage et l\'application avant commande.',
+        description: 'Ressort pneumatique en caoutchouc pour systèmes de suspension de remorques et de camions. Le produit comprend H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250 et W013586943 ; confirmez les dimensions de montage et l\'application avant commande.',
         specs: [
           { label: 'Type', value: 'Ressort pneumatique en caoutchouc' },
           { label: 'OEM / OE', value: 'H2B9-251P02 / FD200-25-426 / W01-358-6943 / 20F-22B9-250 / W013586943' },
@@ -6945,7 +6919,7 @@ export const importedProductContent = {
       },
       ja: {
         title: 'エアスプリング H2B9-251P02 FD200-25-426 W01-358-6943 20F-22B9-250 W013586943',
-        description: 'トレーラーおよびトラックのサスペンション用ゴム製エアスプリング。提供資料にはH2B9-251P02、FD200-25-426、W01-358-6943、20F-22B9-250、W013586943が記載されています。注文前に取付寸法と適用サスペンションを確認してください。',
+        description: 'トレーラーおよびトラックのサスペンション用ゴム製エアスプリング。H2B9-251P02、FD200-25-426、W01-358-6943、20F-22B9-250、W013586943に対応します。注文前に取付寸法と適用サスペンションを確認してください。',
         specs: [
           { label: 'タイプ', value: 'ゴム製エアスプリング' },
           { label: 'OEM / OE', value: 'H2B9-251P02 / FD200-25-426 / W01-358-6943 / 20F-22B9-250 / W013586943' },
@@ -6961,7 +6935,7 @@ export const importedProductContent = {
       },
       ko: {
         title: '에어 스프링 H2B9-251P02 FD200-25-426 W01-358-6943 20F-22B9-250 W013586943',
-        description: '트레일러 및 트럭 서스펜션 시스템용 고하중 고무 에어 스프링입니다. 제공 자료에는 H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250, W013586943가 표시되어 있으므로 주문 전 장착 치수와 적용 서스펜션을 확인하십시오.',
+        description: '트레일러 및 트럭 서스펜션 시스템용 고하중 고무 에어 스프링입니다. H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250, W013586943에 대응하므로 주문 전 장착 치수와 적용 서스펜션을 확인하십시오.',
         specs: [
           { label: '유형', value: '고무 에어 스프링' },
           { label: 'OEM / OE', value: 'H2B9-251P02 / FD200-25-426 / W01-358-6943 / 20F-22B9-250 / W013586943' },
@@ -6977,7 +6951,7 @@ export const importedProductContent = {
       },
       de: {
         title: 'Luftfeder H2B9-251P02 FD200-25-426 W01-358-6943 20F-22B9-250 W013586943',
-        description: 'Gummi-Luftfeder für die Aufhängung von Anhängern und Lkw. Die bereitgestellte Anzeige nennt H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250 und W013586943; Montageabmessungen und Anwendung vor der Bestellung bestätigen.',
+        description: 'Gummi-Luftfeder für die Aufhängung von Anhängern und Lkw. Das Produkt verwendet H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250 und W013586943; Montageabmessungen und Anwendung vor der Bestellung bestätigen.',
         specs: [
           { label: 'Typ', value: 'Gummi-Luftfeder' },
           { label: 'OEM / OE', value: 'H2B9-251P02 / FD200-25-426 / W01-358-6943 / 20F-22B9-250 / W013586943' },
@@ -7009,7 +6983,7 @@ export const importedProductContent = {
       },
       nl: {
         title: 'Luchtveer H2B9-251P02 FD200-25-426 W01-358-6943 20F-22B9-250 W013586943',
-        description: 'Rubberen luchtveer voor veersystemen van trailers en vrachtwagens. De aangeleverde advertentie noemt H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250 en W013586943; controleer montageafmetingen en toepassing vóór bestelling.',
+        description: 'Rubberen luchtveer voor veersystemen van trailers en vrachtwagens. Het product gebruikt H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250 en W013586943; controleer montageafmetingen en toepassing vóór bestelling.',
         specs: [
           { label: 'Type', value: 'Rubberen luchtveer' },
           { label: 'OEM / OE', value: 'H2B9-251P02 / FD200-25-426 / W01-358-6943 / 20F-22B9-250 / W013586943' },
@@ -7025,7 +6999,7 @@ export const importedProductContent = {
       },
       tr: {
         title: 'Hava yayı H2B9-251P02 FD200-25-426 W01-358-6943 20F-22B9-250 W013586943',
-        description: 'Römork ve kamyon süspansiyon sistemleri için ağır hizmet tipi kauçuk hava yayı. Sağlanan ilanda H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250 ve W013586943 yer alır; siparişten önce montaj ölçülerini ve uygulamayı doğrulayın.',
+        description: 'Römork ve kamyon süspansiyon sistemleri için ağır hizmet tipi kauçuk hava yayı. Ürün H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250 ve W013586943 kullanır; siparişten önce montaj ölçülerini ve uygulamayı doğrulayın.',
         specs: [
           { label: 'Tip', value: 'Kauçuk hava yayı' },
           { label: 'OEM / OE', value: 'H2B9-251P02 / FD200-25-426 / W01-358-6943 / 20F-22B9-250 / W013586943' },
@@ -7041,7 +7015,7 @@ export const importedProductContent = {
       },
       pl: {
         title: 'Sprężyna pneumatyczna H2B9-251P02 FD200-25-426 W01-358-6943 20F-22B9-250 W013586943',
-        description: 'Gumowa sprężyna pneumatyczna do układów zawieszenia przyczep i ciężarówek. Dostarczona oferta podaje H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250 i W013586943; przed zamówieniem potwierdź wymiary montażowe i zastosowanie.',
+        description: 'Gumowa sprężyna pneumatyczna do układów zawieszenia przyczep i ciężarówek. Produkt wykorzystuje H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250 i W013586943; przed zamówieniem potwierdź wymiary montażowe i zastosowanie.',
         specs: [
           { label: 'Typ', value: 'Gumowa sprężyna pneumatyczna' },
           { label: 'OEM / OE', value: 'H2B9-251P02 / FD200-25-426 / W01-358-6943 / 20F-22B9-250 / W013586943' },
@@ -7111,7 +7085,7 @@ export const importedProductContent = {
     localized: {
       ru: {
         title: 'Резиновый пневмобаллон H6700 6700NP-02 W01-M58-3585 1R14-869',
-        description: 'Резиновый пневмобаллон для подвески прицепов и грузовиков. В предоставленных материалах указаны H6700, 6700NP-02, W01-M58-3585 и 1R14-869; перед заказом подтвердите монтажные размеры и применение.',
+        description: 'Резиновый пневмобаллон для подвески прицепов и грузовиков. Изделие соответствует H6700, 6700NP-02, W01-M58-3585 и 1R14-869; перед заказом подтвердите монтажные размеры и применение.',
         specs: [
           { label: 'Тип', value: 'Резиновый пневмобаллон' },
           { label: 'Модель', value: 'H6700 / 6700NP-02' },
@@ -7127,7 +7101,7 @@ export const importedProductContent = {
       },
       ar: {
         title: 'نابض هوائي مطاطي H6700 6700NP-02 W01-M58-3585 1R14-869',
-        description: 'نابض هوائي مطاطي لأنظمة تعليق المقطورات والشاحنات. تشير المواد المقدمة إلى H6700 و6700NP-02 وW01-M58-3585 و1R14-869؛ يرجى تأكيد أبعاد التثبيت والتطبيق قبل الطلب.',
+        description: 'نابض هوائي مطاطي لأنظمة تعليق المقطورات والشاحنات. المنتج متوافق مع H6700 و6700NP-02 وW01-M58-3585 و1R14-869؛ يرجى تأكيد أبعاد التثبيت والتطبيق قبل الطلب.',
         specs: [
           { label: 'النوع', value: 'نابض هوائي مطاطي' },
           { label: 'الموديل', value: 'H6700 / 6700NP-02' },
@@ -7143,7 +7117,7 @@ export const importedProductContent = {
       },
       es: {
         title: 'Muelle neumático de caucho H6700 6700NP-02 W01-M58-3585 1R14-869',
-        description: 'Muelle neumático de caucho para suspensiones de remolques y camiones. Los materiales proporcionados indican H6700, 6700NP-02, W01-M58-3585 y 1R14-869; confirme las dimensiones de montaje y la aplicación antes de pedir.',
+        description: 'Muelle neumático de caucho para suspensiones de remolques y camiones. El producto utiliza H6700, 6700NP-02, W01-M58-3585 y 1R14-869; confirme las dimensiones de montaje y la aplicación antes de pedir.',
         specs: [
           { label: 'Tipo', value: 'Muelle neumático de caucho' },
           { label: 'Modelo', value: 'H6700 / 6700NP-02' },
@@ -7159,7 +7133,7 @@ export const importedProductContent = {
       },
       pt: {
         title: 'Mola pneumática de borracha H6700 6700NP-02 W01-M58-3585 1R14-869',
-        description: 'Mola pneumática de borracha para suspensões de reboques e caminhões. Os materiais fornecidos indicam H6700, 6700NP-02, W01-M58-3585 e 1R14-869; confirme as dimensões de montagem e a aplicação antes do pedido.',
+        description: 'Mola pneumática de borracha para suspensões de reboques e caminhões. O produto utiliza H6700, 6700NP-02, W01-M58-3585 e 1R14-869; confirme as dimensões de montagem e a aplicação antes do pedido.',
         specs: [
           { label: 'Tipo', value: 'Mola pneumática de borracha' },
           { label: 'Modelo', value: 'H6700 / 6700NP-02' },
@@ -7175,7 +7149,7 @@ export const importedProductContent = {
       },
       fr: {
         title: 'Ressort pneumatique en caoutchouc H6700 6700NP-02 W01-M58-3585 1R14-869',
-        description: 'Ressort pneumatique en caoutchouc pour les suspensions de remorques et de camions. Les documents fournis indiquent H6700, 6700NP-02, W01-M58-3585 et 1R14-869 ; confirmez les dimensions de montage et l\'application avant commande.',
+        description: 'Ressort pneumatique en caoutchouc pour les suspensions de remorques et de camions. Le produit utilise H6700, 6700NP-02, W01-M58-3585 et 1R14-869 ; confirmez les dimensions de montage et l\'application avant commande.',
         specs: [
           { label: 'Type', value: 'Ressort pneumatique en caoutchouc' },
           { label: 'Modèle', value: 'H6700 / 6700NP-02' },
@@ -7191,7 +7165,7 @@ export const importedProductContent = {
       },
       ja: {
         title: 'ゴム製エアスプリング H6700 6700NP-02 W01-M58-3585 1R14-869',
-        description: 'トレーラーおよびトラックのサスペンション用ゴム製エアスプリング。提供資料にはH6700、6700NP-02、W01-M58-3585、1R14-869が記載されています。注文前に取付寸法と用途を確認してください。',
+        description: 'トレーラーおよびトラックのサスペンション用ゴム製エアスプリング。H6700、6700NP-02、W01-M58-3585、1R14-869に対応します。注文前に取付寸法と用途を確認してください。',
         specs: [
           { label: 'タイプ', value: 'ゴム製エアスプリング' },
           { label: 'モデル', value: 'H6700 / 6700NP-02' },
@@ -7207,7 +7181,7 @@ export const importedProductContent = {
       },
       ko: {
         title: '고무 에어 스프링 H6700 6700NP-02 W01-M58-3585 1R14-869',
-        description: '트레일러 및 트럭 서스펜션 시스템용 고무 에어 스프링입니다. 제공 자료에는 H6700, 6700NP-02, W01-M58-3585, 1R14-869가 표시되어 있으므로 주문 전 장착 치수와 적용을 확인하십시오.',
+        description: '트레일러 및 트럭 서스펜션 시스템용 고무 에어 스프링입니다. H6700, 6700NP-02, W01-M58-3585, 1R14-869에 대응하므로 주문 전 장착 치수와 적용을 확인하십시오.',
         specs: [
           { label: '유형', value: '고무 에어 스프링' },
           { label: '모델', value: 'H6700 / 6700NP-02' },
@@ -7223,7 +7197,7 @@ export const importedProductContent = {
       },
       de: {
         title: 'Gummi-Luftfeder H6700 6700NP-02 W01-M58-3585 1R14-869',
-        description: 'Gummi-Luftfeder für Anhänger- und Lkw-Aufhängungen. Die bereitgestellten Unterlagen nennen H6700, 6700NP-02, W01-M58-3585 und 1R14-869; Montageabmessungen und Anwendung vor der Bestellung bestätigen.',
+        description: 'Gummi-Luftfeder für Anhänger- und Lkw-Aufhängungen. Das Produkt verwendet H6700, 6700NP-02, W01-M58-3585 und 1R14-869; Montageabmessungen und Anwendung vor der Bestellung bestätigen.',
         specs: [
           { label: 'Typ', value: 'Gummi-Luftfeder' },
           { label: 'Modell', value: 'H6700 / 6700NP-02' },
@@ -7255,7 +7229,7 @@ export const importedProductContent = {
       },
       nl: {
         title: 'Rubberen luchtveer H6700 6700NP-02 W01-M58-3585 1R14-869',
-        description: 'Rubberen luchtveer voor trailer- en vrachtwagenvering. De aangeleverde materialen noemen H6700, 6700NP-02, W01-M58-3585 en 1R14-869; controleer montageafmetingen en toepassing vóór bestelling.',
+        description: 'Rubberen luchtveer voor trailer- en vrachtwagenvering. Het product gebruikt H6700, 6700NP-02, W01-M58-3585 en 1R14-869; controleer montageafmetingen en toepassing vóór bestelling.',
         specs: [
           { label: 'Type', value: 'Rubberen luchtveer' },
           { label: 'Model', value: 'H6700 / 6700NP-02' },
@@ -7271,7 +7245,7 @@ export const importedProductContent = {
       },
       tr: {
         title: 'Kauçuk hava yayı H6700 6700NP-02 W01-M58-3585 1R14-869',
-        description: 'Römork ve kamyon süspansiyon sistemleri için kauçuk hava yayı. Sağlanan materyallerde H6700, 6700NP-02, W01-M58-3585 ve 1R14-869 belirtilir; siparişten önce montaj ölçülerini ve uygulamayı doğrulayın.',
+        description: 'Römork ve kamyon süspansiyon sistemleri için kauçuk hava yayı. Ürün H6700, 6700NP-02, W01-M58-3585 ve 1R14-869 kullanır; siparişten önce montaj ölçülerini ve uygulamayı doğrulayın.',
         specs: [
           { label: 'Tip', value: 'Kauçuk hava yayı' },
           { label: 'Model', value: 'H6700 / 6700NP-02' },
@@ -7287,7 +7261,7 @@ export const importedProductContent = {
       },
       pl: {
         title: 'Gumowa sprężyna pneumatyczna H6700 6700NP-02 W01-M58-3585 1R14-869',
-        description: 'Gumowa sprężyna pneumatyczna do zawieszeń przyczep i ciężarówek. Dostarczone materiały podają H6700, 6700NP-02, W01-M58-3585 i 1R14-869; przed zamówieniem potwierdź wymiary montażowe i zastosowanie.',
+        description: 'Gumowa sprężyna pneumatyczna do zawieszeń przyczep i ciężarówek. Produkt wykorzystuje H6700, 6700NP-02, W01-M58-3585 i 1R14-869; przed zamówieniem potwierdź wymiary montażowe i zastosowanie.',
         specs: [
           { label: 'Typ', value: 'Gumowa sprężyna pneumatyczna' },
           { label: 'Model', value: 'H6700 / 6700NP-02' },

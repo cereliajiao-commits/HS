@@ -49,13 +49,13 @@
 - [SHACMAN Differential Assembly | OEM F81.35100.659302](https://www.hsaxle.com/product/new-differential-shacman-f81-35100-659302): OEM/OE F81.35100.659302; compatible application: SHACMAN heavy-duty truck axle and drivetrain differential assembly. Confirm axle type, gear ratio and spline dimensions before ordering.
 - [SHACMAN Clutch Disc | OEM DZ93189160307](https://www.hsaxle.com/product/new-clutch-shacman-dz93189160307): OEM/OE DZ93189160307; compatible application: SHACMAN F2000, F3000 and X3000 clutch systems. Confirm spline and clutch dimensions before ordering.
 - [HOWO Power Steering Gear | OEM 1425334033002](https://www.hsaxle.com/product/new-steering-gear-howo-1425334033002): OEM/OE 1425334033002; compatible application: HOWO 8098 heavy-duty truck steering systems. Confirm mounting and shaft dimensions before ordering.
-- [HOWO 371 Steering Knuckle King Pin Kit | OEM WG4095415002 / WG4071415005](https://www.hsaxle.com/product/new-steering-knuckle-howo-wg4095415002): OEM/OE references WG4095415002 and WG4071415005; compatible application: SINOTRUK HOWO 371 steering knuckle repair. The supplied listing shows conflicting references, so confirm the correct number before ordering.
+- [HOWO 371 Steering Knuckle King Pin Kit | OEM WG4095415002 / WG4071415005](https://www.hsaxle.com/product/new-steering-knuckle-howo-wg4095415002): OEM/OE references WG4095415002 and WG4071415005; compatible application: SINOTRUK HOWO 371 steering knuckle repair. The product has conflicting references, so confirm the correct number before ordering.
 - [HOWO Lower Thrust Rod / Torque Rod Assembly | OEM AZ9631523175](https://www.hsaxle.com/product/new-torque-rod-002): OEM/OE AZ9631523175; compatible application: SINOTRUK HOWO A7 and SITRAK heavy-duty trucks.
 - [SHACMAN Delong F3000 Straight Torque Rod | OEM DZ91259525275](https://www.hsaxle.com/product/new-torque-rod-003): OEM/OE DZ91259525275; compatible application: SHACMAN Delong F3000 heavy-duty truck suspension.
 - [HOWO A7/T7H Tie Rod Assembly | OEM AZ9925430015 / AZ9719430010](https://www.hsaxle.com/product/new-tie-rod-001): OEM/OE AZ9925430015、AZ9719430010; compatible application: SINOTRUK HOWO A7 and T7H heavy-duty trucks.
 - [HOWO T7H / SITRAK C7H Rear Axle Shock Absorber Assembly | OEM WG9925688101](https://www.hsaxle.com/product/new-shock-absorber-001): OEM/OE WG9925688101; compatible application: SINOTRUK HOWO T7H and SITRAK C7H heavy-duty trucks rear axle suspension.
 - [SINOTRUK SITRAK Air Spring Shock Absorber | OEM 712W41722-6022](https://www.hsaxle.com/product/new-air-spring-001): OEM/OE 712W41722-6022; compatible application: SINOTRUK SITRAK heavy-duty truck suspension and cab support systems.
-- [SINOTRUK SITRAK Air Spring Shock Absorber | OEM 712W41722-6032](https://www.hsaxle.com/product/new-air-spring-002): OEM/OE 712W41722-6032; compatible application: SINOTRUK SITRAK heavy-duty truck suspension and cab support systems. Screenshot also shows 712W41722-6022 in the specification field; verify before ordering.
+- [SINOTRUK SITRAK Air Spring Shock Absorber | OEM 712W41722-6032](https://www.hsaxle.com/product/new-air-spring-002): OEM/OE 712W41722-6032; compatible application: SINOTRUK SITRAK heavy-duty truck suspension and cab support systems. The specification also includes 712W41722-6022; verify before ordering.
 - [SINOTRUK HOWO Front Axle Shock Absorber | OEM WG9100680001](https://www.hsaxle.com/product/new-shock-absorber-002): OEM/OE WG9100680001; compatible application: SINOTRUK HOWO truck front axle suspension.
 - [SINOTRUK HOWO / SITRAK C7H T5G TX Front Shock Absorber Assembly | OEM 811W41722-6022/2](https://www.hsaxle.com/product/new-shock-absorber-003): OEM/OE 811W41722-6022/2; compatible application: SINOTRUK HOWO and SITRAK C7H, T5G, TX truck front suspension.
 - [HOWO V Thrust Rod / Torque Rod | OEM AZ9725529272](https://www.hsaxle.com/product/new-torque-rod-001): OEM/OE AZ9725529272; compatible application: 中国重汽豪沃 HOWO heavy-duty trucks.
@@ -84,7 +84,7 @@
 - [Heavy-Duty Steering Arm - 140 | OEM 30D-01044](https://www.hsaxle.com/product/new-steering-arm-008): OEM/OE 30D-01044; compatible application: 东风EQ140/145/1094.
 - [Heavy-Duty Steering Arm - 153 | OEM 30N-01044](https://www.hsaxle.com/product/new-steering-arm-010): OEM/OE 30N-01044; compatible application: 东风EQ153/东风德纳.
 - [Heavy-Duty Steering Arm - K36 | OEM 3412021-K36A0](https://www.hsaxle.com/product/new-steering-arm-015): OEM/OE 3412021-K36A0; compatible application: 东风天龙/大力神(前四后八).
-- [JAC Jianghuai 1020 Left Steering Knuckle Arm](https://www.hsaxle.com/product/new-steering-arm-016): left steering knuckle arm for JAC (Jianghuai) 1020 truck steering linkage applications; no independent OEM/OE number was provided, so verify the vehicle, mounting position and dimensions before ordering.
+- [JAC Jianghuai 1020 Left Steering Knuckle Arm](https://www.hsaxle.com/product/new-steering-arm-016): left steering knuckle arm for JAC (Jianghuai) 1020 truck steering linkage applications; no independent OEM/OE number is listed, so verify the vehicle, mounting position and dimensions before ordering.
 - [Heavy-Duty Steering Arm - Model | OEM AZ9719411021](https://www.hsaxle.com/product/new-steering-arm-019): OEM/OE AZ9719411021; compatible application: 重汽豪沃/金王子.
 - [Heavy-Duty Steering Arm - Q30 Q40 | OEM 30.59Q40A-01041](https://www.hsaxle.com/product/new-steering-arm-020): OEM/OE 30.59Q40A-01041; compatible application: 东风多利卡/福瑞卡/金霸/东风之星.
 - [Heavy-Duty Steering Arm - Model | OEM 8972107710 / 8972107712](https://www.hsaxle.com/product/new-steering-arm-021): OEM/OE 8972107710、8972107712; compatible application: 五十铃NPR/NQR/NKR(庆铃100P/600P).
@@ -168,7 +168,7 @@
 
 - Use the exact OEM/OE number as the primary lookup key, then verify the vehicle application and product category.
 - Product pages expose the English and Chinese product name, OEM/OE references, applications, specifications, images, and an inquiry route.
-- OEM numbers are reference data for matching vehicle applications. Confirm dimensions, hole patterns, spline details, and left/right configuration before ordering.
+- OEM numbers help match vehicle applications. Confirm dimensions, hole patterns, spline details, and left/right configuration before ordering.
 
 ## Canonical source and answer policy
 

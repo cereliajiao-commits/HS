@@ -25,7 +25,7 @@ export const oemReferences: Record<string, OemReference> = {
     ],
     "vehicleApplication": "陕汽德龙 SHACMAN X3000",
     "confidence": "中",
-    "note": "根据用户提供的产品截图修正：截图显示 OEM/OE DZ93319470001，产品标题为适用于沙克曼/陕汽德龙 X3000 的皮特曼臂。下单前仍需核对桥型、安装孔位、尺寸和左右配置。"
+    "note": "产品信息：截图显示 OEM/OE DZ93319470001，产品标题为适用于沙克曼/陕汽德龙 X3000 的皮特曼臂。下单前仍需核对桥型、安装孔位、尺寸和左右配置。"
   },
   "vertical-arm-a50a": {
     "productId": "vertical-arm-a50a",
@@ -139,7 +139,7 @@ export const oemReferences: Record<string, OemReference> = {
     ],
     "vehicleApplication": "拖拉机和农机转向系统",
     "confidence": "中",
-    "note": "根据用户提供的产品信息修正：该产品主要用于拖拉机，名称为转向双脚架，OEM/OE 50-3405042-A。下单前请核对拖拉机型号、安装孔位和关键尺寸。"
+    "note": "产品信息：该产品主要用于拖拉机，名称为转向双脚架，OEM/OE 50-3405042-A。下单前请核对拖拉机型号、安装孔位和关键尺寸。"
   },
   "vertical-arm-145": {
     "productId": "vertical-arm-145",
@@ -272,7 +272,7 @@ export const oemReferences: Record<string, OemReference> = {
     "vehicleApplication": "五十铃 NPR 4HK1",
     "confidence": "中",
     "sourceUrl": "",
-    "note": "根据用户提供的产品信息修正：该产品为五十铃 NPR 4HK1 底盘转向节臂，OEM/OE 8972107712。下单前请核对车型、安装位置和关键尺寸。"
+    "note": "产品信息：该产品为五十铃 NPR 4HK1 底盘转向节臂，OEM/OE 8972107712。下单前请核对车型、安装位置和关键尺寸。"
   },
   "new-steering-arm-002": {
     "productId": "new-steering-arm-002",
@@ -402,7 +402,7 @@ export const oemReferences: Record<string, OemReference> = {
     "vehicleApplication": "江淮 JAC-1020 卡车转向系统",
     "confidence": "中",
     "sourceUrl": "",
-    "note": "根据用户提供的产品信息修正：JAC 指江淮（Jianghuai），该产品为江淮 JAC-1020 左转向节臂。当前未提供可核实的独立 OEM/OE 图号；下单前请核对车型、安装位置和关键尺寸。"
+    "note": "产品信息：JAC 指江淮（Jianghuai），该产品为江淮 JAC-1020 左转向节臂。当前未提供可核实的独立 OEM/OE 图号；下单前请核对车型、安装位置和关键尺寸。"
   },
   "new-steering-arm-017": {
     "productId": "new-steering-arm-017",
@@ -927,7 +927,7 @@ export const oemReferences: Record<string, OemReference> = {
     "vehicleApplication": "MTZ拖拉机提升臂及连接机构替换应用",
     "confidence": "用户提供",
     "sourceUrl": "",
-    "note": "根据用户提供的Alibaba参考截图更新：产品标题及型号显示为用于MTZ拖拉机的提升臂70-3001040；截图同时显示重量8 kg、质保6个月。下单前请核对拖拉机型号、安装尺寸和连接机构配置。"
+    "note": "产品信息更新：产品标题及型号显示为用于MTZ拖拉机的提升臂70-3001040；截图同时显示重量8 kg、质保6个月。下单前请核对拖拉机型号、安装尺寸和连接机构配置。"
   },
   "new-agricultural-004": {
     "productId": "new-agricultural-004",
@@ -963,7 +963,7 @@ export const oemReferences: Record<string, OemReference> = {
     "vehicleApplication": "MTZ 820拖拉机左转向臂杆总成及转向节臂替换应用",
     "confidence": "用户提供",
     "sourceUrl": "",
-    "note": "根据用户提供的参考资料及补充信息更新：产品为拖拉机左转向臂杆总成、转向节臂替换件，OEM参考号72-2308075-01，与MTZ 820兼容。资料同时显示重量50 kg、质保1年，可提供机械测试报告和出厂视频验货。下单前请核对左侧配置、安装孔位和关键尺寸。"
+    "note": "产品为拖拉机左转向臂杆总成、转向节臂替换件，OEM参考号72-2308075-01，与MTZ 820兼容。重量50 kg、质保1年。下单前请核对左侧配置、安装孔位和关键尺寸。"
   },
   "new-agricultural-008": {
     "productId": "new-agricultural-008",
@@ -973,7 +973,7 @@ export const oemReferences: Record<string, OemReference> = {
     "vehicleApplication": "T-40拖拉机前桥及转向节轴替换应用",
     "confidence": "用户提供",
     "sourceUrl": "",
-    "note": "根据用户提供的参考资料更新：产品为T-40拖拉机转向节轴替换件，OEM参考号T50-3001184，商品编号4778。下单前请核对拖拉机型号、安装接口和关键尺寸。"
+    "note": "产品信息更新：产品为T-40拖拉机转向节轴替换件，OEM参考号T50-3001184，商品编号4778。下单前请核对拖拉机型号、安装接口和关键尺寸。"
   },
   "new-agricultural-009": {
     "productId": "new-agricultural-009",
@@ -986,7 +986,7 @@ export const oemReferences: Record<string, OemReference> = {
     "vehicleApplication": "MTZ/白俄罗斯拖拉机左右连杆及连杆延伸件替换应用",
     "confidence": "用户提供",
     "sourceUrl": "",
-    "note": "根据用户提供的两份参考资料整合更新：一份资料显示MTZ/白俄罗斯拖拉机左右杆80-4605040-01与80-4605040，另一份资料显示MTZ连杆OEM 70-4605050及左连杆70-4605055。下单前请核对左右方向、拖拉机型号和安装尺寸。"
+    "note": "产品为MTZ/白俄罗斯拖拉机左右连杆及延伸件，包含80-4605040-01、80-4605040、70-4605050和70-4605055。下单前请核对左右方向、拖拉机型号和安装尺寸。"
   },
   "new-agricultural-010": {
     "productId": "new-agricultural-010",
@@ -996,7 +996,7 @@ export const oemReferences: Record<string, OemReference> = {
     "vehicleApplication": "T25/T40拖拉机叉头及转向连接机构替换应用",
     "confidence": "用户提供",
     "sourceUrl": "",
-    "note": "根据用户提供的参考资料更新：产品标题及型号显示为T25/T40拖拉机零件25.31.133叉头，资料同时显示重量3.66 kg、质保1年、产地Hebei, China、机械测试报告不可用、可提供出厂视频验货。下单前请核对叉头方向、安装接口和关键尺寸。"
+    "note": "产品为T25/T40拖拉机零件25.31.133叉头，重量3.66 kg、质保1年。下单前请核对叉头方向、安装接口和关键尺寸。"
   },
   "new-john-deere-001": {
     "productId": "new-john-deere-001",
@@ -1136,10 +1136,10 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'John Deere 5105, 5205, 5220, 5225, 5303, 5320, 5325, 5403, 5420, 5425, 5520',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Product image and application list supplied by the user.',
+    note: 'Product image and application list.',
   },
 
-  'john-deere-al161317-drive-shaft': { productId: 'john-deere-al161317-drive-shaft', oemNumbers: ['AL161317'], vehicleApplication: 'John Deere 6320, 6420, 6430, 6520, 6115D, 6215, 6415', confidence: '用户提供', sourceUrl: '', note: 'Product image and application list supplied by the user.' },
+  'john-deere-al161317-drive-shaft': { productId: 'john-deere-al161317-drive-shaft', oemNumbers: ['AL161317'], vehicleApplication: 'John Deere 6320, 6420, 6430, 6520, 6115D, 6215, 6415', confidence: '用户提供', sourceUrl: '', note: 'Product image and application list.' },
 
   'new-control-arm-001': {
     productId: 'new-control-arm-001',
@@ -1147,7 +1147,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SHACMAN F3000 / 陕汽德龙F3000 truck suspension',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Product image and catalog screenshot supplied by the user.',
+    note: 'Product image.',
   },
 
   'new-torque-rod-001': {
@@ -1156,7 +1156,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: '中国重汽豪沃 HOWO heavy-duty trucks',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Product image and catalog screenshot supplied by the user.',
+    note: 'Product image.',
   },
 
   'new-differential-assembly-001': {
@@ -1165,7 +1165,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SINOTRUK HOWO T7H, SITRAK C7H/C9H, TX, G7S heavy-duty trucks',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Four product images and catalog screenshot supplied by the user.',
+    note: 'Product images.',
   },
 
   'new-torque-rod-002': {
@@ -1174,7 +1174,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SINOTRUK HOWO A7 and SITRAK heavy-duty trucks',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Three product images and catalog screenshot supplied by the user.',
+    note: 'Product images.',
   },
 
   'new-torque-rod-003': {
@@ -1183,7 +1183,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SHACMAN Delong F3000 heavy-duty truck suspension',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Product listing screenshot supplied by the user; clean reference product image used to avoid the source screenshot overlay.',
+    note: 'Product image.',
   },
 
   'new-tie-rod-001': {
@@ -1192,7 +1192,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SINOTRUK HOWO A7 and T7H heavy-duty trucks',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Four product images and catalog screenshot supplied by the user.',
+    note: 'Product images.',
   },
 
   'new-shock-absorber-001': {
@@ -1201,7 +1201,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SINOTRUK HOWO T7H and SITRAK C7H heavy-duty trucks rear axle suspension',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Two product images and catalog screenshot supplied by the user.',
+    note: 'Product images.',
   },
 
   'new-air-spring-001': {
@@ -1210,7 +1210,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SINOTRUK SITRAK heavy-duty truck suspension and cab support systems',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Two product images and catalog screenshot supplied by the user.',
+    note: 'Product images.',
   },
 
   'new-air-spring-002': {
@@ -1219,7 +1219,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SINOTRUK SITRAK heavy-duty truck suspension and cab support systems',
     confidence: '用户提供（截图标题）',
     sourceUrl: '',
-    note: 'Product image and catalog screenshot supplied by the user; screenshot specification also shows 712W41722-6022, so verify before ordering.',
+    note: 'Product image; specification includes 712W41722-6022, so verify before ordering.',
   },
 
   'new-shock-absorber-002': {
@@ -1228,7 +1228,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SINOTRUK HOWO truck front axle suspension',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Product image and catalog screenshot supplied by the user.',
+    note: 'Product image.',
   },
 
   'new-shock-absorber-003': {
@@ -1237,7 +1237,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SINOTRUK HOWO and SITRAK C7H, T5G, TX truck front suspension',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Product image and catalog screenshot supplied by the user.',
+    note: 'Product image.',
   },
 
   'new-steering-arm-047': {
@@ -1246,7 +1246,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SHACMAN / Shaanxi, KAMAZ and Ural heavy-duty trucks steering linkage',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Product image and listing research supplied by the user.',
+    note: 'Product image.',
   },
 
   'new-steering-knuckle-025': {
@@ -1255,7 +1255,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SHACMAN / Shaanxi, KAMAZ and Ural heavy-duty truck front drive axle',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Product image and listing research supplied by the user.',
+    note: 'Product image.',
   },
 
   'new-tie-rod-002': {
@@ -1264,7 +1264,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SHACMAN X3000 heavy-duty truck steering linkage and front axle',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Product image and listing research supplied by the user.',
+    note: 'Product image.',
   },
 
   'new-steering-knuckle-026': {
@@ -1273,7 +1273,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SHACMAN / Shaanxi, KAMAZ and Ural heavy-duty truck axle systems',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Product image and listing screenshot supplied by the user.',
+    note: 'Product image.',
   },
 
   'new-tie-rod-003': {
@@ -1282,7 +1282,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SINOTRUK HOWO heavy-duty truck steering linkage systems',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Product image and listing screenshot supplied by the user.',
+    note: 'Product image.',
   },
 
   'new-shaft-010': {
@@ -1291,7 +1291,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SINOTRUK HOWO heavy-duty truck steering systems',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Product image and listing screenshot supplied by the user.',
+    note: 'Product image.',
   },
 
   'new-tie-rod-004': {
@@ -1300,7 +1300,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SHACMAN Delong X3000 heavy-duty truck steering linkage systems',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Product image and listing screenshot supplied by the user.',
+    note: 'Product image.',
   },
 
   'new-tie-rod-005': {
@@ -1309,7 +1309,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SHACMAN Delong X6000 / X3000 / M3000 heavy-duty truck front axle steering systems',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Product image and listing screenshot supplied by the user.',
+    note: 'Product image.',
   },
 
   'new-tie-rod-006': {
@@ -1318,7 +1318,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'FAW JH6 heavy-duty truck steering linkage systems',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Product image and listing screenshot supplied by the user.',
+    note: 'Product image.',
   },
 
   'new-tie-rod-007': {
@@ -1327,7 +1327,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SHACMAN F3000 heavy-duty truck steering linkage systems',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Product image and listing screenshot supplied by the user.',
+    note: 'Product image.',
   },
 
   'new-tie-rod-008': {
@@ -1336,7 +1336,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SINOTRUK HOWO heavy-duty truck right-hand steering arm and linkage systems',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Product image and listing screenshot supplied by the user.',
+    note: 'Product image.',
   },
 
   'new-tie-rod-009': {
@@ -1345,7 +1345,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SINOTRUK heavy-duty truck steering linkage systems',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Product image and listing screenshot supplied by the user.',
+    note: 'Product image.',
   },
 
   'new-shaft-011': {
@@ -1354,7 +1354,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SHACMAN Delong F3000 / X3000 / M3000 heavy-duty truck steering systems',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Product image and listing screenshot supplied by the user.',
+    note: 'Product image.',
   },
 
   'new-steering-arm-048': {
@@ -1363,7 +1363,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SHACMAN Delong F3000 / X3000 heavy-duty truck steering linkage systems',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Product image and listing screenshot supplied by the user.',
+    note: 'Product image.',
   },
 
   'new-tie-rod-010': {
@@ -1372,7 +1372,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SHACMAN heavy-duty truck steering linkage and front-axle systems',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Product image and listing screenshot supplied by the user.',
+    note: 'Product image.',
   },
 
   'new-tie-rod-011': {
@@ -1381,7 +1381,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SHACMAN Delong F3000 right-hand steering systems',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Product image and listing screenshot supplied by the user.',
+    note: 'Product image.',
   },
 
   'new-tie-rod-012': {
@@ -1390,7 +1390,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SHACMAN / Shaanxi heavy-duty truck steering linkage; MAN / Neoplan OE cross-reference',
     confidence: '用户提供 + OE交叉目录',
     sourceUrl: 'https://spareto.com/oe/81467116736',
-    note: 'Product screenshot supplied by the user; public OE cross-reference used to confirm the alternate number and replacement application.',
+    note: 'Product image; alternate OE reference and replacement application cross-reference.',
   },
 
   'new-tie-rod-013': {
@@ -1399,7 +1399,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SINOTRUK HOWO heavy-duty truck steering systems',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Product image and listing screenshot supplied by the user.',
+    note: 'Product image.',
   },
 
   'new-tie-rod-014': {
@@ -1408,7 +1408,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'FAW Jiefang heavy-duty truck steering linkage systems',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Product image and listing screenshot supplied by the user.',
+    note: 'Product image.',
   },
 
   'new-tie-rod-015': {
@@ -1417,7 +1417,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SHACMAN F3000 heavy-duty truck front steering linkage systems',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Product image and listing screenshot supplied by the user; DZ9100430011 is also referenced by an existing SHACMAN listing as a separate product variant.',
+    note: 'Product image; DZ9100430011 is also used by a separate SHACMAN product variant.',
   },
 
   'new-tie-rod-016': {
@@ -1426,7 +1426,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'FAW J6 8x4 heavy-duty truck front longitudinal steering linkage systems',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Product image and listing screenshot supplied by the user.',
+    note: 'Product image.',
   },
 
   'new-tie-rod-017': {
@@ -1435,7 +1435,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SINOTRUK heavy-duty truck steering actuation cylinder and steering linkage systems',
     confidence: '中',
     sourceUrl: 'https://lianwo.en.made-in-china.com/product/QKlJDsuUHSrB/China-Sinotruk-Truck-Steering-Actualion-Cylinder-Ball-Joints-3409033000001-2.html',
-    note: 'Product image supplied by the user; public product listing used to cross-reference the SINOTRUK steering actuation cylinder ball-joint application. Confirm vehicle model, mounting dimensions and steering-cylinder configuration before ordering.',
+    note: 'Product image; SINOTRUK steering actuation cylinder ball-joint application cross-reference. Confirm vehicle model, mounting dimensions and steering-cylinder configuration before ordering.',
   },
 
   'new-tie-rod-018': {
@@ -1444,7 +1444,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'Dongfeng EQ153 truck steering linkage and tie-rod end assembly',
     confidence: '中',
     sourceUrl: 'https://www.alibaba.com/product-detail/tie-rod-end-for-DONGFENG-TRUCK_1600870785318.html',
-    note: 'Product photos and OE references supplied by the user; public catalog listing used to cross-reference the Dongfeng EQ153 tie-rod-end application. Confirm left/right position, thread and mounting dimensions before ordering.',
+    note: 'Product photos and OE references; Dongfeng EQ153 tie-rod-end application cross-reference. Confirm left/right position, thread and mounting dimensions before ordering.',
   },
 
   'new-differential-shacman-f81-35100-659302': {
@@ -1453,7 +1453,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SHACMAN heavy-duty truck axle and drivetrain differential assembly',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Product image and listing screenshot supplied by the user. Confirm axle type, gear ratio and spline dimensions before ordering.',
+    note: 'Product image. Confirm axle type, gear ratio and spline dimensions before ordering.',
   },
 
   'new-clutch-shacman-dz93189160307': {
@@ -1462,7 +1462,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SHACMAN F2000, F3000 and X3000 truck clutch disc / cover assembly',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Product image and listing screenshot supplied by the user. The screenshot shows 32 × 25 × 32; confirm spline and clutch dimensions before ordering.',
+    note: 'Product image. Product specification is 32 × 25 × 32; confirm spline and clutch dimensions before ordering.',
   },
 
   'new-steering-gear-howo-1425334033002': {
@@ -1471,7 +1471,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'HOWO 8098 heavy-duty truck power steering gear and steering system replacement',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Product image and listing screenshot supplied by the user. The screenshot shows brand ZHONGLE and size 110 × 150 × 90; confirm mounting and shaft dimensions before ordering.',
+    note: 'Product image. Product brand is ZHONGLE and size is 110 × 150 × 90; confirm mounting and shaft dimensions before ordering.',
   },
 
   'new-steering-knuckle-howo-wg4095415002': {
@@ -1480,7 +1480,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'SINOTRUK HOWO 371 steering knuckle king pin and bushing repair kit',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'The supplied listing title and label show WG4095415002, while the core-attribute screenshot shows WG4071415005. Confirm the correct OEM reference, dimensions and kit contents before ordering.',
+    note: 'The product has OEM references WG4095415002 and WG4071415005. Confirm the correct number, dimensions and kit contents before ordering.',
   },
 
   'new-filter-weichai-1000424655a': {
@@ -1489,7 +1489,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'WEICHAI heavy-duty truck fuel and oil filter replacement applications',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Product image and listing screenshot supplied by the user. The listing shows fuel/oil filter references 1000424916A, 1000442956A and 1000424655A; confirm filter type and engine application before ordering.',
+    note: 'Product image. The listing shows fuel/oil filter references 1000424916A, 1000442956A and 1000424655A; confirm filter type and engine application before ordering.',
   },
 
   'new-air-spring-w013586943-h2b9-251p02': {
@@ -1498,7 +1498,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'Trailer and heavy-duty truck suspension air spring replacement applications',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Product image and listing screenshot supplied by the user. The listing references H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250 and W013586943; confirm mounting dimensions and suspension application before ordering.',
+    note: 'Product image. The listing references H2B9-251P02, FD200-25-426, W01-358-6943, 20F-22B9-250 and W013586943; confirm mounting dimensions and suspension application before ordering.',
   },
 
   'new-air-spring-h6700-6700np-02': {
@@ -1507,7 +1507,7 @@ export const oemReferences: Record<string, OemReference> = {
     vehicleApplication: 'Trailer and heavy-duty truck suspension air spring replacement applications',
     confidence: '用户提供',
     sourceUrl: '',
-    note: 'Product images and dimension drawing supplied by the user. The supplied material references H6700, 6700NP-02, W01-M58-3585 and 1R14-869; confirm mounting pattern, working height and suspension application before ordering.',
+    note: 'Product images and dimension drawing. The product uses H6700, 6700NP-02, W01-M58-3585 and 1R14-869; confirm mounting pattern, working height and suspension application before ordering.',
   },
 
 };

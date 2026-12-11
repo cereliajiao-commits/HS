@@ -2928,16 +2928,14 @@ export const importedProductContent = {
   'new-agricultural-008': {
     en: {
       title: 'T-40 Tractor Steering Knuckle Shaft T50-3001184',
-      description: 'Steering knuckle shaft replacement for T-40 tractor front axle and steering applications. The supplied reference listing names the part T50-3001184, product code 4778, and shows it in stock. The listing also states exchange or return within 14 days; its displayed price and Ukraine delivery terms are reference-market information and should be reconfirmed before ordering.',
+      description: 'Steering knuckle shaft replacement for T-40 tractor front axle and steering applications. Product code 4778 and OEM reference T50-3001184 are supplied for identification; confirm the mounting interface and dimensions before ordering.',
       specs: [
         { label: 'Type', value: 'Tractor steering knuckle shaft' },
         { label: 'OEM / OE reference', value: 'T50-3001184' },
         { label: 'Product code', value: '4778' },
         { label: 'Compatible model', value: 'T-40 tractor' },
         { label: 'Application', value: 'Tractor front axle and steering system' },
-        { label: 'Reference availability', value: 'In stock in supplied listing' },
-        { label: 'Reference return policy', value: 'Exchange / return within 14 days' },
-        { label: 'Reference listing price', value: '1,845.00 UAH; reconfirm before ordering' },
+        { label: 'Identification', value: 'Product code 4778' },
       ],
       applications: [
         'T-40 tractors',
@@ -2948,16 +2946,14 @@ export const importedProductContent = {
     },
     zh: {
       title: 'T-40拖拉机转向节轴 T50-3001184',
-      description: '适用于 T-40 拖拉机前桥及转向系统的转向节轴替换件。提供的参考资料显示型号 T50-3001184、商品编号 4778，并标注现货。资料同时显示支持 14 天换货/退货；页面中的价格和乌克兰配送条件仅作为参考市场信息，下单前需重新确认。',
+      description: '适用于 T-40 拖拉机前桥及转向系统的转向节轴替换件。产品编号 4778、OEM参考号 T50-3001184 可用于识别产品；下单前请确认安装接口和关键尺寸。',
       specs: [
         { label: '类型', value: '拖拉机转向节轴' },
         { label: 'OEM / OE参考号', value: 'T50-3001184' },
         { label: '商品编号', value: '4778' },
         { label: '兼容车型', value: 'T-40 拖拉机' },
         { label: '适用', value: '拖拉机前桥及转向系统' },
-        { label: '参考库存', value: '提供的商品资料显示现货' },
-        { label: '参考退换政策', value: '14 天内可换货 / 退货' },
-        { label: '参考商品价格', value: '1,845.00 UAH；下单前请重新确认' },
+        { label: '产品识别', value: '商品编号 4778' },
       ],
       applications: [
         'T-40 拖拉机',
@@ -2969,15 +2965,13 @@ export const importedProductContent = {
     localized: {
       ru: {
         title: 'Вал поворотного кулака трактора T-40 T50-3001184',
-        description: 'Замена вала поворотного кулака для трактора T-40, OEM-номер T50-3001184. В предоставленном объявлении указан код товара 4778, наличие на складе и обмен/возврат в течение 14 дней; перед заказом подтвердите совместимость и текущие условия продажи.',
+        description: 'Замена вала поворотного кулака для трактора T-40, OEM-номер T50-3001184, код товара 4778. Перед заказом подтвердите совместимость и монтажные размеры.',
         specs: [
           { label: 'Тип', value: 'Вал поворотного кулака трактора' },
           { label: 'OEM / OE', value: 'T50-3001184' },
           { label: 'Код товара', value: '4778' },
           { label: 'Модель', value: 'Трактор T-40' },
           { label: 'Применение', value: 'Передний мост и рулевая система трактора' },
-          { label: 'Наличие', value: 'В наличии по предоставленному объявлению' },
-          { label: 'Возврат', value: 'Обмен / возврат в течение 14 дней' },
         ],
         applications: [
           'Тракторы T-40',
@@ -2987,15 +2981,13 @@ export const importedProductContent = {
       },
       ar: {
         title: 'عمود مفصل توجيه جرار T-40 T50-3001184',
-        description: 'بديل عمود مفصل التوجيه لجرار T-40، برقم OEM المرجعي T50-3001184. يحدد الإعلان المقدم رمز المنتج 4778 ويعرضه متوفراً مع إمكانية الاستبدال أو الإرجاع خلال 14 يوماً؛ يرجى تأكيد التوافق وشروط البيع الحالية قبل الطلب.',
+        description: 'بديل عمود مفصل التوجيه لجرار T-40، برقم OEM المرجعي T50-3001184 ورمز المنتج 4778. يرجى تأكيد التوافق وأبعاد التثبيت قبل الطلب.',
         specs: [
           { label: 'النوع', value: 'عمود مفصل توجيه الجرار' },
           { label: 'OEM / OE', value: 'T50-3001184' },
           { label: 'رمز المنتج', value: '4778' },
           { label: 'الموديل', value: 'جرار T-40' },
           { label: 'التطبيق', value: 'المحور الأمامي ونظام توجيه الجرار' },
-          { label: 'التوفر', value: 'متوفر وفق الإعلان المقدم' },
-          { label: 'الإرجاع', value: 'استبدال / إرجاع خلال 14 يوماً' },
         ],
         applications: [
           'جرارات T-40',
@@ -3005,15 +2997,13 @@ export const importedProductContent = {
       },
       es: {
         title: 'Eje de mangueta para tractor T-40 T50-3001184',
-        description: 'Repuesto del eje de mangueta para tractor T-40, referencia OEM T50-3001184. El anuncio proporcionado identifica el código 4778, muestra disponibilidad y ofrece cambio/devolución en 14 días; confirme la compatibilidad y las condiciones comerciales actuales antes de pedir.',
+        description: 'Repuesto del eje de mangueta para tractor T-40, referencia OEM T50-3001184 y código 4778. Confirme la compatibilidad y las dimensiones de montaje antes de pedir.',
         specs: [
           { label: 'Tipo', value: 'Eje de mangueta de tractor' },
           { label: 'OEM / OE', value: 'T50-3001184' },
           { label: 'Código', value: '4778' },
           { label: 'Modelo', value: 'Tractor T-40' },
           { label: 'Aplicación', value: 'Eje delantero y sistema de dirección del tractor' },
-          { label: 'Disponibilidad', value: 'En stock según el anuncio proporcionado' },
-          { label: 'Devolución', value: 'Cambio / devolución en 14 días' },
         ],
         applications: [
           'Tractores T-40',
@@ -3023,15 +3013,13 @@ export const importedProductContent = {
       },
       pt: {
         title: 'Eixo da manga de eixo para trator T-40 T50-3001184',
-        description: 'Substituição do eixo da manga de eixo para trator T-40, referência OEM T50-3001184. O anúncio fornecido identifica o código 4778, indica disponibilidade e troca/devolução em 14 dias; confirme a compatibilidade e as condições comerciais atuais antes do pedido.',
+        description: 'Substituição do eixo da manga de eixo para trator T-40, referência OEM T50-3001184 e código 4778. Confirme a compatibilidade e as dimensões de montagem antes do pedido.',
         specs: [
           { label: 'Tipo', value: 'Eixo da manga de eixo do trator' },
           { label: 'OEM / OE', value: 'T50-3001184' },
           { label: 'Código', value: '4778' },
           { label: 'Modelo', value: 'Trator T-40' },
           { label: 'Aplicação', value: 'Eixo dianteiro e sistema de direção do trator' },
-          { label: 'Disponibilidade', value: 'Em estoque segundo o anúncio fornecido' },
-          { label: 'Devolução', value: 'Troca / devolução em 14 dias' },
         ],
         applications: [
           'Tratores T-40',
@@ -3041,15 +3029,13 @@ export const importedProductContent = {
       },
       fr: {
         title: 'Arbre de fusée pour tracteur T-40 T50-3001184',
-        description: 'Arbre de fusée de remplacement pour tracteur T-40, référence OEM T50-3001184. L\'annonce fournie identifie le code 4778, indique une disponibilité en stock et un échange/retour sous 14 jours ; confirmez la compatibilité et les conditions commerciales actuelles avant commande.',
+        description: 'Arbre de fusée de remplacement pour tracteur T-40, référence OEM T50-3001184 et code produit 4778. Confirmez la compatibilité et les dimensions de montage avant commande.',
         specs: [
           { label: 'Type', value: 'Arbre de fusée de tracteur' },
           { label: 'OEM / OE', value: 'T50-3001184' },
           { label: 'Code produit', value: '4778' },
           { label: 'Modèle', value: 'Tracteur T-40' },
           { label: 'Application', value: 'Essieu avant et système de direction du tracteur' },
-          { label: 'Disponibilité', value: 'En stock selon l\'annonce fournie' },
-          { label: 'Retour', value: 'Échange / retour sous 14 jours' },
         ],
         applications: [
           'Tracteurs T-40',
@@ -3059,15 +3045,13 @@ export const importedProductContent = {
       },
       ja: {
         title: 'T-40トラクター用ステアリングナックルシャフト T50-3001184',
-        description: 'T-40トラクター用ステアリングナックルシャフト交換品、OEM参考番号T50-3001184。提供資料には商品コード4778、在庫あり、14日以内の交換・返品対応と記載されています。注文前に適合と最新の取引条件を確認してください。',
+        description: 'T-40トラクター用ステアリングナックルシャフト交換品、OEM参考番号T50-3001184、商品コード4778。注文前に適合と取付寸法を確認してください。',
         specs: [
           { label: 'タイプ', value: 'トラクター用ステアリングナックルシャフト' },
           { label: 'OEM / OE', value: 'T50-3001184' },
           { label: '商品コード', value: '4778' },
           { label: '適用型式', value: 'T-40トラクター' },
           { label: '用途', value: 'トラクターのフロントアクスル・ステアリングシステム' },
-          { label: '在庫', value: '提供資料では在庫あり' },
-          { label: '返品', value: '14日以内の交換・返品' },
         ],
         applications: [
           'T-40トラクター',
@@ -3077,15 +3061,13 @@ export const importedProductContent = {
       },
       ko: {
         title: 'T-40 트랙터 스티어링 너클 샤프트 T50-3001184',
-        description: 'T-40 트랙터용 스티어링 너클 샤프트 교체품이며 OEM 참고 번호는 T50-3001184입니다. 제공 자료에는 상품 코드 4778, 재고 있음, 14일 이내 교환/반품이 표시되어 있으므로 주문 전 호환성과 최신 거래 조건을 확인하십시오.',
+        description: 'T-40 트랙터용 스티어링 너클 샤프트 교체품이며 OEM 참고 번호는 T50-3001184, 상품 코드는 4778입니다. 주문 전 호환성과 장착 치수를 확인하십시오.',
         specs: [
           { label: '유형', value: '트랙터 스티어링 너클 샤프트' },
           { label: 'OEM / OE', value: 'T50-3001184' },
           { label: '상품 코드', value: '4778' },
           { label: '적용 모델', value: 'T-40 트랙터' },
           { label: '적용', value: '트랙터 프론트 액슬 및 스티어링 시스템' },
-          { label: '재고', value: '제공 자료 기준 재고 있음' },
-          { label: '반품', value: '14일 이내 교환 / 반품' },
         ],
         applications: [
           'T-40 트랙터',
@@ -3095,15 +3077,13 @@ export const importedProductContent = {
       },
       de: {
         title: 'Achsschenkelwelle für T-40-Traktor T50-3001184',
-        description: 'Ersatz-Achsschenkelwelle für T-40-Traktoren, OEM-Referenz T50-3001184. Die bereitgestellte Anzeige nennt den Produktcode 4778, zeigt den Artikel auf Lager und bietet Umtausch/Rückgabe innerhalb von 14 Tagen; Kompatibilität und aktuelle Geschäftsbedingungen vor der Bestellung bestätigen.',
+        description: 'Ersatz-Achsschenkelwelle für T-40-Traktoren, OEM-Referenz T50-3001184 und Produktcode 4778. Kompatibilität und Montageabmessungen vor der Bestellung bestätigen.',
         specs: [
           { label: 'Typ', value: 'Achsschenkelwelle für Traktoren' },
           { label: 'OEM / OE', value: 'T50-3001184' },
           { label: 'Produktcode', value: '4778' },
           { label: 'Modell', value: 'T-40-Traktor' },
           { label: 'Anwendung', value: 'Vorderachse und Lenksystem des Traktors' },
-          { label: 'Verfügbarkeit', value: 'Laut bereitgestellter Anzeige auf Lager' },
-          { label: 'Rückgabe', value: 'Umtausch / Rückgabe innerhalb von 14 Tagen' },
         ],
         applications: [
           'T-40-Traktoren',
@@ -3113,15 +3093,13 @@ export const importedProductContent = {
       },
       it: {
         title: 'Albero del fuso a snodo per trattore T-40 T50-3001184',
-        description: 'Ricambio dell\'albero del fuso a snodo per trattore T-40, riferimento OEM T50-3001184. L\'annuncio fornito identifica il codice prodotto 4778, indica disponibilità in magazzino e cambio/reso entro 14 giorni; verificare compatibilità e condizioni commerciali aggiornate prima dell\'ordine.',
+        description: 'Ricambio dell\'albero del fuso a snodo per trattore T-40, riferimento OEM T50-3001184 e codice prodotto 4778. Verificare compatibilità e dimensioni di montaggio prima dell\'ordine.',
         specs: [
           { label: 'Tipo', value: 'Albero del fuso a snodo del trattore' },
           { label: 'OEM / OE', value: 'T50-3001184' },
           { label: 'Codice prodotto', value: '4778' },
           { label: 'Modello', value: 'Trattore T-40' },
           { label: 'Applicazione', value: 'Assale anteriore e sistema di sterzo del trattore' },
-          { label: 'Disponibilità', value: 'Disponibile secondo l\'annuncio fornito' },
-          { label: 'Reso', value: 'Cambio / reso entro 14 giorni' },
         ],
         applications: [
           'Trattori T-40',
@@ -3131,15 +3109,13 @@ export const importedProductContent = {
       },
       nl: {
         title: 'Fuseepen voor T-40-tractor T50-3001184',
-        description: 'Vervangende fuseepen voor T-40-tractoren, OEM-referentie T50-3001184. De aangeleverde advertentie vermeldt productcode 4778, op voorraad en ruilen/retourneren binnen 14 dagen; controleer compatibiliteit en actuele handelsvoorwaarden vóór bestelling.',
+        description: 'Vervangende fuseepen voor T-40-tractoren, OEM-referentie T50-3001184 en productcode 4778. Controleer compatibiliteit en montageafmetingen vóór bestelling.',
         specs: [
           { label: 'Type', value: 'Fuseepen voor tractor' },
           { label: 'OEM / OE', value: 'T50-3001184' },
           { label: 'Productcode', value: '4778' },
           { label: 'Model', value: 'T-40-tractor' },
           { label: 'Toepassing', value: 'Vooras en stuursysteem van de tractor' },
-          { label: 'Beschikbaarheid', value: 'Op voorraad volgens de aangeleverde advertentie' },
-          { label: 'Retour', value: 'Ruilen / retourneren binnen 14 dagen' },
         ],
         applications: [
           'T-40-tractoren',
@@ -3149,15 +3125,13 @@ export const importedProductContent = {
       },
       tr: {
         title: 'T-40 traktör direksiyon mafsalı mili T50-3001184',
-        description: 'T-40 traktörler için direksiyon mafsalı mili yedek parçası, OEM referansı T50-3001184. Sağlanan ilanda ürün kodu 4778, stokta olduğu ve 14 gün içinde değişim/iade bulunduğu belirtilir; siparişten önce uyumluluğu ve güncel ticari koşulları doğrulayın.',
+        description: 'T-40 traktörler için direksiyon mafsalı mili yedek parçası, OEM referansı T50-3001184 ve ürün kodu 4778. Siparişten önce uyumluluğu ve montaj ölçülerini doğrulayın.',
         specs: [
           { label: 'Tip', value: 'Traktör direksiyon mafsalı mili' },
           { label: 'OEM / OE', value: 'T50-3001184' },
           { label: 'Ürün kodu', value: '4778' },
           { label: 'Model', value: 'T-40 traktörü' },
           { label: 'Uygulama', value: 'Traktör ön aksı ve direksiyon sistemi' },
-          { label: 'Stok', value: 'Sağlanan ilana göre stokta' },
-          { label: 'İade', value: '14 gün içinde değişim / iade' },
         ],
         applications: [
           'T-40 traktörleri',
@@ -3167,15 +3141,13 @@ export const importedProductContent = {
       },
       pl: {
         title: 'Wał zwrotnicy do ciągnika T-40 T50-3001184',
-        description: 'Wymienny wał zwrotnicy do ciągnika T-40, numer referencyjny OEM T50-3001184. Dostarczona oferta wskazuje kod produktu 4778, dostępność w magazynie i wymianę/zwrot w ciągu 14 dni; przed zamówieniem potwierdź kompatybilność i aktualne warunki handlowe.',
+        description: 'Wymienny wał zwrotnicy do ciągnika T-40, numer referencyjny OEM T50-3001184 i kod produktu 4778. Przed zamówieniem potwierdź kompatybilność i wymiary montażowe.',
         specs: [
           { label: 'Typ', value: 'Wał zwrotnicy ciągnika' },
           { label: 'OEM / OE', value: 'T50-3001184' },
           { label: 'Kod produktu', value: '4778' },
           { label: 'Model', value: 'Ciągnik T-40' },
           { label: 'Zastosowanie', value: 'Przednia oś i układ kierowniczy ciągnika' },
-          { label: 'Dostępność', value: 'Na magazynie według dostarczonej oferty' },
-          { label: 'Zwrot', value: 'Wymiana / zwrot w ciągu 14 dni' },
         ],
         applications: [
           'Ciągniki T-40',
@@ -3185,15 +3157,13 @@ export const importedProductContent = {
       },
       id: {
         title: 'Poros knuckle kemudi traktor T-40 T50-3001184',
-        description: 'Pengganti poros knuckle kemudi untuk traktor T-40, referensi OEM T50-3001184. Penawaran yang diberikan mencantumkan kode produk 4778, tersedia dalam stok, dan pertukaran/pengembalian dalam 14 hari; pastikan kompatibilitas dan ketentuan komersial terbaru sebelum memesan.',
+        description: 'Pengganti poros knuckle kemudi untuk traktor T-40, referensi OEM T50-3001184 dan kode produk 4778. Pastikan kompatibilitas dan dimensi pemasangan sebelum memesan.',
         specs: [
           { label: 'Jenis', value: 'Poros knuckle kemudi traktor' },
           { label: 'OEM / OE', value: 'T50-3001184' },
           { label: 'Kode produk', value: '4778' },
           { label: 'Model', value: 'Traktor T-40' },
           { label: 'Aplikasi', value: 'Gandar depan dan sistem kemudi traktor' },
-          { label: 'Ketersediaan', value: 'Stok tersedia menurut penawaran' },
-          { label: 'Pengembalian', value: 'Pertukaran / pengembalian dalam 14 hari' },
         ],
         applications: [
           'Traktor T-40',
@@ -3206,7 +3176,7 @@ export const importedProductContent = {
   'new-agricultural-009': {
     en: {
       title: 'MTZ Tractor Linkage Rod Set 80-4605040-01 80-4605040 70-4605050 70-4605055',
-      description: 'MTZ / Belarus tractor linkage rod replacement set combining the left and right rod references shown in the supplied listings. One listing identifies 80-4605040-01 plus 80-4605040 for left and right rods; the other identifies 70-4605050 and left extension rod 70-4605055. The references show tractor application, a 3-month warranty and different quantity price tiers; reconfirm the exact side, dimensions and current quotation before ordering.',
+      description: 'MTZ / Belarus tractor linkage rod replacement set combining the left and right rod references shown in the supplied listings. One listing identifies 80-4605040-01 plus 80-4605040 for left and right rods; the other identifies 70-4605050 and left extension rod 70-4605055. Confirm the exact side, tractor model and mounting dimensions before ordering.',
       specs: [
         { label: 'Type', value: 'MTZ tractor linkage and extension rod set' },
         { label: 'OEM / OE references', value: '80-4605040-01; 80-4605040; 70-4605050; 70-4605055' },
@@ -3214,8 +3184,6 @@ export const importedProductContent = {
         { label: 'Compatible application', value: 'MTZ / Belarus tractors' },
         { label: 'Use', value: 'Tractor linkage and steering connection' },
         { label: 'Reference warranty', value: '3 months' },
-        { label: 'Reference price tier 1', value: '¥122.77 for 20–59 pieces; ¥106.18 for 60+ pieces' },
-        { label: 'Reference price tier 2', value: '¥172.53 for 3–29 pieces; ¥152.63 for 30+ pieces' },
       ],
       applications: [
         'MTZ tractors',
@@ -3226,7 +3194,7 @@ export const importedProductContent = {
     },
     zh: {
       title: 'MTZ拖拉机左右连杆总成 80-4605040-01 80-4605040 70-4605050 70-4605055',
-      description: '适用于 MTZ / 白俄罗斯拖拉机的连杆替换总成，整合两份资料中的左右杆和延伸件信息：一份资料显示左、右杆 80-4605040-01 与 80-4605040，另一份资料显示 MTZ 连杆 OEM 70-4605050 及左连杆延伸件 70-4605055。参考资料显示适用于拖拉机、质保 3 个月，并存在不同采购数量价格区间；下单前请重新确认左右方向、安装尺寸和当前报价。',
+      description: '适用于 MTZ / 白俄罗斯拖拉机的连杆替换总成，整合两份资料中的左右杆和延伸件信息：一份资料显示左、右杆 80-4605040-01 与 80-4605040，另一份资料显示 MTZ 连杆 OEM 70-4605050 及左连杆延伸件 70-4605055。下单前请确认左右方向、拖拉机型号和安装尺寸。',
       specs: [
         { label: '类型', value: 'MTZ 拖拉机连杆及延伸杆总成' },
         { label: 'OEM / OE参考号', value: '80-4605040-01；80-4605040；70-4605050；70-4605055' },
@@ -3234,8 +3202,6 @@ export const importedProductContent = {
         { label: '兼容适用', value: 'MTZ / 白俄罗斯拖拉机' },
         { label: '用途', value: '拖拉机连接机构及转向连接' },
         { label: '参考质保', value: '3 个月' },
-        { label: '参考价格区间一', value: '20–59 件 ¥122.77；60 件以上 ¥106.18' },
-        { label: '参考价格区间二', value: '3–29 件 ¥172.53；30 件以上 ¥152.63' },
       ],
       applications: [
         'MTZ 拖拉机',
@@ -3254,7 +3220,6 @@ export const importedProductContent = {
           { label: 'Применение', value: 'Тракторы MTZ / Беларусь' },
           { label: 'Конфигурация', value: 'Левая и правая тяги, включая левый удлинитель' },
           { label: 'Гарантия', value: '3 месяца' },
-          { label: 'Цена по объявлению', value: 'Разные ступени цены; подтвердить перед заказом' },
         ],
         applications: [
           'Тракторы MTZ',
@@ -3271,7 +3236,6 @@ export const importedProductContent = {
           { label: 'التطبيق', value: 'جرارات MTZ / بيلاروس' },
           { label: 'التكوين', value: 'ذراعان أيسر وأيمن مع مرجع التمديد الأيسر' },
           { label: 'الضمان', value: '3 أشهر' },
-          { label: 'السعر المرجعي', value: 'شرائح سعرية مختلفة؛ يرجى التأكيد قبل الطلب' },
         ],
         applications: [
           'جرارات MTZ',
@@ -3288,7 +3252,6 @@ export const importedProductContent = {
           { label: 'Aplicación', value: 'Tractores MTZ / Belarus' },
           { label: 'Configuración', value: 'Barras izquierda y derecha, incluida extensión izquierda' },
           { label: 'Garantía', value: '3 meses' },
-          { label: 'Precio de referencia', value: 'Diferentes tramos de precio; confirmar antes de pedir' },
         ],
         applications: [
           'Tractores MTZ',
@@ -3305,7 +3268,6 @@ export const importedProductContent = {
           { label: 'Aplicação', value: 'Tratores MTZ / Belarus' },
           { label: 'Configuração', value: 'Barras esquerda e direita, incluindo extensão esquerda' },
           { label: 'Garantia', value: '3 meses' },
-          { label: 'Preço de referência', value: 'Faixas de preço diferentes; confirmar antes do pedido' },
         ],
         applications: [
           'Tratores MTZ',
@@ -3322,7 +3284,6 @@ export const importedProductContent = {
           { label: 'Application', value: 'Tracteurs MTZ / Belarus' },
           { label: 'Configuration', value: 'Bielles gauche et droite, avec rallonge gauche' },
           { label: 'Garantie', value: '3 mois' },
-          { label: 'Prix indicatif', value: 'Différents paliers de prix ; confirmer avant commande' },
         ],
         applications: [
           'Tracteurs MTZ',
@@ -3339,7 +3300,6 @@ export const importedProductContent = {
           { label: '適用', value: 'MTZ／ベラルーシトラクター' },
           { label: '構成', value: '左右ロッド、左延長ロッドを含む' },
           { label: '保証', value: '3か月' },
-          { label: '参考価格', value: '数量別価格；注文前に要確認' },
         ],
         applications: [
           'MTZトラクター',
@@ -3356,7 +3316,6 @@ export const importedProductContent = {
           { label: '적용', value: 'MTZ／벨라루스 트랙터' },
           { label: '구성', value: '좌우 로드 및 좌측 연장 로드 포함' },
           { label: '보증', value: '3개월' },
-          { label: '참고 가격', value: '수량별 가격; 주문 전 확인' },
         ],
         applications: [
           'MTZ 트랙터',
@@ -3373,7 +3332,6 @@ export const importedProductContent = {
           { label: 'Anwendung', value: 'MTZ-/Belarus-Traktoren' },
           { label: 'Konfiguration', value: 'Linke und rechte Stangen einschließlich linker Verlängerung' },
           { label: 'Garantie', value: '3 Monate' },
-          { label: 'Richtpreis', value: 'Verschiedene Mengenstaffeln; vor Bestellung bestätigen' },
         ],
         applications: [
           'MTZ-Traktoren',
@@ -3390,7 +3348,6 @@ export const importedProductContent = {
           { label: 'Applicazione', value: 'Trattori MTZ / Belarus' },
           { label: 'Configurazione', value: 'Tiranti sinistro e destro con prolunga sinistra' },
           { label: 'Garanzia', value: '3 mesi' },
-          { label: 'Prezzo indicativo', value: 'Scaglioni diversi; confermare prima dell\'ordine' },
         ],
         applications: [
           'Trattori MTZ',
@@ -3407,7 +3364,6 @@ export const importedProductContent = {
           { label: 'Toepassing', value: 'MTZ-/Belarus-tractoren' },
           { label: 'Configuratie', value: 'Linker- en rechterstang met linker verlengstang' },
           { label: 'Garantie', value: '3 maanden' },
-          { label: 'Referentieprijs', value: 'Verschillende staffelprijzen; vóór bestelling bevestigen' },
         ],
         applications: [
           'MTZ-tractoren',
@@ -3424,7 +3380,6 @@ export const importedProductContent = {
           { label: 'Uygulama', value: 'MTZ／Belarus traktörleri' },
           { label: 'Konfigürasyon', value: 'Sol ve sağ kollar, sol uzatma kolu dahil' },
           { label: 'Garanti', value: '3 ay' },
-          { label: 'Referans fiyat', value: 'Farklı miktar kademeleri; siparişten önce doğrulayın' },
         ],
         applications: [
           'MTZ traktörleri',
@@ -3441,7 +3396,6 @@ export const importedProductContent = {
           { label: 'Zastosowanie', value: 'Ciągniki MTZ / Belarus' },
           { label: 'Konfiguracja', value: 'Drążki lewy i prawy z lewym przedłużeniem' },
           { label: 'Gwarancja', value: '3 miesiące' },
-          { label: 'Cena referencyjna', value: 'Różne progi ilościowe; potwierdź przed zamówieniem' },
         ],
         applications: [
           'Ciągniki MTZ',
@@ -3458,7 +3412,6 @@ export const importedProductContent = {
           { label: 'Aplikasi', value: 'Traktor MTZ / Belarus' },
           { label: 'Konfigurasi', value: 'Batang kiri dan kanan termasuk ekstensi kiri' },
           { label: 'Garansi', value: '3 bulan' },
-          { label: 'Harga referensi', value: 'Beberapa tingkat kuantitas; konfirmasi sebelum memesan' },
         ],
         applications: [
           'Traktor MTZ',

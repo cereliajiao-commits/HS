@@ -1327,9 +1327,7 @@ export const importedProductDetails = {
       { label: 'Product code', value: '4778' },
       { label: 'Compatible model', value: 'T-40 tractor' },
       { label: 'Application', value: 'Tractor front axle and steering system' },
-      { label: 'Reference availability', value: 'In stock in supplied listing' },
-      { label: 'Reference return policy', value: 'Exchange / return within 14 days' },
-      { label: 'Reference listing price', value: '1,845.00 UAH; reconfirm before ordering' },
+      { label: 'Identification', value: 'Product code 4778' },
     ],
     applications: [
       'T-40 tractors',
@@ -1350,8 +1348,6 @@ export const importedProductDetails = {
       { label: 'Compatible application', value: 'MTZ / Belarus tractors' },
       { label: 'Use', value: 'Tractor linkage and steering connection' },
       { label: 'Reference warranty', value: '3 months' },
-      { label: 'Reference price tier 1', value: '¥122.77 for 20–59 pieces; ¥106.18 for 60+ pieces' },
-      { label: 'Reference price tier 2', value: '¥172.53 for 3–29 pieces; ¥152.63 for 30+ pieces' },
     ],
     applications: [
       'MTZ tractors',

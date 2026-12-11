@@ -697,7 +697,7 @@ export const importedProductCards = [
     category: 'agricultural',
     brand: 'others',
     image: '/images/products/imported-agricultural-008-大铲子.webp',
-    description: 'Steering knuckle shaft replacement for T-40 tractors, OEM reference T50-3001184. The supplied reference listing identifies product code 4778, shows the part in stock and lists a 14-day exchange/return period; confirm fitment and current commercial terms before ordering.',
+    description: 'Steering knuckle shaft replacement for T-40 tractors, OEM reference T50-3001184 and product code 4778. Confirm fitment and mounting dimensions before ordering.',
     tag: 'Tractor Steering Knuckle Shaft',
     title: 'T-40 Tractor Steering Knuckle Shaft T50-3001184',
   },

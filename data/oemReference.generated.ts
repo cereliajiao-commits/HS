@@ -973,7 +973,7 @@ export const oemReferences: Record<string, OemReference> = {
     "vehicleApplication": "T-40拖拉机前桥及转向节轴替换应用",
     "confidence": "用户提供",
     "sourceUrl": "",
-    "note": "根据用户提供的参考资料更新：产品为T-40拖拉机转向节轴替换件，OEM参考号T50-3001184，商品编号4778。资料显示现货，并支持14天内换货/退货；页面价格和乌克兰配送条件属于参考市场信息，下单前请重新确认。"
+    "note": "根据用户提供的参考资料更新：产品为T-40拖拉机转向节轴替换件，OEM参考号T50-3001184，商品编号4778。下单前请核对拖拉机型号、安装接口和关键尺寸。"
   },
   "new-agricultural-009": {
     "productId": "new-agricultural-009",
@@ -986,7 +986,7 @@ export const oemReferences: Record<string, OemReference> = {
     "vehicleApplication": "MTZ/白俄罗斯拖拉机左右连杆及连杆延伸件替换应用",
     "confidence": "用户提供",
     "sourceUrl": "",
-    "note": "根据用户提供的两份参考资料整合更新：一份资料显示MTZ/白俄罗斯拖拉机左右杆80-4605040-01与80-4605040，另一份资料显示MTZ连杆OEM 70-4605050及左连杆70-4605055。资料同时显示拖拉机用途、质保3个月及不同采购数量价格区间。下单前请核对左右方向、拖拉机型号、安装尺寸和当前报价。"
+    "note": "根据用户提供的两份参考资料整合更新：一份资料显示MTZ/白俄罗斯拖拉机左右杆80-4605040-01与80-4605040，另一份资料显示MTZ连杆OEM 70-4605050及左连杆70-4605055。下单前请核对左右方向、拖拉机型号和安装尺寸。"
   },
   "new-agricultural-010": {
     "productId": "new-agricultural-010",

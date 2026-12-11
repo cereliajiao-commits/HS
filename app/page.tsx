@@ -32,7 +32,10 @@ export default function Page({ searchParams }: { searchParams?: { lang?: string 
   return (
     <>
       <HomeStructuredData lang={lang} />
-      <HomePage initialLanguage={searchParams?.lang ? lang : undefined} />
+      // The URL is the source of truth. Passing the resolved language even for
+      // the canonical root path prevents an old localStorage language from
+      // overwriting the server-rendered English homepage after a language switch.
+      <HomePage initialLanguage={lang} />
     </>
   );
 }

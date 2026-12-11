@@ -652,9 +652,9 @@ export const importedProductCards = [
     category: 'agricultural',
     brand: 'others',
     image: '/images/products/imported-agricultural-003-y0049.webp',
-    description: 'Agricultural machinery component for steering and linkage assemblies.',
+    description: 'Forged steel agricultural machinery lifting arm for MTZ tractor linkage applications, OEM reference 70-3001040. The supplied listing references an 8 kg part with a 6-month warranty; confirm the tractor model and mounting dimensions before ordering.',
     tag: 'Agricultural',
-    title: 'Agricultural Part - Y0049',
+    title: 'MTZ Tractor Lifting Arm 70-3001040',
   },
   {
     id: 'new-agricultural-004',

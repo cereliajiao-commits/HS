@@ -1132,15 +1132,125 @@
     "category": "agricultural",
     "brand": "others",
     "image": "/images/products/imported-agricultural-003-y0049.webp",
-    "title": "Agricultural Part - Y0049",
-    "description": "Agricultural machinery component for steering and linkage assemblies.",
+    "title": "MTZ Tractor Lifting Arm 70-3001040",
+    "description": "Forged steel agricultural machinery lifting arm for MTZ tractor linkage applications, OEM reference 70-3001040. The supplied listing references an 8 kg part with a 6-month warranty; confirm the tractor model and mounting dimensions before ordering.",
     "tag": "Agricultural",
-    "titleEn": "Agricultural Part - Y0049",
-    "titleZh": "Y0049",
-    "descriptionEn": "Agricultural machinery component for steering and linkage assemblies.",
-    "descriptionZh": "农机转向及连接机构配件。",
+    "titleEn": "MTZ Tractor Lifting Arm 70-3001040",
+    "titleZh": "MTZ拖拉机提升臂 70-3001040",
+    "descriptionEn": "Forged steel agricultural machinery lifting arm for MTZ tractor linkage applications, OEM reference 70-3001040. The supplied listing references an 8 kg part with a 6-month warranty; confirm the tractor model and mounting dimensions before ordering.",
+    "descriptionZh": "适用于 MTZ 拖拉机连接机构的锻造钢农机提升臂，OEM号为 70-3001040。提供的商品资料显示重量约 8 kg、质保期 6 个月；下单前请确认拖拉机型号和安装尺寸。",
+    "detailDescriptionEn": "Forged steel lifting arm for MTZ tractor agricultural machinery and linkage applications. The supplied reference listing identifies the part as 70-3001040, with an indicated weight of 8 kg and a 6-month warranty. Confirm the tractor series, mounting dimensions and complete linkage configuration before ordering.",
+    "detailDescriptionZh": "适用于 MTZ 拖拉机农机及连接机构的锻造钢提升臂。提供的参考资料将该产品标为 70-3001040，标注重量约 8 kg、质保期 6 个月。下单前请确认拖拉机系列、安装尺寸和完整连接机构配置。",
+    "specsEn": [
+      { "label": "Type", "value": "Agricultural machinery lifting arm" },
+      { "label": "Application", "value": "MTZ tractor linkage" },
+      { "label": "OEM / OE", "value": "70-3001040" },
+      { "label": "Material", "value": "Forged steel" },
+      { "label": "Reference weight", "value": "8 kg" },
+      { "label": "Reference warranty", "value": "6 months" },
+      { "label": "Supply", "value": "OEM / aftermarket replacement" }
+    ],
+    "specsZh": [
+      { "label": "类型", "value": "农机提升臂" },
+      { "label": "适用", "value": "MTZ 拖拉机连接机构" },
+      { "label": "OEM / OE", "value": "70-3001040" },
+      { "label": "材质", "value": "锻造钢" },
+      { "label": "参考重量", "value": "8 kg" },
+      { "label": "参考质保", "value": "6 个月" },
+      { "label": "供货", "value": "OEM / 售后替换" }
+    ],
+    "applicationsEn": [
+      "MTZ tractors",
+      "Tractor linkage and three-point hitch systems",
+      "Agricultural machinery replacement"
+    ],
+    "applicationsZh": [
+      "MTZ 拖拉机",
+      "拖拉机连接机构及三点悬挂系统",
+      "农机配件替换"
+    ],
     "categoryLabelEn": "Agricultural Part",
-    "categoryLabelZh": "农机配件"
+    "categoryLabelZh": "农机配件",
+    "localized": {
+      "ru": {
+        "title": "Подъемный рычаг для трактора MTZ 70-3001040",
+        "description": "Подъемный рычаг из кованой стали для механизмов навески тракторов MTZ, OEM-номер 70-3001040. В предоставленном объявлении указаны масса 8 кг и гарантия 6 месяцев; перед заказом подтвердите модель трактора и монтажные размеры.",
+        "specs": [{ "label": "Тип", "value": "Подъемный рычаг сельхозтехники" }, { "label": "Применение", "value": "Навеска трактора MTZ" }, { "label": "OEM / OE", "value": "70-3001040" }, { "label": "Материал", "value": "Кованая сталь" }, { "label": "Справочная масса", "value": "8 кг" }, { "label": "Справочная гарантия", "value": "6 месяцев" }],
+        "applications": ["Тракторы MTZ", "Механизмы навески и трехточечная навеска", "Замена деталей сельхозтехники"]
+      },
+      "ar": {
+        "title": "ذراع رفع جرار MTZ 70-3001040",
+        "description": "ذراع رفع من الفولاذ المطروق لآليات ربط جرارات MTZ، برقم OEM ‏70-3001040. يذكر الإعلان المقدم وزن 8 كجم وضماناً لمدة 6 أشهر؛ يرجى تأكيد طراز الجرار وأبعاد التثبيت قبل الطلب.",
+        "specs": [{ "label": "النوع", "value": "ذراع رفع للآلات الزراعية" }, { "label": "التطبيق", "value": "وصلة جرار MTZ" }, { "label": "OEM / OE", "value": "70-3001040" }, { "label": "المادة", "value": "فولاذ مطروق" }, { "label": "الوزن المرجعي", "value": "8 كجم" }, { "label": "الضمان المرجعي", "value": "6 أشهر" }],
+        "applications": ["جرارات MTZ", "آليات الربط ونظام التعليق ثلاثي النقاط", "استبدال أجزاء الآلات الزراعية"]
+      },
+      "es": {
+        "title": "Brazo elevador para tractor MTZ 70-3001040",
+        "description": "Brazo elevador de acero forjado para los mecanismos de enganche de tractores MTZ, referencia OEM 70-3001040. El anuncio proporcionado indica un peso de 8 kg y una garantía de 6 meses; confirme el modelo del tractor y las dimensiones de montaje antes de pedir.",
+        "specs": [{ "label": "Tipo", "value": "Brazo elevador de maquinaria agrícola" }, { "label": "Aplicación", "value": "Enganche de tractor MTZ" }, { "label": "OEM / OE", "value": "70-3001040" }, { "label": "Material", "value": "Acero forjado" }, { "label": "Peso de referencia", "value": "8 kg" }, { "label": "Garantía de referencia", "value": "6 meses" }],
+        "applications": ["Tractores MTZ", "Mecanismos de enganche y enganche de tres puntos", "Sustitución de piezas de maquinaria agrícola"]
+      },
+      "pt": {
+        "title": "Braço de elevação para trator MTZ 70-3001040",
+        "description": "Braço de elevação de aço forjado para os mecanismos de engate de tratores MTZ, referência OEM 70-3001040. O anúncio fornecido indica peso de 8 kg e garantia de 6 meses; confirme o modelo do trator e as dimensões de montagem antes do pedido.",
+        "specs": [{ "label": "Tipo", "value": "Braço de elevação de máquinas agrícolas" }, { "label": "Aplicação", "value": "Engate de trator MTZ" }, { "label": "OEM / OE", "value": "70-3001040" }, { "label": "Material", "value": "Aço forjado" }, { "label": "Peso de referência", "value": "8 kg" }, { "label": "Garantia de referência", "value": "6 meses" }],
+        "applications": ["Tratores MTZ", "Mecanismos de engate e engate de três pontos", "Reposição de peças de máquinas agrícolas"]
+      },
+      "fr": {
+        "title": "Bras de relevage pour tracteur MTZ 70-3001040",
+        "description": "Bras de relevage en acier forgé pour les mécanismes d'attelage des tracteurs MTZ, référence OEM 70-3001040. L'annonce fournie indique un poids de 8 kg et une garantie de 6 mois ; confirmez le modèle du tracteur et les dimensions de montage avant commande.",
+        "specs": [{ "label": "Type", "value": "Bras de relevage de machine agricole" }, { "label": "Application", "value": "Attelage de tracteur MTZ" }, { "label": "OEM / OE", "value": "70-3001040" }, { "label": "Matière", "value": "Acier forgé" }, { "label": "Poids indicatif", "value": "8 kg" }, { "label": "Garantie indicative", "value": "6 mois" }],
+        "applications": ["Tracteurs MTZ", "Mécanismes d'attelage et attelage trois points", "Remplacement de pièces de machines agricoles"]
+      },
+      "ja": {
+        "title": "MTZトラクター用リフトアーム 70-3001040",
+        "description": "MTZトラクターのリンク機構用鍛造鋼リフトアーム、OEM番号70-3001040。提供資料には重量8 kg、保証6か月と記載されています。注文前にトラクター型式と取付寸法を確認してください。",
+        "specs": [{ "label": "タイプ", "value": "農業機械用リフトアーム" }, { "label": "適用", "value": "MTZトラクターのリンク機構" }, { "label": "OEM / OE", "value": "70-3001040" }, { "label": "材質", "value": "鍛造鋼" }, { "label": "参考重量", "value": "8 kg" }, { "label": "参考保証", "value": "6か月" }],
+        "applications": ["MTZトラクター", "トラクターリンクおよび3点ヒッチ", "農業機械部品の交換"]
+      },
+      "ko": {
+        "title": "MTZ 트랙터 리프트 암 70-3001040",
+        "description": "MTZ 트랙터 링크 장치용 단조강 리프트 암이며 OEM 번호는 70-3001040입니다. 제공 자료에는 중량 8 kg과 6개월 보증이 표시되어 있으므로 주문 전 트랙터 모델과 장착 치수를 확인하십시오.",
+        "specs": [{ "label": "유형", "value": "농업 기계 리프트 암" }, { "label": "적용", "value": "MTZ 트랙터 링크 장치" }, { "label": "OEM / OE", "value": "70-3001040" }, { "label": "재질", "value": "단조강" }, { "label": "참고 중량", "value": "8 kg" }, { "label": "참고 보증", "value": "6개월" }],
+        "applications": ["MTZ 트랙터", "트랙터 링크 및 3점 히치 시스템", "농업 기계 부품 교체"]
+      },
+      "de": {
+        "title": "Hubarm für MTZ-Traktor 70-3001040",
+        "description": "Geschmiedeter Stahl-Hubarm für die Heckhydraulik von MTZ-Traktoren, OEM-Referenz 70-3001040. Die bereitgestellte Anzeige nennt 8 kg Gewicht und 6 Monate Garantie; Traktormodell und Montageabmessungen vor der Bestellung bestätigen.",
+        "specs": [{ "label": "Typ", "value": "Hubarm für Landmaschinen" }, { "label": "Anwendung", "value": "MTZ-Traktor-Heckhydraulik" }, { "label": "OEM / OE", "value": "70-3001040" }, { "label": "Material", "value": "Geschmiedeter Stahl" }, { "label": "Referenzgewicht", "value": "8 kg" }, { "label": "Referenzgarantie", "value": "6 Monate" }],
+        "applications": ["MTZ-Traktoren", "Traktor-Heckhydraulik und Dreipunktaufhängung", "Ersatzteile für Landmaschinen"]
+      },
+      "it": {
+        "title": "Braccio di sollevamento per trattore MTZ 70-3001040",
+        "description": "Braccio di sollevamento in acciaio forgiato per i collegamenti dei trattori MTZ, riferimento OEM 70-3001040. L'annuncio fornito indica un peso di 8 kg e una garanzia di 6 mesi; verificare modello del trattore e dimensioni di montaggio prima dell'ordine.",
+        "specs": [{ "label": "Tipo", "value": "Braccio di sollevamento per macchine agricole" }, { "label": "Applicazione", "value": "Collegamento del trattore MTZ" }, { "label": "OEM / OE", "value": "70-3001040" }, { "label": "Materiale", "value": "Acciaio forgiato" }, { "label": "Peso di riferimento", "value": "8 kg" }, { "label": "Garanzia di riferimento", "value": "6 mesi" }],
+        "applications": ["Trattori MTZ", "Collegamenti del trattore e sollevatore a tre punti", "Sostituzione di parti per macchine agricole"]
+      },
+      "nl": {
+        "title": "Hefarm voor MTZ-tractor 70-3001040",
+        "description": "Gesmede stalen hefarm voor de hefinrichting van MTZ-tractoren, OEM-referentie 70-3001040. De aangeleverde advertentie vermeldt 8 kg en 6 maanden garantie; controleer tractormodel en montageafmetingen vóór bestelling.",
+        "specs": [{ "label": "Type", "value": "Hefarm voor landbouwmachines" }, { "label": "Toepassing", "value": "Hefinrichting van MTZ-tractor" }, { "label": "OEM / OE", "value": "70-3001040" }, { "label": "Materiaal", "value": "Gesmeed staal" }, { "label": "Referentiegewicht", "value": "8 kg" }, { "label": "Referentiegarantie", "value": "6 maanden" }],
+        "applications": ["MTZ-tractoren", "Tractorhefinrichting en driepuntsophanging", "Vervanging van landbouwmachineonderdelen"]
+      },
+      "tr": {
+        "title": "MTZ traktör kaldırma kolu 70-3001040",
+        "description": "MTZ traktör bağlantı mekanizmaları için dövme çelik kaldırma kolu, OEM referansı 70-3001040. Sağlanan ilanda 8 kg ağırlık ve 6 ay garanti belirtilir; siparişten önce traktör modelini ve montaj ölçülerini doğrulayın.",
+        "specs": [{ "label": "Tip", "value": "Tarım makinesi kaldırma kolu" }, { "label": "Uygulama", "value": "MTZ traktör bağlantısı" }, { "label": "OEM / OE", "value": "70-3001040" }, { "label": "Malzeme", "value": "Dövme çelik" }, { "label": "Referans ağırlık", "value": "8 kg" }, { "label": "Referans garanti", "value": "6 ay" }],
+        "applications": ["MTZ traktörleri", "Traktör bağlantı ve üç nokta askı sistemleri", "Tarım makinesi parçası değişimi"]
+      },
+      "pl": {
+        "title": "Ramię podnośnika do ciągnika MTZ 70-3001040",
+        "description": "Kute stalowe ramię podnośnika do mechanizmu zawieszenia ciągników MTZ, numer OEM 70-3001040. Dostarczona oferta podaje masę 8 kg i gwarancję 6 miesięcy; przed zamówieniem potwierdź model ciągnika i wymiary montażowe.",
+        "specs": [{ "label": "Typ", "value": "Ramię podnośnika maszyny rolniczej" }, { "label": "Zastosowanie", "value": "Mechanizm zawieszenia ciągnika MTZ" }, { "label": "OEM / OE", "value": "70-3001040" }, { "label": "Materiał", "value": "Stal kuta" }, { "label": "Masa referencyjna", "value": "8 kg" }, { "label": "Gwarancja referencyjna", "value": "6 miesięcy" }],
+        "applications": ["Ciągniki MTZ", "Mechanizmy zawieszenia i trzypunktowy układ zawieszenia", "Wymiana części maszyn rolniczych"]
+      },
+      "id": {
+        "title": "Lengan pengangkat traktor MTZ 70-3001040",
+        "description": "Lengan pengangkat baja tempa untuk mekanisme linkage traktor MTZ, referensi OEM 70-3001040. Penawaran yang diberikan mencantumkan berat 8 kg dan garansi 6 bulan; pastikan model traktor dan dimensi pemasangan sebelum memesan.",
+        "specs": [{ "label": "Jenis", "value": "Lengan pengangkat mesin pertanian" }, { "label": "Aplikasi", "value": "Linkage traktor MTZ" }, { "label": "OEM / OE", "value": "70-3001040" }, { "label": "Material", "value": "Baja tempa" }, { "label": "Berat referensi", "value": "8 kg" }, { "label": "Garansi referensi", "value": "6 bulan" }],
+        "applications": ["Traktor MTZ", "Linkage traktor dan sistem hitch tiga titik", "Penggantian suku cadang mesin pertanian"]
+      }
+    }
   },
   {
     "id": "new-agricultural-004",

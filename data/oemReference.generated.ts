@@ -921,11 +921,13 @@ export const oemReferences: Record<string, OemReference> = {
   },
   "new-agricultural-003": {
     "productId": "new-agricultural-003",
-    "oemNumbers": [],
-    "vehicleApplication": "外贸农机件（Y0049为内部编号）",
-    "confidence": "未查到",
+    "oemNumbers": [
+      "70-3001040"
+    ],
+    "vehicleApplication": "MTZ拖拉机提升臂及连接机构替换应用",
+    "confidence": "用户提供",
     "sourceUrl": "",
-    "note": "关键词'Y0049 拖拉机 配件 零件号'。Y0049本身疑似厂家内部物料号，检索1688/阿里未匹配到对应主机厂OE图号。无明确机型信息。"
+    "note": "根据用户提供的Alibaba参考截图更新：产品标题及型号显示为用于MTZ拖拉机的提升臂70-3001040；截图同时显示重量8 kg、质保6个月。下单前请核对拖拉机型号、安装尺寸和连接机构配置。"
   },
   "new-agricultural-004": {
     "productId": "new-agricultural-004",

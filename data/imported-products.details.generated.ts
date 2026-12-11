@@ -1226,18 +1226,21 @@ export const importedProductDetails = {
   'new-agricultural-003': {
     image: '/images/products/imported-agricultural-003-y0049.webp',
     category: 'Agricultural Part',
-    title: 'Agricultural Part - Y0049',
+    title: 'MTZ Tractor Lifting Arm 70-3001040',
     description: 'Agricultural machinery component designed for reliable steering and linkage performance in field equipment.',
     specs: [
-      { label: 'Type', value: 'Agricultural part' },
-      { label: 'Application', value: 'Field machinery' },
+      { label: 'Type', value: 'Agricultural machinery lifting arm' },
+      { label: 'Application', value: 'MTZ tractor linkage' },
+      { label: 'OEM / OE', value: '70-3001040' },
       { label: 'Material', value: 'Forged steel' },
-      { label: 'Supply', value: 'Custom / OEM' },
+      { label: 'Reference weight', value: '8 kg' },
+      { label: 'Reference warranty', value: '6 months' },
+      { label: 'Supply', value: 'OEM / aftermarket replacement' },
     ],
     applications: [
-      'Agricultural machinery',
-      'Field equipment',
-      'Custom projects',
+      'MTZ tractors',
+      'Tractor linkage and three-point hitch systems',
+      'Agricultural machinery replacement',
     ],
   },
   'new-agricultural-004': {

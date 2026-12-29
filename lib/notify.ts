@@ -1,4 +1,5 @@
 type NotifyPayload = {
+  to?: string;
   subject: string;
   text: string;
 };

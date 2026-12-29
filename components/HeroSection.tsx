@@ -1,7 +1,9 @@
 'use client';
 
+import { useState } from 'react';
 import { useLanguage, type Language } from './LanguageProvider';
 import { trackEvent } from '@/lib/analytics';
+import QuoteRequestModal from './QuoteRequestModal';
 
 const companyIdentity: Record<Language, string> = {
   en: 'Hengshui Hongsheng Auto Parts',
@@ -48,6 +50,7 @@ const heroBrandTitle: Record<Language, string> = {
 
 export default function HeroSection() {
   const { t, lang } = useLanguage();
+  const [quoteOpen, setQuoteOpen] = useState(false);
   const handleClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
     trackEvent(href === '#products' ? 'view_products' : 'begin_inquiry', { location: 'hero' });
     e.preventDefault();
@@ -84,7 +87,16 @@ export default function HeroSection() {
               <path d="M5 12h14M12 5l7 7-7 7" />
             </svg>
           </a>
-          <a href="#contact" className="btn btn-outline" onClick={(e) => handleClick(e, '#contact')}>
+          <a
+            href="#quote-request"
+            className="btn btn-outline"
+            aria-haspopup="dialog"
+            onClick={(e) => {
+              e.preventDefault();
+              trackEvent('begin_inquiry', { location: 'hero' });
+              setQuoteOpen(true);
+            }}
+          >
             {t('hero.requestQuote')}
           </a>
         </div>
@@ -107,6 +119,7 @@ export default function HeroSection() {
           </div>
         </div>
       </div>
+      <QuoteRequestModal isOpen={quoteOpen} onClose={() => setQuoteOpen(false)} />
     </section>
   );
 }

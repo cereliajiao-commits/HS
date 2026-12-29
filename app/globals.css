@@ -315,6 +315,16 @@ nav.scrolled{background:rgba(10,10,10,0.95);backdrop-filter:blur(20px);padding:0
 .spin-reset{background:transparent;border:1px solid rgba(200,16,46,0.25);color:var(--red-light);font-family:var(--font-display);font-size:0.75rem;letter-spacing:1px;text-transform:uppercase;padding:0.45rem 0.8rem;border-radius:999px;cursor:pointer;transition:var(--transition)}
 .spin-reset:hover{border-color:var(--red);background:rgba(200,16,46,0.08)}
 .modal-body{padding:2.5rem}
+.quote-modal-overlay{z-index:2100}
+.quote-modal-content{background:var(--dark);border:1px solid var(--gray-800);border-radius:8px;max-width:520px;width:100%;padding:2.5rem;position:relative;box-shadow:0 24px 80px rgba(0,0,0,.45)}
+.quote-modal-content h2{font-family:var(--font-display);font-size:2rem;font-weight:800;color:var(--white);margin:.75rem 0 .75rem}
+.quote-modal-content>p{color:var(--gray-300);line-height:1.7;margin-bottom:1.5rem}
+.quote-modal-content .form-submit{width:100%;justify-content:center;margin-top:.5rem}
+.quote-form-error{color:#ff8b9c;font-size:.85rem;margin:.5rem 0 0}
+.quote-success{text-align:center;padding:.5rem 0}
+.quote-success h2{margin-top:.75rem}
+.quote-success p{margin-bottom:1.5rem}
+.quote-success-icon{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto;background:var(--red);color:var(--white);font-size:1.7rem}
 .modal-category{font-family:var(--font-display);font-size:0.75rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--red);margin-bottom:0.5rem}
 .modal-title{font-family:var(--font-display);font-size:2rem;font-weight:800;color:var(--white);margin-bottom:1rem}
 .modal-description{color:var(--gray-300);line-height:1.8;margin-bottom:2rem;font-size:0.95rem}

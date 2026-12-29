@@ -61,10 +61,10 @@ export default function HomePage({ initialLanguage }: { initialLanguage?: Langua
     <LanguageProvider initialLanguage={initialLanguage}>
       <Navigation />
       <HeroSection />
+      <ProductsSection />
       <BenefitsStrip />
       <AboutSection />
       <FactorySection />
-      <ProductsSection />
       <AdvantagesSection />
       <ContactSection />
       <Footer />

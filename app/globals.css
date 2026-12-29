@@ -179,7 +179,7 @@ nav.scrolled{background:rgba(10,10,10,0.95);backdrop-filter:blur(20px);padding:0
 
 /* === CONTACT === */
 #contact{padding:8rem 0;background:var(--black);position:relative}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem}
+.contact-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:4rem;max-width:900px}
 .contact-info{padding-right:2rem}
 .contact-info>p{color:var(--gray-400);margin-bottom:2.5rem;font-size:0.95rem;line-height:1.8}
 .contact-methods{display:flex;flex-direction:column;gap:1.5rem}

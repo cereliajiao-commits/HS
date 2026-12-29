@@ -2,7 +2,6 @@
 
 import { useState } from 'react';
 import { useLanguage } from './LanguageProvider';
-import { trackEvent } from '@/lib/analytics';
 
 const faqKeys = [
   ['faq.company', 'faq.companyAnswer'],
@@ -15,34 +14,7 @@ const faqKeys = [
 
 export default function ContactSection() {
   const { t, lang } = useLanguage();
-  const [submitted, setSubmitted] = useState(false);
-  const [submitting, setSubmitting] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
-
-  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
-    e.preventDefault();
-    setSubmitting(true);
-    trackEvent('generate_lead', { method: 'inquiry_form' });
-    const form = e.currentTarget;
-    const payload = Object.fromEntries(new FormData(form).entries());
-
-    try {
-      const res = await fetch('/api/inquiry', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload),
-      });
-      if (!res.ok) throw new Error('Failed');
-      setSubmitted(true);
-      form.reset();
-    } catch {
-      alert(t('contact.submitError'));
-    } finally {
-      setSubmitting(false);
-    }
-  };
-
-  const openWeChatModal = () => window.dispatchEvent(new CustomEvent('openWeChatModal'));
 
   return (
     <section id="contact">
@@ -62,22 +34,6 @@ export default function ContactSection() {
                 </div>
               ))}
             </div>
-          </div>
-          <div className="contact-form-wrapper fade-up stagger-3">
-            <h3>{t('contact.formTitle')}</h3>
-            <p>{t('contact.formSubtitle')}</p>
-            {!submitted ? (
-              <form id="inquiryForm" action="" method="POST" onSubmit={handleSubmit}>
-                <div className="form-group"><input type="text" name="company" required placeholder={t('contact.companyPlaceholder')} aria-label={t('contact.company')} /></div>
-                <div className="form-group"><input type="email" name="email" required placeholder={t('contact.emailPlaceholder')} aria-label={t('contact.emailField')} /></div>
-                <div className="form-group"><input type="tel" name="phone" placeholder={t('contact.phonePlaceholder')} aria-label={t('contact.phoneField')} /></div>
-                <div className="form-group"><textarea name="message" required placeholder={t('contact.messagePlaceholder')} aria-label={t('contact.message')} /></div>
-                <button type="submit" className="btn btn-primary form-submit" disabled={submitting}>{submitting ? t('contact.sending') : t('contact.submit')}</button>
-              </form>
-            ) : (
-              <div style={{ textAlign: 'center', padding: '2rem' }}><div style={{ fontSize: '3rem', marginBottom: '1rem' }}>&#10003;</div><h3>{t('contact.success')}</h3><p>{t('contact.successMsg')}</p></div>
-            )}
-            <div className="contact-direct"><a href="https://wa.me/8617751097209" onClick={() => trackEvent('whatsapp_click', { location: 'contact_section' })} target="_blank" rel="noopener noreferrer">WhatsApp</a><span>·</span><a href="mailto:hongsheng_parts@outlook.com">hongsheng_parts@outlook.com</a><span>·</span><button type="button" onClick={openWeChatModal}>WeChat</button></div>
           </div>
         </div>
       </div>

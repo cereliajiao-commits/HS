@@ -352,6 +352,9 @@ nav.scrolled{background:rgba(10,10,10,0.95);backdrop-filter:blur(20px);padding:0
   .buyer-story-card{grid-template-columns:1fr;gap:2.5rem;padding:3rem}.buyer-story-heading h2{max-width:720px}
 }
 @media(max-width:768px){
+  #hero{min-height:auto}
+  #hero .hero-content{padding-bottom:2rem}
+  #products{padding-top:3.5rem}
   .nav-links{display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(10,10,10,0.98);flex-direction:column;justify-content:center;align-items:center;gap:2rem;z-index:998}
   .nav-links.open{display:flex}
   .nav-toggle{display:flex;z-index:999}
